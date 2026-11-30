@@ -38,7 +38,7 @@ function shape(v, depth = 0) {
 }
 
 const pick = (o, keys) => o ? Object.fromEntries(keys.filter(k => o[k] !== undefined).map(k => [k, o[k]])) : null;
-const teamRow = s => ({ ...pick(s, ['id', 'name', 'points', 'position']),
+const teamRow = s => ({ ...pick(s, ['id', 'name', 'points', 'position', 'teamValue', 'teamValueInc']),
   ...(s.lineup ? { roundPoints: s.lineup.points, lineupDate: s.lineup.date, lineupCount: s.lineup.count } : {}) });
 
 (async () => {
