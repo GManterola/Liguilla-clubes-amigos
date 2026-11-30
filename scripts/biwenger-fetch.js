@@ -128,8 +128,14 @@ const teamRow = s => ({ ...pick(s, ['id', 'name', 'points', 'position']),
   }
 
   // 5d. Tablón de la liga: fichajes y cláusulas (actividad que ven todos los miembros)
-  const rb = await get('biwenger.as.com', `/api/v2/league/${LEAGUE}/board?offset=0&limit=100`);
-  const items = Array.isArray(rb.json?.data) ? rb.json.data : (rb.json?.data?.board || []);
+  // Se recorre el tablón entero (páginas de 100) para tener el historial de la temporada
+  let items = [], rb = { http: 0 };
+  for (let off = 0; off < 3000; off += 100) {
+    rb = await get('biwenger.as.com', `/api/v2/league/${LEAGUE}/board?offset=${off}&limit=100`);
+    const page = Array.isArray(rb.json?.data) ? rb.json.data : (rb.json?.data?.board || []);
+    items = items.concat(page);
+    if (page.length < 100) break;
+  }
   out.board = { http: rb.http, shape: shape(items[0]), types: [...new Set(items.map(x => x.type))],
     entries: items.filter(x => /transfer|clause|market|exchange|loan/i.test(x.type || ''))
       .map(x => ({ type: x.type, date: x.date,
