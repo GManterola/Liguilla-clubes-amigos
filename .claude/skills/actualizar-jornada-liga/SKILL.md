@@ -17,7 +17,7 @@ Los datos viven en `data/temporada-2026-27.js`. `index.html` no se toca para una
 2. **`rounds2627`**: en la jornada siguiente pendiente, rellena los marcadores (strings, p. ej. `"43"`) con los emparejamientos ya cargados y quita `pending:true`.
    - Si falta algún partido por disputar: `partialPending:true, pendingMatches:N` (también en las entradas de esa jornada en `jornadasRanking2627` y `jorStatsHistory`). El aviso ámbar sale solo.
 3. **`jorStatsHistory`**: añade `{ j:"Jxx", data:{ equipo:puntos, ... } }` con los 16 equipos, ordenados de más a menos puntos.
-4. **`jornadasRanking2627`**: añade `{ j:"Jxx", ranking:[...] }` con los 16 equipos de 1º a 16º según los puntos de la jornada. Si hay empate en la frontera 10º/11º (zona de pago), pregunta al usuario el desempate.
+4. **`jornadasRanking2627`**: añade `{ j:"Jxx", ranking:[...] }` con los 16 equipos de 1º a 16º según los puntos de la jornada (en empates, el orden de Biwenger). **Empate en la frontera 10º/11º: el euro del 11º se paga a medias** → añade `pagos:{ "Equipo 10º":0.50, "Equipo 11º":0.50 }` (ver J13).
 4b. **`fechas2627`**: copia las fechas que imprime `biwenger-jornada.js` (al menos la siguiente jornada pendiente).
 5. **`nextMatches2627`**: copia los emparejamientos de la siguiente jornada con `pending:true` en `rounds2627`.
 6. **Pagos**: los calcula la web con `PAY_RULES_2627` (11º 1,00 · 12º 1,00 · 13º 1,50 · 14º 1,50 · 15º 2,00 · 16º 2,50 €). No cambies la escala.

@@ -25,7 +25,7 @@ if (!OUT) { console.error('Uso: node scripts/resultados.js <salida.png>'); proce
     const pts = jorStatsHistory.find(h => h.j === j).data;
     const table = standingsUpTo(played.length);
     const king = rk[0], last = rk[15];
-    const payers = rk.slice(10).map((t, i) => [t, payFor(11 + i)]).reverse();
+    const payers = pagadores(j).map(p => [p.t, p.amt]);
     const eur = n => n.toLocaleString('es-ES', { minimumFractionDigits: 2 }) + ' €';
 
     const row = ([h, hs, as, a]) => {

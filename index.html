@@ -610,7 +610,7 @@ function renderInicio(){
   const closest = lastR.matches.reduce((b,m)=>Math.abs(m[1]-m[2])<Math.abs(b[1]-b[2])?m:b);
   const biggest = lastR.matches.reduce((b,m)=>Math.abs(m[1]-m[2])>Math.abs(b[1]-b[2])?m:b);
   const cr = cronicas2627[0];
-  const payers = rk.slice(10).map((t,i)=>({t,pos:11+i,amt:PAY_RULES_2627[i].amount})).reverse();
+  const payers = pagadores(lastR.j);
   const maxAmt = Math.max(...PAY_RULES_2627.map(p=>p.amount));
   const side = (n,s,w,h) => `<div class="side ${h?'h':''} ${w?'w':''}">${h?`<span>${esc(n)}</span>${crest(n,22)}`:`${crest(n,22)}<span>${esc(n)}</span>`}</div>`;
 
@@ -651,7 +651,7 @@ function renderInicio(){
 
     <div style="display:grid;gap:18px;min-width:0">
       <div class="card">
-        <div class="card-h"><h3>Pagan esta jornada</h3><span class="eyebrow num">${fmtEur(PAY_RULES_2627.reduce((s,p)=>s+p.amount,0))} en total</span></div>
+        <div class="card-h"><h3>Pagan esta jornada</h3><span class="eyebrow num">${fmtEur(payers.reduce((s,p)=>s+p.amt,0))} en total</span></div>
         <div class="card-b pay">
           ${payers.map(p=>`<div class="pay-row"><span class="pos num">${p.pos}º</span>${crest(p.t,22)}<div style="display:grid;gap:4px;min-width:0"><span class="nm">${esc(p.t)}</span><span class="heat"><i style="width:${p.amt/maxAmt*100}%"></i></span></div><span class="amt num">${fmtEur(p.amt)}</span></div>`).join('')}
         </div>
@@ -695,13 +695,17 @@ const slug = n => n.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replac
 const BY_SLUG = Object.fromEntries(TEAMS_2627.map(t=>[slug(t),t]));
 const teamLink = (n, inner) => `<a class="tl" href="#equipo-${slug(n)}">${inner ?? esc(n)}</a>`;
 const payFor = pos => (PAY_RULES_2627.find(r=>r.pos===pos)||{}).amount || 0;
+// Lo que paga un equipo en una jornada: la escala por puesto, salvo reparto por empate (pagos:{...})
+function payIn(j, t, pos){ const r = jornadasRanking2627.find(x=>x.j===j); return r && r.pagos && r.pagos[t] !== undefined ? r.pagos[t] : payFor(pos); }
+function pagadores(j){ const r = jornadasRanking2627.find(x=>x.j===j); if(!r) return [];
+  return r.ranking.map((t,i)=>({t,pos:i+1,amt:payIn(j,t,i+1)})).filter(p=>p.amt>0).sort((a,b)=>b.pos-a.pos); }
 const officialPos = (team,j) => { const r=jornadasRanking2627.find(x=>x.j===j); return r ? r.ranking.indexOf(team)+1 : null; };
 const ptsOf = (team,j) => { const h=jorStatsHistory.find(x=>x.j===j); return h ? h.data[team] : null; };
 const leagueAvg = j => { const v=Object.values(jorStatsHistory.find(x=>x.j===j).data); return v.reduce((a,b)=>a+b,0)/v.length; };
 const fmt1 = n => n.toLocaleString('es-ES',{minimumFractionDigits:1,maximumFractionDigits:1});
 
 const PAID = Object.fromEntries(TEAMS_2627.map(t=>[t,{amt:0,times:0,byJ:{}}]));
-jornadasRanking2627.forEach(({j,ranking})=>ranking.forEach((t,i)=>{const a=payFor(i+1); if(a){PAID[t].amt+=a;PAID[t].times++;PAID[t].byJ[j]=a;}}));
+jornadasRanking2627.forEach(({j})=>pagadores(j).forEach(({t,amt:a})=>{PAID[t].amt+=a;PAID[t].times++;PAID[t].byJ[j]=a;}));
 
 function teamStats(t){
   const js = jorStatsHistory.filter(h=>h.data[t]!==undefined).map(h=>h.j);
@@ -716,7 +720,7 @@ const STATS = Object.fromEntries(TEAMS_2627.map(t=>[t,teamStats(t)]));
 function payersBlock(j){
   const rk = jornadasRanking2627.find(r=>r.j===j).ranking;
   const maxAmt = Math.max(...PAY_RULES_2627.map(p=>p.amount));
-  return rk.slice(10).map((t,i)=>({t,pos:11+i,amt:payFor(11+i)})).reverse().map(p=>
+  return pagadores(j).map(p=>
     `<div class="pay-row"><span class="pos num">${p.pos}º</span>${crest(p.t,22)}<div style="display:grid;gap:4px;min-width:0"><span class="nm">${teamLink(p.t)}</span><span class="heat"><i style="width:${p.amt/maxAmt*100}%"></i></span></div><span class="amt num">${fmtEur(p.amt)}</span></div>`).join('');
 }
 
@@ -760,7 +764,7 @@ function drawJornada(){
   if(!r.pending){
     const rk = jornadasRanking2627.find(x=>x.j===r.j).ranking;
     rankHtml = `<div class="card"><div class="card-h"><h3>Ranking de la jornada</h3><span class="eyebrow">Pagan del 11º al 16º</span></div>
-      <div class="card-b rank">${rk.map((t,i)=>{const a=payFor(i+1);return `<div class="rk ${a?'paid':''}"><span class="pos num">${i+1}</span>${crest(t,20)}<span class="nm">${teamLink(t)}</span><b class="num">${ptsOf(t,r.j)}</b><span class="eur num">${a?fmtEur(a):''}</span></div>`;}).join('')}</div></div>`;
+      <div class="card-b rank">${rk.map((t,i)=>{const a=payIn(r.j,t,i+1);return `<div class="rk ${a?'paid':''}"><span class="pos num">${i+1}</span>${crest(t,20)}<span class="nm">${teamLink(t)}</span><b class="num">${ptsOf(t,r.j)}</b><span class="eur num">${a?fmtEur(a):''}</span></div>`;}).join('')}</div></div>`;
   }
   document.getElementById('jbody').innerHTML = `
     <div class="card">
@@ -920,7 +924,7 @@ function renderEquipo(t){
   const rows = played.map(r=>{
     const m=r.matches.find(m=>m[0]===t||m[3]===t); if(!m) return '';
     const home=m[0]===t, mine=+(home?m[1]:m[2]), theirs=+(home?m[2]:m[1]), rival=home?m[3]:m[0];
-    const res=mine>theirs?'W':mine<theirs?'L':'D', pos=officialPos(t,r.j), a=payFor(pos);
+    const res=mine>theirs?'W':mine<theirs?'L':'D', pos=officialPos(t,r.j), a=payIn(r.j,t,pos);
     return `<tr><td>${r.j}</td><td class="l"><div>${crest(rival,18)}${teamLink(rival)}</div></td><td><span class="res"><span class="form"><i class="${res}">${{W:'V',D:'E',L:'D'}[res]}</i></span>${mine}-${theirs}</span></td><td class="${pos<=4?'good':pos>10?'bad':''}">${pos}º</td><td class="c-pag">${a?fmtEur(a):''}</td></tr>`;}).reverse().join('');
   const kpi=(l,v,sub='',cls='')=>`<div class="card kpi ${cls}"><span class="eyebrow">${l}</span><b class="num">${v}</b>${sub?`<small>${sub}</small>`:''}</div>`;
   document.getElementById('v-equipo').innerHTML = `

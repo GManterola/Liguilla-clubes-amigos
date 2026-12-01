@@ -28,7 +28,7 @@ const OUT = path.join(ROOT, 'img/og.png');
     const pts = jorStatsHistory.find(h => h.j === j).data;
     const table = standingsUpTo(played.length);
     const king = rk[0], last = rk[15], leader = table[0];
-    const payers = rk.slice(10).reverse();
+    const payers = pagadores(j).map(p => p.t);
 
     document.body.innerHTML = `
     <div id="og">

@@ -336,6 +336,8 @@ const fechas2627 = {
   J14: { inicio: "2026-12-04T20:00:00Z", fin: "2026-12-07T20:00:00Z" },
 };
 
+// Empates en la frontera de pago (10º-11º): el importe del 11º se reparte a medias entre los empatados.
+// Se indica en la jornada con pagos:{ equipo: importe } (ver J13).
 const PAY_RULES_2627 = [
   {pos:11,label:"11º",amount:1.00},{pos:12,label:"12º",amount:1.00},
   {pos:13,label:"13º",amount:1.50},{pos:14,label:"14º",amount:1.50},
@@ -415,7 +417,8 @@ const jornadasRanking2627 = [
     "Puro Llorente","Sergchenko",
     "Raphontino","Tano Amunt","Castriano Ronaldo","Avaricius Jr.","Se vende Cuenta","Sors",
   ]},
-  { j:"J13", ranking:[
+  // pagos: importes que sustituyen a la escala por puesto (empate en la frontera de pago: se reparte a medias)
+  { j:"J13", pagos:{ "Kingsquare":0.50, "Puro Llorente":0.50 }, ranking:[
     "Cardonistas","Raphontino","Sors","Vicentine Zidane",
     "Josisi Mourinho","AnceLuni","Danilo Stars","CucuDaris",
     "Avaricius Jr.","Kingsquare",
@@ -514,9 +517,9 @@ const cronicas2627 = [
       "<strong>Vicentine Zidane</strong> despachó a Sergchenko (59-34) y ya va <strong>13 de 13</strong>. A estas alturas la duda no es si perderá, sino si alguien se acordará de cómo se hacía. Kingsquare cumplió en el partido grande ante Castriano Ronaldo (42-27) y mantiene los 6 puntos de distancia. Castriano, 3º en la general, firmó una de sus peores tardes y paga 2 €.",
       "<strong>Raphontino</strong> se reencontró consigo mismo: 63 puntos, segunda mejor marca de la jornada, y victoria ante AnceLuni (63-52). AnceLuni hizo una jornada más que digna, 52 puntos, por encima de 10 equipos de la liga, pero le tocó el rival en racha. La redacción tenía su párrafo de elogios preparado; queda guardado para la próxima.",
       "<strong>Sors</strong> se sacudió cuatro derrotas seguidas de golpe: 61 puntos, tercera mejor marca, y paliza a Tano Amunt (61-21), una de las más abultadas de la temporada. Tano, en cambio, firmó un 21 que lo manda al 15º y a pagar 2,50 €. Lo de Tano empieza a ser una cuestión de fe.",
-      "CucuDaris cortó por fin su racha de cinco derrotas ganando a Celta de Viño (47-33), que sigue último por decimotercera jornada consecutiva. Josisi Mourinho ganó a Danilo Stars (59-47) y se mete en el top 8. Avaricius Jr. volvió a jugar con el corazón en un puño: si la semana pasada perdió por un punto, esta ganó por uno a Puro Llorente (43-42). Y Puro, para rematar, empató a 42 con Kingsquare en la jornada y el desempate de Biwenger lo mandó a la zona de pago.",
+      "CucuDaris cortó por fin su racha de cinco derrotas ganando a Celta de Viño (47-33), que sigue último por decimotercera jornada consecutiva. Josisi Mourinho ganó a Danilo Stars (59-47) y se mete en el top 8. Avaricius Jr. volvió a jugar con el corazón en un puño: si la semana pasada perdió por un punto, esta ganó por uno a Puro Llorente (43-42). Y Puro empató a 42 con Kingsquare justo en la frontera de pago: según las normas de la liga, el euro se reparte a medias, 50 céntimos cada uno. Kingsquare, segundo de la general, pasando por caja: eso no se ve todos los días.",
       "En la tabla, Josisi entra en el top 8 (8º) y AnceLuni y Se vende Cuenta caen al 9º y 10º. El equipo del -1 histórico vuelve a pagar y ya suma 15 € en la temporada: en la carrera por el título de mecenas, Celta de Viño empieza a oír pasos.",
-      "En pagos: Tano Amunt (16º, 2,50€), Castriano Ronaldo (15º, 2,00€), Se vende Cuenta (14º, 1,50€), Celta de Viño (13º, 1,50€), Sergchenko (12º, 1,00€) y Puro Llorente (11º, 1,00€).",
+      "En pagos: Tano Amunt (16º, 2,50€), Castriano Ronaldo (15º, 2,00€), Se vende Cuenta (14º, 1,50€), Celta de Viño (13º, 1,50€), Sergchenko (12º, 1,00€), Puro Llorente (11º, 0,50€) y Kingsquare (10º, 0,50€, a medias por el empate a 42).",
     ]},
   { j:"J12",
     titular:"CARDONISTAS VUELVE DEL PARÓN CON 62, VICENTINE ZIDANE FIRMA EL 12 DE 12 Y SORS PAGA EL PATO DE SU JEFE",

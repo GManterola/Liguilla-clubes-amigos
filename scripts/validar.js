@@ -135,7 +135,17 @@ played.forEach(r => {
 
   // Empates de puntos en la frontera de pago (10º/11º)
   const p10 = hs.data[rk.ranking[9]], p11 = hs.data[rk.ranking[10]];
-  if (p10 === p11) warn(`${r.j}: empate a ${p10} entre ${rk.ranking[9]} (10º, no paga) y ${rk.ranking[10]} (11º, paga) — revisa el desempate`);
+  if (p10 === p11 && !rk.pagos) warn(`${r.j}: empate a ${p10} entre ${rk.ranking[9]} (10º, no paga) y ${rk.ranking[10]} (11º, paga) — revisa el desempate`);
+});
+
+// ── 7b. Repartos de pago por empate (pagos:{...}): equipos válidos y total de la jornada intacto
+const TOTAL_J = Object.values(PAY_RULES_ESPERADAS).reduce((x, y) => x + y, 0);
+rankings.forEach(r => {
+  if (!r.pagos) return;
+  const amtOf = (t, i) => r.pagos[t] !== undefined ? r.pagos[t] : (PAY_RULES_ESPERADAS[i + 1] || 0);
+  Object.keys(r.pagos).forEach(t => { if (!r.ranking.includes(t)) err(`${r.j}: pagos incluye a "${t}", que no está en el ranking`); });
+  const tot = r.ranking.reduce((s, t, i) => s + amtOf(t, i), 0);
+  if (Math.abs(tot - TOTAL_J) > 0.001) err(`${r.j}: con el reparto de pagos la jornada suma ${tot.toFixed(2)} € (deben ser ${TOTAL_J.toFixed(2)} €)`);
 });
 
 // ── 8. Clasificación: V/E/D y puntos ─────────────────────────────
@@ -176,7 +186,7 @@ const order = TEAMS.slice().sort((a, b) => st[b].pts - st[a].pts);
 console.log(`Temporada ${ctx.D.TEMPORADA} · ${played.length} jornadas disputadas · próxima: ${firstPending ? firstPending.j : '—'}`);
 console.log(`Líder: ${order[0]} (${st[order[0]].pts} pts) · V/E/D totales: ${tot.pg}/${tot.pe}/${tot.pp}`);
 const lastRk = rankings[rankings.length - 1];
-if (lastRk) console.log(`Pagan ${lastRk.j}: ` + lastRk.ranking.slice(10).map((t, i) => `${t} ${PAY_RULES_ESPERADAS[11 + i].toFixed(2)}€`).join(', '));
+if (lastRk) console.log(`Pagan ${lastRk.j}: ` + lastRk.ranking.map((t, i) => [t, lastRk.pagos && lastRk.pagos[t] !== undefined ? lastRk.pagos[t] : (PAY_RULES_ESPERADAS[i + 1] || 0)]).filter(x => x[1] > 0).map(([t, a]) => `${t} ${a.toFixed(2)}€`).join(', '));
 warnings.forEach(w => console.log(`⚠️  ${w}`));
 errors.forEach(e => console.log(`❌ ${e}`));
 console.log(errors.length ? `\n${errors.length} error(es).` : '\n✅ Datos correctos.');
