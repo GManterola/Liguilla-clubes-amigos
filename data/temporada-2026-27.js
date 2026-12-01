@@ -135,15 +135,15 @@ const rounds2627 = [
     ["Avaricius Jr.","34","35","Castriano Ronaldo"],
     ["Sors","33","44","Kingsquare"],
   ]},
-  { j:"J13", pending:true, matches:[
-    ["Danilo Stars","","","Josisi Mourinho"],
-    ["Raphontino","","","AnceLuni"],
-    ["CucuDaris","","","Celta de Viño"],
-    ["Vicentine Zidane","","","Sergchenko"],
-    ["Cardonistas","","","Se vende Cuenta"],
-    ["Puro Llorente","","","Avaricius Jr."],
-    ["Tano Amunt","","","Sors"],
-    ["Castriano Ronaldo","","","Kingsquare"],
+  { j:"J13", matches:[
+    ["Danilo Stars","47","59","Josisi Mourinho"],
+    ["Raphontino","63","52","AnceLuni"],
+    ["CucuDaris","47","33","Celta de Viño"],
+    ["Vicentine Zidane","59","34","Sergchenko"],
+    ["Cardonistas","66","31","Se vende Cuenta"],
+    ["Puro Llorente","42","43","Avaricius Jr."],
+    ["Tano Amunt","21","61","Sors"],
+    ["Castriano Ronaldo","27","42","Kingsquare"],
   ]},
   { j:"J14", pending:true, matches:[
     ["AnceLuni","","","Danilo Stars"],
@@ -318,14 +318,14 @@ const rounds2627 = [
 ];
 
 const nextMatches2627 = [
-  ["Danilo Stars","Josisi Mourinho"],
-  ["Raphontino","AnceLuni"],
-  ["CucuDaris","Celta de Viño"],
-  ["Vicentine Zidane","Sergchenko"],
-  ["Cardonistas","Se vende Cuenta"],
-  ["Puro Llorente","Avaricius Jr."],
-  ["Tano Amunt","Sors"],
-  ["Castriano Ronaldo","Kingsquare"],
+  ["AnceLuni","Danilo Stars"],
+  ["Celta de Viño","Josisi Mourinho"],
+  ["Sergchenko","Raphontino"],
+  ["Se vende Cuenta","CucuDaris"],
+  ["Avaricius Jr.","Vicentine Zidane"],
+  ["Sors","Cardonistas"],
+  ["Kingsquare","Puro Llorente"],
+  ["Castriano Ronaldo","Tano Amunt"],
 ];
 
 // Fechas de las jornadas (inicio del primer partido y del último), sacadas de Biwenger
@@ -333,6 +333,7 @@ const nextMatches2627 = [
 const fechas2627 = {
   J12: { inicio: "2026-11-20T20:00:00Z", fin: "2026-11-23T20:00:00Z" },
   J13: { inicio: "2026-11-27T20:00:00Z", fin: "2026-11-30T20:00:00Z" },
+  J14: { inicio: "2026-12-04T20:00:00Z", fin: "2026-12-07T20:00:00Z" },
 };
 
 const PAY_RULES_2627 = [
@@ -414,6 +415,12 @@ const jornadasRanking2627 = [
     "Puro Llorente","Sergchenko",
     "Raphontino","Tano Amunt","Castriano Ronaldo","Avaricius Jr.","Se vende Cuenta","Sors",
   ]},
+  { j:"J13", ranking:[
+    "Cardonistas","Raphontino","Sors","Vicentine Zidane",
+    "Josisi Mourinho","AnceLuni","Danilo Stars","CucuDaris",
+    "Avaricius Jr.","Kingsquare",
+    "Puro Llorente","Sergchenko","Celta de Viño","Se vende Cuenta","Castriano Ronaldo","Tano Amunt",
+  ]},
 ];
 
 const jorStatsHistory = [
@@ -489,11 +496,28 @@ const jorStatsHistory = [
     "Puro Llorente":43,"Sergchenko":43,"Raphontino":42,"Tano Amunt":38,
     "Castriano Ronaldo":35,"Avaricius Jr.":34,"Se vende Cuenta":34,"Sors":33,
   }},
+  { j:"J13", data:{
+    "Cardonistas":66,"Raphontino":63,"Sors":61,"Vicentine Zidane":59,
+    "Josisi Mourinho":59,"AnceLuni":52,"Danilo Stars":47,"CucuDaris":47,
+    "Avaricius Jr.":43,"Kingsquare":42,"Puro Llorente":42,"Sergchenko":34,
+    "Celta de Viño":33,"Se vende Cuenta":31,"Castriano Ronaldo":27,"Tano Amunt":21,
+  }},
 ];
 
 // Crónicas: la PRIMERA es la historia principal; el resto va al archivo desplegable.
 // Los párrafos admiten HTML sencillo (<strong>, <em>).
 const cronicas2627 = [
+  { j:"J13",
+    titular:"CARDONISTAS PULVERIZA EL RÉCORD CON 66, VICENTINE ZIDANE YA VA 13 DE 13 Y TANO AMUNT SE QUEDA EN 21",
+    parrafos:[
+      "Que alguien avise a Danilo Stars: su récord de 65 ha durado dos jornadas. <strong>Cardonistas firmó 66 puntos</strong>, la mejor jornada de la temporada, y le pasó por encima a Se vende Cuenta (66-31). Quinta victoria seguida y segundo reinado consecutivo. Hace un mes estaba 14º; ahora es 7º y nadie quiere cruzárselo.",
+      "<strong>Vicentine Zidane</strong> despachó a Sergchenko (59-34) y ya va <strong>13 de 13</strong>. A estas alturas la duda no es si perderá, sino si alguien se acordará de cómo se hacía. Kingsquare cumplió en el partido grande ante Castriano Ronaldo (42-27) y mantiene los 6 puntos de distancia. Castriano, 3º en la general, firmó una de sus peores tardes y paga 2 €.",
+      "<strong>Raphontino</strong> se reencontró consigo mismo: 63 puntos, segunda mejor marca de la jornada, y victoria ante AnceLuni (63-52). AnceLuni hizo una jornada más que digna, 52 puntos, por encima de 10 equipos de la liga, pero le tocó el rival en racha. La redacción tenía su párrafo de elogios preparado; queda guardado para la próxima.",
+      "<strong>Sors</strong> se sacudió cuatro derrotas seguidas de golpe: 61 puntos, tercera mejor marca, y paliza a Tano Amunt (61-21), una de las más abultadas de la temporada. Tano, en cambio, firmó un 21 que lo manda al 15º y a pagar 2,50 €. Lo de Tano empieza a ser una cuestión de fe.",
+      "CucuDaris cortó por fin su racha de cinco derrotas ganando a Celta de Viño (47-33), que sigue último por decimotercera jornada consecutiva. Josisi Mourinho ganó a Danilo Stars (59-47) y se mete en el top 8. Avaricius Jr. volvió a jugar con el corazón en un puño: si la semana pasada perdió por un punto, esta ganó por uno a Puro Llorente (43-42). Y Puro, para rematar, empató a 42 con Kingsquare en la jornada y el desempate de Biwenger lo mandó a la zona de pago.",
+      "En la tabla, Josisi entra en el top 8 (8º) y AnceLuni y Se vende Cuenta caen al 9º y 10º. El equipo del -1 histórico vuelve a pagar y ya suma 15 € en la temporada: en la carrera por el título de mecenas, Celta de Viño empieza a oír pasos.",
+      "En pagos: Tano Amunt (16º, 2,50€), Castriano Ronaldo (15º, 2,00€), Se vende Cuenta (14º, 1,50€), Celta de Viño (13º, 1,50€), Sergchenko (12º, 1,00€) y Puro Llorente (11º, 1,00€).",
+    ]},
   { j:"J12",
     titular:"CARDONISTAS VUELVE DEL PARÓN CON 62, VICENTINE ZIDANE FIRMA EL 12 DE 12 Y SORS PAGA EL PATO DE SU JEFE",
     parrafos:[
