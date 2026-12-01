@@ -1,0 +1,51 @@
+name: 🎙️ Muestras de voz
+
+# Genera media/muestras/<voz>.mp3 con la misma frase en cada voz de Piper en castellano.
+on:
+  push:
+    branches: [main]
+    paths: ['media/muestras/frase.txt']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  muestras:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Generar muestras
+        run: |
+          set -e
+          pip install piper-tts==1.2.0
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          H=https://huggingface.co/rhasspy/piper-voices/resolve/main
+          gen() { # nombre ruta speaker
+            curl -sSfL -o v.onnx "$H/$2.onnx" && curl -sSfL -o v.onnx.json "$H/$2.onnx.json" || { echo "No disponible: $1"; return 0; }
+            extra=""; [ -n "$3" ] && extra="--speaker $3"
+            piper --model v.onnx $extra --output_file m.wav < media/muestras/frase.txt
+            ffmpeg -y -loglevel error -i m.wav -ac 1 -b:a 96k "media/muestras/$1.mp3"; rm -f m.wav v.onnx v.onnx.json
+            echo "OK $1"
+          }
+          gen "1-espana-davefx-hombre"        es/es_ES/davefx/medium/es_ES-davefx-medium
+          gen "2-espana-sharvard-hombre"      es/es_ES/sharvard/medium/es_ES-sharvard-medium 0
+          gen "3-espana-sharvard-mujer"       es/es_ES/sharvard/medium/es_ES-sharvard-medium 1
+          gen "4-espana-carlfm-hombre"        es/es_ES/carlfm/x_low/es_ES-carlfm-x_low
+          gen "5-espana-mls-voz-a"            es/es_ES/mls_10246/low/es_ES-mls_10246-low
+          gen "6-espana-mls-voz-b"            es/es_ES/mls_9972/low/es_ES-mls_9972-low
+          gen "7-mexico-ald-hombre"           es/es_MX/ald/medium/es_MX-ald-medium
+          gen "8-mexico-claude-alta-calidad"  es/es_MX/claude/high/es_MX-claude-high
+          gen "9-argentina-daniela-mujer"     es/es_AR/daniela/high/es_AR-daniela-high
+          ls media/muestras
+      - name: Guardar en el repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add media/muestras
+          git diff --cached --quiet && exit 0
+          git commit -m "Muestras de voz"
+          git pull --rebase origin main && git push
