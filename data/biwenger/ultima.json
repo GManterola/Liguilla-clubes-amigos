@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T11:27:20.190Z",
+  "fetchedAt": "2026-12-01T08:01:58.464Z",
   "league": "1699656",
   "calls": {
     "roundsLeague": {
@@ -208,37 +208,13 @@
                   "id": "number",
                   "name": "string",
                   "slug": "string",
-                  "score": "object",
-                  "difficulty": {
-                    "rating": "…",
-                    "standings": "…",
-                    "homeAway": "…",
-                    "form": "…",
-                    "goalDiff": "…"
-                  },
-                  "record": {
-                    "won": "…",
-                    "lost": "…",
-                    "tied": "…"
-                  }
+                  "score": "number"
                 },
                 "away": {
                   "id": "number",
                   "name": "string",
                   "slug": "string",
-                  "score": "object",
-                  "difficulty": {
-                    "rating": "…",
-                    "standings": "…",
-                    "homeAway": "…",
-                    "form": "…",
-                    "goalDiff": "…"
-                  },
-                  "record": {
-                    "won": "…",
-                    "lost": "…",
-                    "tied": "…"
-                  }
+                  "score": "number"
                 }
               },
               "×10"
@@ -335,7 +311,7 @@
             "priceIncrement": "number",
             "iconHero": "string",
             "fitness": [
-              "number",
+              "object",
               "×5"
             ],
             "points": "number",
@@ -484,7 +460,7 @@
             "status": "string",
             "priceIncrement": "number",
             "fitness": [
-              "number",
+              "object",
               "×5"
             ],
             "points": "number",
@@ -1189,7 +1165,6 @@
             "number": "number",
             "status": "string",
             "priceIncrement": "number",
-            "statusInfo": "string",
             "fitness": [
               "string",
               "×5"
@@ -1199,8 +1174,7 @@
             "playedAway": "number",
             "pointsHome": "number",
             "pointsAway": "number",
-            "pointsLastSeason": "number",
-            "statusChange": "number"
+            "pointsLastSeason": "number"
           }
         },
         "teams": {
@@ -1639,8 +1613,8 @@
       "name": "Vicentine Zidane",
       "points": 545,
       "position": 1,
-      "teamValue": 82370000,
-      "teamValueInc": 670000,
+      "teamValue": 83010000,
+      "teamValueInc": 640000,
       "lineupDate": 1795603341,
       "lineupCount": true
     },
@@ -1649,8 +1623,8 @@
       "name": "Kingsquare",
       "points": 498,
       "position": 2,
-      "teamValue": 52390000,
-      "teamValueInc": -140000,
+      "teamValue": 52210000,
+      "teamValueInc": -180000,
       "lineupDate": 1795635757,
       "lineupCount": true
     },
@@ -1659,8 +1633,8 @@
       "name": "Josisi mourinho",
       "points": 467,
       "position": 3,
-      "teamValue": 62570000,
-      "teamValueInc": 160000,
+      "teamValue": 62770000,
+      "teamValueInc": 200000,
       "lineupDate": 1795768899,
       "lineupCount": true
     },
@@ -1669,8 +1643,8 @@
       "name": "Cardonistas",
       "points": 458,
       "position": 4,
-      "teamValue": 48650000,
-      "teamValueInc": 350000,
+      "teamValue": 49010000,
+      "teamValueInc": 360000,
       "lineupDate": 1795761314,
       "lineupCount": true
     },
@@ -1679,8 +1653,8 @@
       "name": "Castriano Ronaldo",
       "points": 449,
       "position": 5,
-      "teamValue": 35600000,
-      "teamValueInc": -170000,
+      "teamValue": 35360000,
+      "teamValueInc": -240000,
       "lineupDate": 1795809117,
       "lineupCount": true
     },
@@ -1689,8 +1663,8 @@
       "name": "AnceLuni",
       "points": 442,
       "position": 6,
-      "teamValue": 34090000,
-      "teamValueInc": 110000,
+      "teamValue": 32650000,
+      "teamValueInc": 200000,
       "lineupDate": 1795806207,
       "lineupCount": true
     },
@@ -1699,8 +1673,8 @@
       "name": "Raphontino",
       "points": 440,
       "position": 7,
-      "teamValue": 56810000,
-      "teamValueInc": 340000,
+      "teamValue": 57220000,
+      "teamValueInc": 410000,
       "lineupDate": 1795731608,
       "lineupCount": true
     },
@@ -1709,8 +1683,8 @@
       "name": "Danilo Stars",
       "points": 423,
       "position": 8,
-      "teamValue": 44710000,
-      "teamValueInc": 220000,
+      "teamValue": 44950000,
+      "teamValueInc": 240000,
       "lineupDate": 1795767055,
       "lineupCount": true
     },
@@ -1719,8 +1693,8 @@
       "name": "Avaricius Jr.",
       "points": 394,
       "position": 9,
-      "teamValue": 44820000,
-      "teamValueInc": 430000,
+      "teamValue": 45230000,
+      "teamValueInc": 410000,
       "lineupDate": 1795807673,
       "lineupCount": true
     },
@@ -1729,8 +1703,8 @@
       "name": "Puro Llorente",
       "points": 386,
       "position": 10,
-      "teamValue": 39470000,
-      "teamValueInc": 210000,
+      "teamValue": 39500000,
+      "teamValueInc": 180000,
       "lineupDate": 1795720887,
       "lineupCount": true
     },
@@ -1739,8 +1713,8 @@
       "name": "CucuDaris",
       "points": 381,
       "position": 11,
-      "teamValue": 38380000,
-      "teamValueInc": 20000,
+      "teamValue": 36620000,
+      "teamValueInc": 130000,
       "lineupDate": 1795695248,
       "lineupCount": true
     },
@@ -1749,8 +1723,8 @@
       "name": "Tano Amunt",
       "points": 374,
       "position": 12,
-      "teamValue": 36140000,
-      "teamValueInc": -180000,
+      "teamValue": 35980000,
+      "teamValueInc": -160000,
       "lineupDate": 1794295727,
       "lineupCount": true
     },
@@ -1759,8 +1733,8 @@
       "name": "Sors",
       "points": 353,
       "position": 13,
-      "teamValue": 33900000,
-      "teamValueInc": 240000,
+      "teamValue": 46160000,
+      "teamValueInc": 330000,
       "lineupDate": 1795766358,
       "lineupCount": true
     },
@@ -1769,8 +1743,8 @@
       "name": "Se vende Cuenta",
       "points": 338,
       "position": 14,
-      "teamValue": 24870000,
-      "teamValueInc": -100000,
+      "teamValue": 26350000,
+      "teamValueInc": -160000,
       "lineupDate": 1795806142,
       "lineupCount": true
     },
@@ -1779,8 +1753,8 @@
       "name": "Sergchenko",
       "points": 328,
       "position": 15,
-      "teamValue": 23220000,
-      "teamValueInc": 40000,
+      "teamValue": 23300000,
+      "teamValueInc": 80000,
       "lineupDate": 1795772027,
       "lineupCount": true
     },
@@ -1789,7 +1763,7 @@
       "name": "Celta de Viño",
       "points": 322,
       "position": 16,
-      "teamValue": 32160000,
+      "teamValue": 32340000,
       "teamValueInc": 180000,
       "lineupDate": 1795788935,
       "lineupCount": true
@@ -2219,8 +2193,8 @@
           "name": "Vicentine Zidane",
           "points": 487,
           "position": 1,
-          "teamValue": 82370000,
-          "teamValueInc": 670000,
+          "teamValue": 83010000,
+          "teamValueInc": 640000,
           "roundPoints": 61,
           "lineupDate": 1793865791,
           "lineupCount": true
@@ -2230,8 +2204,8 @@
           "name": "Kingsquare",
           "points": 454,
           "position": 2,
-          "teamValue": 52390000,
-          "teamValueInc": -140000,
+          "teamValue": 52210000,
+          "teamValueInc": -180000,
           "roundPoints": 33,
           "lineupDate": 1793993511,
           "lineupCount": true
@@ -2241,8 +2215,8 @@
           "name": "Josisi mourinho",
           "points": 411,
           "position": 3,
-          "teamValue": 62570000,
-          "teamValueInc": 160000,
+          "teamValue": 62770000,
+          "teamValueInc": 200000,
           "roundPoints": 36,
           "lineupDate": 1793774212,
           "lineupCount": true
@@ -2252,8 +2226,8 @@
           "name": "Cardonistas",
           "points": 396,
           "position": 4,
-          "teamValue": 48650000,
-          "teamValueInc": 350000,
+          "teamValue": 49010000,
+          "teamValueInc": 360000,
           "roundPoints": 53,
           "lineupDate": 1793948979,
           "lineupCount": true
@@ -2263,8 +2237,8 @@
           "name": "Castriano Ronaldo",
           "points": 414,
           "position": 5,
-          "teamValue": 35600000,
-          "teamValueInc": -170000,
+          "teamValue": 35360000,
+          "teamValueInc": -240000,
           "roundPoints": 44,
           "lineupDate": 1793976707,
           "lineupCount": true
@@ -2274,8 +2248,8 @@
           "name": "AnceLuni",
           "points": 387,
           "position": 6,
-          "teamValue": 34090000,
-          "teamValueInc": 110000,
+          "teamValue": 32650000,
+          "teamValueInc": 200000,
           "roundPoints": 40,
           "lineupDate": 1793972653,
           "lineupCount": true
@@ -2285,8 +2259,8 @@
           "name": "Raphontino",
           "points": 398,
           "position": 7,
-          "teamValue": 56810000,
-          "teamValueInc": 340000,
+          "teamValue": 57220000,
+          "teamValueInc": 410000,
           "roundPoints": 17,
           "lineupDate": 1793970294,
           "lineupCount": true
@@ -2296,8 +2270,8 @@
           "name": "Danilo Stars",
           "points": 373,
           "position": 8,
-          "teamValue": 44710000,
-          "teamValueInc": 220000,
+          "teamValue": 44950000,
+          "teamValueInc": 240000,
           "roundPoints": 65,
           "lineupDate": 1793956833,
           "lineupCount": true
@@ -2307,8 +2281,8 @@
           "name": "Avaricius Jr.",
           "points": 360,
           "position": 9,
-          "teamValue": 44820000,
-          "teamValueInc": 430000,
+          "teamValue": 45230000,
+          "teamValueInc": 410000,
           "roundPoints": 47,
           "lineupDate": 1793885857,
           "lineupCount": true
@@ -2318,8 +2292,8 @@
           "name": "Puro Llorente",
           "points": 343,
           "position": 10,
-          "teamValue": 39470000,
-          "teamValueInc": 210000,
+          "teamValue": 39500000,
+          "teamValueInc": 180000,
           "roundPoints": 39,
           "lineupDate": 1793956714,
           "lineupCount": true
@@ -2329,8 +2303,8 @@
           "name": "CucuDaris",
           "points": 334,
           "position": 11,
-          "teamValue": 38380000,
-          "teamValueInc": 20000,
+          "teamValue": 36620000,
+          "teamValueInc": 130000,
           "roundPoints": 49,
           "lineupDate": 1793991580,
           "lineupCount": true
@@ -2340,8 +2314,8 @@
           "name": "Tano Amunt",
           "points": 336,
           "position": 12,
-          "teamValue": 36140000,
-          "teamValueInc": -180000,
+          "teamValue": 35980000,
+          "teamValueInc": -160000,
           "roundPoints": 36,
           "lineupDate": 1793992442,
           "lineupCount": true
@@ -2351,8 +2325,8 @@
           "name": "Sors",
           "points": 320,
           "position": 13,
-          "teamValue": 33900000,
-          "teamValueInc": 240000,
+          "teamValue": 46160000,
+          "teamValueInc": 330000,
           "roundPoints": 43,
           "lineupDate": 1793862535,
           "lineupCount": true
@@ -2362,8 +2336,8 @@
           "name": "Se vende Cuenta",
           "points": 304,
           "position": 14,
-          "teamValue": 24870000,
-          "teamValueInc": -100000,
+          "teamValue": 26350000,
+          "teamValueInc": -160000,
           "roundPoints": 38,
           "lineupDate": 1793988825,
           "lineupCount": true
@@ -2373,8 +2347,8 @@
           "name": "Sergchenko",
           "points": 285,
           "position": 15,
-          "teamValue": 23220000,
-          "teamValueInc": 40000,
+          "teamValue": 23300000,
+          "teamValueInc": 80000,
           "roundPoints": 48,
           "lineupDate": 1793961552,
           "lineupCount": true
@@ -2384,7 +2358,7 @@
           "name": "Celta de Viño",
           "points": 266,
           "position": 16,
-          "teamValue": 32160000,
+          "teamValue": 32340000,
           "teamValueInc": 180000,
           "roundPoints": 43,
           "lineupDate": 1793991003,
@@ -2750,8 +2724,8 @@
           "name": "Vicentine Zidane",
           "points": 545,
           "position": 1,
-          "teamValue": 82370000,
-          "teamValueInc": 670000,
+          "teamValue": 83010000,
+          "teamValueInc": 640000,
           "roundPoints": 58,
           "lineupDate": 1795102718,
           "lineupCount": true
@@ -2761,8 +2735,8 @@
           "name": "Kingsquare",
           "points": 498,
           "position": 2,
-          "teamValue": 52390000,
-          "teamValueInc": -140000,
+          "teamValue": 52210000,
+          "teamValueInc": -180000,
           "roundPoints": 44,
           "lineupDate": 1795162382,
           "lineupCount": true
@@ -2772,8 +2746,8 @@
           "name": "Josisi mourinho",
           "points": 467,
           "position": 3,
-          "teamValue": 62570000,
-          "teamValueInc": 160000,
+          "teamValue": 62770000,
+          "teamValueInc": 200000,
           "roundPoints": 56,
           "lineupDate": 1795068425,
           "lineupCount": true
@@ -2783,8 +2757,8 @@
           "name": "Cardonistas",
           "points": 458,
           "position": 4,
-          "teamValue": 48650000,
-          "teamValueInc": 350000,
+          "teamValue": 49010000,
+          "teamValueInc": 360000,
           "roundPoints": 62,
           "lineupDate": 1795024212,
           "lineupCount": true
@@ -2794,8 +2768,8 @@
           "name": "Castriano Ronaldo",
           "points": 449,
           "position": 5,
-          "teamValue": 35600000,
-          "teamValueInc": -170000,
+          "teamValue": 35360000,
+          "teamValueInc": -240000,
           "roundPoints": 35,
           "lineupDate": 1795166230,
           "lineupCount": true
@@ -2805,8 +2779,8 @@
           "name": "AnceLuni",
           "points": 442,
           "position": 6,
-          "teamValue": 34090000,
-          "teamValueInc": 110000,
+          "teamValue": 32650000,
+          "teamValueInc": 200000,
           "roundPoints": 55,
           "lineupDate": 1795196227,
           "lineupCount": true
@@ -2816,8 +2790,8 @@
           "name": "Raphontino",
           "points": 440,
           "position": 7,
-          "teamValue": 56810000,
-          "teamValueInc": 340000,
+          "teamValue": 57220000,
+          "teamValueInc": 410000,
           "roundPoints": 42,
           "lineupDate": 1794994777,
           "lineupCount": true
@@ -2827,8 +2801,8 @@
           "name": "Danilo Stars",
           "points": 423,
           "position": 8,
-          "teamValue": 44710000,
-          "teamValueInc": 220000,
+          "teamValue": 44950000,
+          "teamValueInc": 240000,
           "roundPoints": 50,
           "lineupDate": 1795154982,
           "lineupCount": true
@@ -2838,8 +2812,8 @@
           "name": "Avaricius Jr.",
           "points": 394,
           "position": 9,
-          "teamValue": 44820000,
-          "teamValueInc": 430000,
+          "teamValue": 45230000,
+          "teamValueInc": 410000,
           "roundPoints": 34,
           "lineupDate": 1795163567,
           "lineupCount": true
@@ -2849,8 +2823,8 @@
           "name": "Puro Llorente",
           "points": 386,
           "position": 10,
-          "teamValue": 39470000,
-          "teamValueInc": 210000,
+          "teamValue": 39500000,
+          "teamValueInc": 180000,
           "roundPoints": 43,
           "lineupDate": 1795157005,
           "lineupCount": true
@@ -2860,8 +2834,8 @@
           "name": "CucuDaris",
           "points": 381,
           "position": 11,
-          "teamValue": 38380000,
-          "teamValueInc": 20000,
+          "teamValue": 36620000,
+          "teamValueInc": 130000,
           "roundPoints": 47,
           "lineupDate": 1795079374,
           "lineupCount": true
@@ -2871,8 +2845,8 @@
           "name": "Tano Amunt",
           "points": 374,
           "position": 12,
-          "teamValue": 36140000,
-          "teamValueInc": -180000,
+          "teamValue": 35980000,
+          "teamValueInc": -160000,
           "roundPoints": 38,
           "lineupDate": 1794295727,
           "lineupCount": true
@@ -2882,8 +2856,8 @@
           "name": "Sors",
           "points": 353,
           "position": 13,
-          "teamValue": 33900000,
-          "teamValueInc": 240000,
+          "teamValue": 46160000,
+          "teamValueInc": 330000,
           "roundPoints": 33,
           "lineupDate": 1795201594,
           "lineupCount": true
@@ -2893,8 +2867,8 @@
           "name": "Se vende Cuenta",
           "points": 338,
           "position": 14,
-          "teamValue": 24870000,
-          "teamValueInc": -100000,
+          "teamValue": 26350000,
+          "teamValueInc": -160000,
           "roundPoints": 34,
           "lineupDate": 1795094237,
           "lineupCount": true
@@ -2904,8 +2878,8 @@
           "name": "Sergchenko",
           "points": 328,
           "position": 15,
-          "teamValue": 23220000,
-          "teamValueInc": 40000,
+          "teamValue": 23300000,
+          "teamValueInc": 80000,
           "roundPoints": 43,
           "lineupDate": 1795168285,
           "lineupCount": true
@@ -2915,7 +2889,7 @@
           "name": "Celta de Viño",
           "points": 322,
           "position": 16,
-          "teamValue": 32160000,
+          "teamValue": 32340000,
           "teamValueInc": 180000,
           "roundPoints": 56,
           "lineupDate": 1794986498,
@@ -3334,8 +3308,8 @@
           "name": "Vicentine Zidane",
           "points": 545,
           "position": 1,
-          "teamValue": 82370000,
-          "teamValueInc": 670000,
+          "teamValue": 83010000,
+          "teamValueInc": 640000,
           "lineupDate": 1795603341,
           "lineupCount": true
         },
@@ -3344,8 +3318,8 @@
           "name": "Kingsquare",
           "points": 498,
           "position": 2,
-          "teamValue": 52390000,
-          "teamValueInc": -140000,
+          "teamValue": 52210000,
+          "teamValueInc": -180000,
           "lineupDate": 1795635757,
           "lineupCount": true
         },
@@ -3354,8 +3328,8 @@
           "name": "Josisi mourinho",
           "points": 467,
           "position": 3,
-          "teamValue": 62570000,
-          "teamValueInc": 160000,
+          "teamValue": 62770000,
+          "teamValueInc": 200000,
           "lineupDate": 1795768899,
           "lineupCount": true
         },
@@ -3364,8 +3338,8 @@
           "name": "Cardonistas",
           "points": 458,
           "position": 4,
-          "teamValue": 48650000,
-          "teamValueInc": 350000,
+          "teamValue": 49010000,
+          "teamValueInc": 360000,
           "lineupDate": 1795761314,
           "lineupCount": true
         },
@@ -3374,8 +3348,8 @@
           "name": "Castriano Ronaldo",
           "points": 449,
           "position": 5,
-          "teamValue": 35600000,
-          "teamValueInc": -170000,
+          "teamValue": 35360000,
+          "teamValueInc": -240000,
           "lineupDate": 1795809117,
           "lineupCount": true
         },
@@ -3384,8 +3358,8 @@
           "name": "AnceLuni",
           "points": 442,
           "position": 6,
-          "teamValue": 34090000,
-          "teamValueInc": 110000,
+          "teamValue": 32650000,
+          "teamValueInc": 200000,
           "lineupDate": 1795806207,
           "lineupCount": true
         },
@@ -3394,8 +3368,8 @@
           "name": "Raphontino",
           "points": 440,
           "position": 7,
-          "teamValue": 56810000,
-          "teamValueInc": 340000,
+          "teamValue": 57220000,
+          "teamValueInc": 410000,
           "lineupDate": 1795731608,
           "lineupCount": true
         },
@@ -3404,8 +3378,8 @@
           "name": "Danilo Stars",
           "points": 423,
           "position": 8,
-          "teamValue": 44710000,
-          "teamValueInc": 220000,
+          "teamValue": 44950000,
+          "teamValueInc": 240000,
           "lineupDate": 1795767055,
           "lineupCount": true
         },
@@ -3414,8 +3388,8 @@
           "name": "Avaricius Jr.",
           "points": 394,
           "position": 9,
-          "teamValue": 44820000,
-          "teamValueInc": 430000,
+          "teamValue": 45230000,
+          "teamValueInc": 410000,
           "lineupDate": 1795807673,
           "lineupCount": true
         },
@@ -3424,8 +3398,8 @@
           "name": "Puro Llorente",
           "points": 386,
           "position": 10,
-          "teamValue": 39470000,
-          "teamValueInc": 210000,
+          "teamValue": 39500000,
+          "teamValueInc": 180000,
           "lineupDate": 1795720887,
           "lineupCount": true
         },
@@ -3434,8 +3408,8 @@
           "name": "CucuDaris",
           "points": 381,
           "position": 11,
-          "teamValue": 38380000,
-          "teamValueInc": 20000,
+          "teamValue": 36620000,
+          "teamValueInc": 130000,
           "lineupDate": 1795695248,
           "lineupCount": true
         },
@@ -3444,8 +3418,8 @@
           "name": "Tano Amunt",
           "points": 374,
           "position": 12,
-          "teamValue": 36140000,
-          "teamValueInc": -180000,
+          "teamValue": 35980000,
+          "teamValueInc": -160000,
           "lineupDate": 1794295727,
           "lineupCount": true
         },
@@ -3454,8 +3428,8 @@
           "name": "Sors",
           "points": 353,
           "position": 13,
-          "teamValue": 33900000,
-          "teamValueInc": 240000,
+          "teamValue": 46160000,
+          "teamValueInc": 330000,
           "lineupDate": 1795766358,
           "lineupCount": true
         },
@@ -3464,8 +3438,8 @@
           "name": "Se vende Cuenta",
           "points": 338,
           "position": 14,
-          "teamValue": 24870000,
-          "teamValueInc": -100000,
+          "teamValue": 26350000,
+          "teamValueInc": -160000,
           "lineupDate": 1795806142,
           "lineupCount": true
         },
@@ -3474,8 +3448,8 @@
           "name": "Sergchenko",
           "points": 328,
           "position": 15,
-          "teamValue": 23220000,
-          "teamValueInc": 40000,
+          "teamValue": 23300000,
+          "teamValueInc": 80000,
           "lineupDate": 1795772027,
           "lineupCount": true
         },
@@ -3484,7 +3458,7 @@
           "name": "Celta de Viño",
           "points": 322,
           "position": 16,
-          "teamValue": 32160000,
+          "teamValue": 32340000,
           "teamValueInc": 180000,
           "lineupDate": 1795788935,
           "lineupCount": true
@@ -3830,11 +3804,11 @@
         },
         {
           "date": 1796068800,
-          "status": "preview",
+          "status": "finished",
           "home": "Espanyol",
           "away": "Getafe",
-          "homeScore": null,
-          "awayScore": null
+          "homeScore": 0,
+          "awayScore": 0
         }
       ]
     },
@@ -3849,127 +3823,127 @@
           "name": "Vicentine Zidane",
           "points": 545,
           "position": 1,
-          "teamValue": 82370000,
-          "teamValueInc": 670000
+          "teamValue": 83010000,
+          "teamValueInc": 640000
         },
         {
           "id": 10477021,
           "name": "Kingsquare",
           "points": 498,
           "position": 2,
-          "teamValue": 52390000,
-          "teamValueInc": -140000
+          "teamValue": 52210000,
+          "teamValueInc": -180000
         },
         {
           "id": 10476492,
           "name": "Josisi mourinho",
           "points": 467,
           "position": 3,
-          "teamValue": 62570000,
-          "teamValueInc": 160000
+          "teamValue": 62770000,
+          "teamValueInc": 200000
         },
         {
           "id": 10476303,
           "name": "Cardonistas",
           "points": 458,
           "position": 4,
-          "teamValue": 48650000,
-          "teamValueInc": 350000
+          "teamValue": 49010000,
+          "teamValueInc": 360000
         },
         {
           "id": 10477082,
           "name": "Castriano Ronaldo",
           "points": 449,
           "position": 5,
-          "teamValue": 35600000,
-          "teamValueInc": -170000
+          "teamValue": 35360000,
+          "teamValueInc": -240000
         },
         {
           "id": 11801799,
           "name": "AnceLuni",
           "points": 442,
           "position": 6,
-          "teamValue": 34090000,
-          "teamValueInc": 110000
+          "teamValue": 32650000,
+          "teamValueInc": 200000
         },
         {
           "id": 10474235,
           "name": "Raphontino",
           "points": 440,
           "position": 7,
-          "teamValue": 56810000,
-          "teamValueInc": 340000
+          "teamValue": 57220000,
+          "teamValueInc": 410000
         },
         {
           "id": 10474962,
           "name": "Danilo Stars",
           "points": 423,
           "position": 8,
-          "teamValue": 44710000,
-          "teamValueInc": 220000
+          "teamValue": 44950000,
+          "teamValueInc": 240000
         },
         {
           "id": 10473980,
           "name": "Avaricius Jr.",
           "points": 394,
           "position": 9,
-          "teamValue": 44820000,
-          "teamValueInc": 430000
+          "teamValue": 45230000,
+          "teamValueInc": 410000
         },
         {
           "id": 11958892,
           "name": "Puro Llorente",
           "points": 386,
           "position": 10,
-          "teamValue": 39470000,
-          "teamValueInc": 210000
+          "teamValue": 39500000,
+          "teamValueInc": 180000
         },
         {
           "id": 10476218,
           "name": "CucuDaris",
           "points": 381,
           "position": 11,
-          "teamValue": 38380000,
-          "teamValueInc": 20000
+          "teamValue": 36620000,
+          "teamValueInc": 130000
         },
         {
           "id": 10476715,
           "name": "Tano Amunt",
           "points": 374,
           "position": 12,
-          "teamValue": 36140000,
-          "teamValueInc": -180000
+          "teamValue": 35980000,
+          "teamValueInc": -160000
         },
         {
           "id": 10476987,
           "name": "Sors",
           "points": 353,
           "position": 13,
-          "teamValue": 33900000,
-          "teamValueInc": 240000
+          "teamValue": 46160000,
+          "teamValueInc": 330000
         },
         {
           "id": 14250281,
           "name": "Se vende Cuenta",
           "points": 338,
           "position": 14,
-          "teamValue": 24870000,
-          "teamValueInc": -100000
+          "teamValue": 26350000,
+          "teamValueInc": -160000
         },
         {
           "id": 14250371,
           "name": "Sergchenko",
           "points": 328,
           "position": 15,
-          "teamValue": 23220000,
-          "teamValueInc": 40000
+          "teamValue": 23300000,
+          "teamValueInc": 80000
         },
         {
           "id": 13012799,
           "name": "Celta de Viño",
           "points": 322,
           "position": 16,
-          "teamValue": 32160000,
+          "teamValue": 32340000,
           "teamValueInc": 180000
         }
       ],
@@ -4049,7 +4023,7 @@
       "games": [
         {
           "date": 1796414400,
-          "status": "pending",
+          "status": "preview",
           "home": "Alavés",
           "away": "Espanyol",
           "homeScore": null,
@@ -4140,127 +4114,127 @@
           "name": "Vicentine Zidane",
           "points": 545,
           "position": 1,
-          "teamValue": 82370000,
-          "teamValueInc": 670000
+          "teamValue": 83010000,
+          "teamValueInc": 640000
         },
         {
           "id": 10477021,
           "name": "Kingsquare",
           "points": 498,
           "position": 2,
-          "teamValue": 52390000,
-          "teamValueInc": -140000
+          "teamValue": 52210000,
+          "teamValueInc": -180000
         },
         {
           "id": 10476492,
           "name": "Josisi mourinho",
           "points": 467,
           "position": 3,
-          "teamValue": 62570000,
-          "teamValueInc": 160000
+          "teamValue": 62770000,
+          "teamValueInc": 200000
         },
         {
           "id": 10476303,
           "name": "Cardonistas",
           "points": 458,
           "position": 4,
-          "teamValue": 48650000,
-          "teamValueInc": 350000
+          "teamValue": 49010000,
+          "teamValueInc": 360000
         },
         {
           "id": 10477082,
           "name": "Castriano Ronaldo",
           "points": 449,
           "position": 5,
-          "teamValue": 35600000,
-          "teamValueInc": -170000
+          "teamValue": 35360000,
+          "teamValueInc": -240000
         },
         {
           "id": 11801799,
           "name": "AnceLuni",
           "points": 442,
           "position": 6,
-          "teamValue": 34090000,
-          "teamValueInc": 110000
+          "teamValue": 32650000,
+          "teamValueInc": 200000
         },
         {
           "id": 10474235,
           "name": "Raphontino",
           "points": 440,
           "position": 7,
-          "teamValue": 56810000,
-          "teamValueInc": 340000
+          "teamValue": 57220000,
+          "teamValueInc": 410000
         },
         {
           "id": 10474962,
           "name": "Danilo Stars",
           "points": 423,
           "position": 8,
-          "teamValue": 44710000,
-          "teamValueInc": 220000
+          "teamValue": 44950000,
+          "teamValueInc": 240000
         },
         {
           "id": 10473980,
           "name": "Avaricius Jr.",
           "points": 394,
           "position": 9,
-          "teamValue": 44820000,
-          "teamValueInc": 430000
+          "teamValue": 45230000,
+          "teamValueInc": 410000
         },
         {
           "id": 11958892,
           "name": "Puro Llorente",
           "points": 386,
           "position": 10,
-          "teamValue": 39470000,
-          "teamValueInc": 210000
+          "teamValue": 39500000,
+          "teamValueInc": 180000
         },
         {
           "id": 10476218,
           "name": "CucuDaris",
           "points": 381,
           "position": 11,
-          "teamValue": 38380000,
-          "teamValueInc": 20000
+          "teamValue": 36620000,
+          "teamValueInc": 130000
         },
         {
           "id": 10476715,
           "name": "Tano Amunt",
           "points": 374,
           "position": 12,
-          "teamValue": 36140000,
-          "teamValueInc": -180000
+          "teamValue": 35980000,
+          "teamValueInc": -160000
         },
         {
           "id": 10476987,
           "name": "Sors",
           "points": 353,
           "position": 13,
-          "teamValue": 33900000,
-          "teamValueInc": 240000
+          "teamValue": 46160000,
+          "teamValueInc": 330000
         },
         {
           "id": 14250281,
           "name": "Se vende Cuenta",
           "points": 338,
           "position": 14,
-          "teamValue": 24870000,
-          "teamValueInc": -100000
+          "teamValue": 26350000,
+          "teamValueInc": -160000
         },
         {
           "id": 14250371,
           "name": "Sergchenko",
           "points": 328,
           "position": 15,
-          "teamValue": 23220000,
-          "teamValueInc": 40000
+          "teamValue": 23300000,
+          "teamValueInc": 80000
         },
         {
           "id": 13012799,
           "name": "Celta de Viño",
           "points": 322,
           "position": 16,
-          "teamValue": 32160000,
+          "teamValue": 32340000,
           "teamValueInc": 180000
         }
       ],
@@ -4513,7 +4487,19 @@
           ]
         },
         "canonicalURL": "string",
-        "news": [],
+        "news": [
+          {
+            "id": "number",
+            "source": "string",
+            "title": "string",
+            "url": "string",
+            "date": "number",
+            "photo": "string",
+            "video": "string",
+            "comments": "number"
+          },
+          "×1"
+        ],
         "sponsor": {
           "ad": "string"
         }
@@ -5174,289 +5160,318 @@
       }
     },
     "roundPlayerPoints": {
-      "20": 8,
-      "33": 7,
-      "129": 2,
-      "163": 6,
-      "429": 8,
-      "897": 9,
-      "947": 0,
-      "1074": 3,
-      "1083": 3,
-      "1125": 5,
-      "1249": 3,
-      "1462": 3,
-      "1523": 1,
-      "1599": 6,
-      "1602": 8,
-      "1612": 3,
-      "1613": 2,
-      "1676": -4,
-      "1760": 8,
-      "1844": 0,
-      "1876": 0,
-      "1897": -3,
-      "1927": 0,
-      "1952": -1,
-      "1969": 5,
-      "1995": 5,
-      "2001": 0,
-      "2009": -2,
-      "2055": 8,
-      "2184": 3,
-      "2247": 6,
-      "2476": 9,
-      "2480": 0,
-      "2597": 1,
-      "2600": 4,
-      "2603": 10,
-      "3159": 12,
-      "4245": 8,
+      "11": 12,
+      "20": 3,
+      "33": 1,
+      "129": 6,
+      "163": 9,
+      "429": 11,
+      "897": 7,
+      "947": 4,
+      "1074": 2,
+      "1083": 4,
+      "1125": 2,
+      "1249": 5,
+      "1462": 5,
+      "1523": 4,
+      "1599": 9,
+      "1602": 13,
+      "1612": 7,
+      "1613": 0,
+      "1676": 3,
+      "1760": 7,
+      "1844": 1,
+      "1876": 5,
+      "1897": -5,
+      "1927": 1,
+      "1952": 3,
+      "1969": -1,
+      "1995": 10,
+      "2001": 3,
+      "2009": 1,
+      "2055": 9,
+      "2184": 6,
+      "2247": 2,
+      "2368": 1,
+      "2476": 4,
+      "2480": -2,
+      "2597": 0,
+      "2600": 6,
+      "2603": 5,
+      "3159": 13,
+      "4245": 4,
       "5069": 3,
-      "5220": 3,
-      "5352": 0,
-      "5534": 0,
-      "5678": 7,
-      "5697": 6,
-      "5807": 11,
-      "6259": 9,
-      "6792": 4,
-      "6837": 1,
-      "7003": -6,
-      "8503": 15,
+      "5220": 0,
+      "5352": 2,
+      "5534": 1,
+      "5678": 9,
+      "5697": 8,
+      "5807": 4,
+      "6259": 6,
+      "6792": 2,
+      "6837": 3,
+      "7003": -2,
+      "8503": 12,
       "8555": 5,
       "8747": 3,
-      "9402": 8,
+      "9045": 7,
+      "9402": 4,
       "9480": 0,
-      "9887": 12,
-      "10158": 3,
-      "10276": 6,
-      "10745": 0,
-      "11633": 1,
-      "11677": 1,
-      "12221": 7,
-      "12403": 6,
-      "12596": -1,
-      "12734": 8,
-      "14630": 3,
-      "14800": 9,
+      "9887": 14,
+      "10158": 7,
+      "10245": -1,
+      "10276": 3,
+      "10745": 4,
+      "10997": 2,
+      "11633": 2,
+      "11677": 7,
+      "11800": 4,
+      "12221": 3,
+      "12403": 2,
+      "12596": 2,
+      "12734": 7,
+      "14466": 2,
+      "14630": -1,
+      "14800": 3,
       "15396": 5,
-      "15410": 5,
-      "15430": 14,
-      "15568": 4,
-      "15719": 2,
-      "16738": 0,
-      "16889": 6,
-      "17021": -2,
+      "15410": 6,
+      "15430": 12,
+      "15568": 8,
+      "15719": 3,
+      "16317": 4,
+      "16738": 1,
+      "16889": 7,
+      "17021": 1,
       "17057": 16,
-      "17121": 1,
-      "17369": 0,
-      "17442": 6,
-      "17482": 1,
-      "17645": 6,
-      "17687": 6,
-      "17756": 4,
-      "17937": 14,
-      "18128": 2,
+      "17121": 4,
+      "17148": 4,
+      "17369": -2,
+      "17442": 5,
+      "17482": 2,
+      "17645": 1,
+      "17687": 5,
+      "17756": 5,
+      "17937": 9,
+      "18128": 6,
       "18174": 2,
       "18251": 3,
-      "18382": 1,
-      "18397": 15,
-      "18398": 3,
-      "18564": 12,
-      "18570": 5,
-      "18945": 10,
-      "19141": 6,
-      "19192": 4,
-      "19299": 0,
-      "19441": 11,
-      "19485": 6,
-      "19547": 7,
-      "19577": 6,
+      "18382": -1,
+      "18397": 12,
+      "18398": 7,
+      "18564": 10,
+      "18570": 8,
+      "18916": 4,
+      "18945": 9,
+      "19141": 5,
+      "19192": 10,
+      "19299": 3,
+      "19441": 8,
+      "19485": 4,
+      "19547": 4,
+      "19577": 7,
       "19614": 1,
-      "19693": -1,
-      "20102": 0,
-      "20969": 6,
-      "21008": 12,
-      "21033": -1,
-      "21084": 3,
-      "21132": 5,
-      "22061": 4,
-      "23840": 11,
-      "24197": 1,
-      "24326": 1,
-      "24336": 3,
-      "24474": 5,
-      "24509": 2,
-      "24732": 5,
-      "24979": 2,
-      "25127": 5,
-      "25384": 8,
-      "25398": 3,
-      "25403": 2,
-      "25677": 5,
-      "25769": 10,
-      "25777": 6,
-      "25815": 4,
+      "19693": 1,
+      "19862": 1,
+      "20102": 3,
+      "20969": 3,
+      "21008": 17,
+      "21033": 7,
+      "21084": 10,
+      "21132": 4,
+      "22061": 0,
+      "23840": 4,
+      "24197": 7,
+      "24326": 3,
+      "24336": 1,
+      "24474": -2,
+      "24509": -1,
+      "24732": 6,
+      "24979": 4,
+      "25127": 7,
+      "25322": 2,
+      "25384": 7,
+      "25392": 1,
+      "25398": 0,
+      "25403": 4,
+      "25677": 6,
+      "25769": 8,
+      "25777": 4,
+      "25815": 2,
       "26048": -1,
-      "26077": 0,
-      "26095": 3,
-      "26271": 18,
-      "26276": 9,
-      "26344": 7,
-      "26360": 2,
-      "26566": 5,
-      "26592": 4,
-      "26678": 4,
+      "26077": 1,
+      "26092": 8,
+      "26095": -2,
+      "26131": 9,
+      "26271": 20,
+      "26276": 7,
+      "26344": 2,
+      "26360": 1,
+      "26566": 4,
+      "26592": 8,
+      "26678": 1,
       "26879": 4,
-      "26930": 20,
-      "27591": 3,
-      "27929": 5,
-      "27996": 7,
-      "28087": 2,
-      "28115": 6,
-      "28282": 7,
-      "29184": 5,
-      "29185": -1,
-      "29661": 11,
-      "30081": 2,
-      "30123": 3,
-      "30141": 7,
-      "30477": 0,
-      "30487": 1,
-      "30493": 3,
-      "30495": 1,
-      "30510": 9,
-      "30789": 5,
-      "31018": 5,
-      "31027": 8,
-      "31475": 2,
+      "26930": 18,
+      "27591": 5,
+      "27929": 7,
+      "27996": 3,
+      "28087": 4,
+      "28103": 8,
+      "28115": 4,
+      "28282": 6,
+      "29184": -1,
+      "29185": -2,
+      "29661": 8,
+      "30081": 1,
+      "30123": 7,
+      "30141": 2,
+      "30334": 6,
+      "30477": 6,
+      "30487": 8,
+      "30493": 2,
+      "30495": -1,
+      "30502": 5,
+      "30510": 3,
+      "30789": 7,
+      "31018": 7,
+      "31027": 9,
+      "31475": 5,
       "31989": -1,
       "32020": 4,
-      "32120": -1,
-      "32135": 2,
-      "32338": 10,
-      "32363": 10,
-      "32435": 5,
-      "32440": 6,
-      "32460": 6,
-      "32629": 3,
-      "33447": 7,
-      "33473": -2,
-      "33531": -2,
-      "33694": 5,
-      "33697": 2,
-      "33871": 4,
-      "33970": 4,
-      "34111": 9,
-      "34127": 0,
-      "34469": 8,
-      "34483": 1,
-      "34527": 13,
-      "34557": 16,
-      "34599": 6,
-      "34717": 4,
-      "34802": 6,
-      "35055": 6,
+      "32120": 1,
+      "32135": 8,
+      "32338": 3,
+      "32363": 6,
+      "32435": 3,
+      "32440": 4,
+      "32460": 0,
+      "32629": 2,
+      "33447": 8,
+      "33473": 6,
+      "33531": -1,
+      "33694": 4,
+      "33697": 1,
+      "33871": 3,
+      "33970": 3,
+      "34111": 7,
+      "34127": 6,
+      "34469": 10,
+      "34483": -1,
+      "34527": 12,
+      "34557": 13,
+      "34599": 8,
+      "34717": 3,
+      "34802": 14,
+      "35055": 5,
       "35116": 5,
-      "35171": 0,
-      "35344": 3,
-      "35408": 1,
-      "35606": 0,
-      "35615": 6,
-      "35706": 12,
-      "35763": 15,
+      "35171": 4,
+      "35344": 5,
+      "35408": -1,
+      "35606": 2,
+      "35615": 9,
+      "35678": 2,
+      "35706": 10,
+      "35763": 14,
       "35770": 7,
-      "37416": 3,
-      "37488": 6,
-      "37495": 3,
-      "37525": 6,
-      "37600": 3,
-      "37711": 0,
-      "37719": -1,
-      "37723": 1,
-      "37724": 3,
-      "37726": 10,
-      "37733": 2,
-      "37739": 1,
-      "37863": 2,
+      "37416": 0,
+      "37488": 4,
+      "37495": 0,
+      "37525": 1,
+      "37600": 0,
+      "37644": 3,
+      "37711": 3,
+      "37719": 4,
+      "37723": 3,
+      "37724": 5,
+      "37726": 2,
+      "37733": 3,
+      "37739": 7,
+      "37863": 5,
       "37897": 1,
-      "37898": 11,
-      "38072": -2,
-      "38194": 3,
-      "38290": 2,
-      "38355": 9,
-      "38405": 2,
-      "38422": -3,
-      "38433": 3,
-      "38449": -2,
-      "38457": 3,
-      "38493": 7,
-      "38854": 4,
-      "38875": 2,
-      "38962": 20,
-      "39357": 5,
-      "39386": 0,
-      "39431": 0,
-      "39813": 2,
-      "39874": 0,
+      "37898": 15,
+      "38072": 2,
+      "38194": 1,
+      "38290": 4,
+      "38308": 8,
+      "38355": 10,
+      "38405": 6,
+      "38422": 1,
+      "38433": 5,
+      "38449": 2,
+      "38457": 5,
+      "38493": 0,
+      "38854": 0,
+      "38875": 9,
+      "38962": 17,
+      "39357": -2,
+      "39386": 2,
+      "39431": 6,
+      "39792": -2,
+      "39801": 5,
+      "39804": 10,
+      "39813": 4,
+      "39874": -1,
       "39885": 11,
-      "39901": 5,
-      "39924": 8,
-      "40010": 9,
-      "40552": 4,
-      "40910": 0,
-      "40911": 3,
-      "40952": 5,
-      "41031": -4,
-      "41072": 0,
-      "41073": 9,
-      "41076": 3,
-      "41077": 4,
-      "41082": 1,
-      "41086": 9,
-      "41087": 1,
-      "41092": 6,
+      "39901": 6,
+      "39924": 9,
+      "40010": 12,
+      "40552": 1,
+      "40910": 2,
+      "40911": 2,
+      "40952": 2,
+      "41031": 3,
+      "41072": 1,
+      "41073": 6,
+      "41076": -1,
+      "41077": 5,
+      "41082": -3,
+      "41086": 2,
+      "41087": 6,
+      "41092": 4,
       "41098": -1,
-      "41101": 3,
-      "41200": 12,
-      "41270": 1,
-      "41385": -3,
-      "41411": 4,
-      "41412": 6,
-      "41413": 4,
-      "41416": 0,
-      "41418": -2,
-      "41419": 3,
-      "41420": 6,
+      "41101": 1,
+      "41200": 6,
+      "41270": 6,
+      "41385": 2,
+      "41411": 1,
+      "41412": 3,
+      "41413": 7,
+      "41416": 2,
+      "41418": -4,
+      "41419": 0,
+      "41420": 0,
       "41560": 3,
-      "41565": 5,
+      "41565": 4,
       "41566": 6,
-      "41609": 3,
-      "41684": 5,
-      "41873": 3,
-      "41940": 7,
-      "42277": 6,
+      "41606": 0,
+      "41609": 8,
+      "41684": 13,
+      "41873": -2,
+      "41940": 4,
+      "42277": 9,
+      "42390": 8,
       "42425": 7,
-      "42444": 1,
-      "42557": 4,
-      "42610": 11,
-      "42748": 3,
+      "42444": 0,
+      "42557": -2,
+      "42610": 15,
+      "42726": -1,
+      "42748": -2,
       "42814": 1,
-      "43171": 4,
-      "43172": 2,
-      "43185": 2,
-      "43259": 7,
-      "43262": 7,
-      "43263": -4,
-      "43264": 5,
-      "43268": 2,
-      "43269": 4,
-      "43271": 9,
+      "43171": 0,
+      "43172": 7,
+      "43185": 1,
+      "43259": 8,
+      "43261": 2,
+      "43262": 10,
+      "43263": 4,
+      "43264": 2,
+      "43268": -2,
+      "43269": -1,
+      "43271": 13,
       "43272": 8,
-      "43282": 4,
-      "43473": 1,
-      "43474": 1
+      "43282": 8,
+      "43458": 6,
+      "43473": 7,
+      "43474": -1
     },
     "playerPoints": {},
     "games": [
@@ -5508,7 +5523,7 @@
       {
         "id": 50843,
         "http": 400,
-        "status": "preview"
+        "status": "finished"
       }
     ]
   },
@@ -5524,11 +5539,11 @@
     },
     "types": [
       "adminText",
+      "market",
+      "bettingPool",
       "transfer",
       "clauseIncrement",
-      "market",
       "roundStarted",
-      "bettingPool",
       "playerMovements",
       "roundFinished",
       "exchange",
@@ -5541,6 +5556,78 @@
       "seasonFinished"
     ],
     "entries": [
+      {
+        "type": "market",
+        "date": 1796105060,
+        "content": [
+          {
+            "player": 41200,
+            "from": null,
+            "to": "Sors",
+            "amount": 12158000
+          },
+          {
+            "player": 27995,
+            "from": null,
+            "to": "Sors",
+            "amount": 240001
+          }
+        ]
+      },
+      {
+        "type": "transfer",
+        "date": 1796054783,
+        "content": [
+          {
+            "player": 41031,
+            "from": "AnceLuni",
+            "to": "Se vende Cuenta",
+            "amount": 1680000
+          }
+        ]
+      },
+      {
+        "type": "transfer",
+        "date": 1796051255,
+        "content": [
+          {
+            "player": 42605,
+            "from": "Puro Llorente",
+            "to": null,
+            "amount": 155200
+          }
+        ]
+      },
+      {
+        "type": "clauseIncrement",
+        "date": 1796039599,
+        "content": [
+          {
+            "player": 6259,
+            "from": null,
+            "to": null,
+            "amount": 567000
+          },
+          {
+            "player": 39813,
+            "from": null,
+            "to": null,
+            "amount": 196673
+          }
+        ]
+      },
+      {
+        "type": "transfer",
+        "date": 1796039382,
+        "content": [
+          {
+            "player": 40952,
+            "from": "CucuDaris",
+            "to": null,
+            "amount": 1952300
+          }
+        ]
+      },
       {
         "type": "transfer",
         "date": 1796029447,
@@ -23310,19 +23397,19 @@
       "position": 1,
       "status": "ok",
       "fitness": [
+        10,
         4,
         9,
         4,
-        -2,
-        7
+        -2
       ],
-      "points": 72,
-      "price": 4080000,
-      "priceIncrement": 10000,
+      "points": 82,
+      "price": 4100000,
+      "priceIncrement": 20000,
       "playedHome": 7,
-      "playedAway": 6,
+      "playedAway": 7,
       "pointsHome": 43,
-      "pointsAway": 29,
+      "pointsAway": 39,
       "pointsLastSeason": 196
     },
     "20": {
@@ -23339,8 +23426,8 @@
         "injured"
       ],
       "points": 56,
-      "price": 6020000,
-      "priceIncrement": 20000,
+      "price": 6050000,
+      "priceIncrement": 30000,
       "playedHome": 4,
       "playedAway": 7,
       "pointsHome": 24,
@@ -23361,7 +23448,7 @@
         4
       ],
       "points": 61,
-      "price": 2980000,
+      "price": 3010000,
       "priceIncrement": 30000,
       "playedHome": 6,
       "playedAway": 6,
@@ -23376,15 +23463,15 @@
       "position": 4,
       "status": "ok",
       "fitness": [
+        null,
         1,
         null,
         null,
-        2,
-        1
+        2
       ],
       "points": 6,
-      "price": 370000,
-      "priceIncrement": 0,
+      "price": 360000,
+      "priceIncrement": -10000,
       "playedHome": 3,
       "playedAway": 2,
       "pointsHome": 2,
@@ -23405,7 +23492,7 @@
         null
       ],
       "points": 17,
-      "price": 740000,
+      "price": 730000,
       "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 3,
@@ -23427,8 +23514,8 @@
         3
       ],
       "points": 48,
-      "price": 2590000,
-      "priceIncrement": -30000,
+      "price": 2550000,
+      "priceIncrement": -40000,
       "playedHome": 7,
       "playedAway": 4,
       "pointsHome": 28,
@@ -23449,8 +23536,8 @@
         5
       ],
       "points": 84,
-      "price": 13270000,
-      "priceIncrement": 130000,
+      "price": 13410000,
+      "priceIncrement": 140000,
       "playedHome": 6,
       "playedAway": 5,
       "pointsHome": 37,
@@ -23508,15 +23595,15 @@
       "position": 2,
       "status": "ok",
       "fitness": [
+        null,
         3,
         1,
         2,
-        -2,
-        2
+        -2
       ],
       "points": 6,
-      "price": 380000,
-      "priceIncrement": 0,
+      "price": 370000,
+      "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 5,
       "pointsHome": 9,
@@ -23537,8 +23624,8 @@
         16
       ],
       "points": 84,
-      "price": 6590000,
-      "priceIncrement": 70000,
+      "price": 6670000,
+      "priceIncrement": 80000,
       "playedHome": 7,
       "playedAway": 6,
       "pointsHome": 36,
@@ -23559,8 +23646,8 @@
         8
       ],
       "points": 56,
-      "price": 3800000,
-      "priceIncrement": 20000,
+      "price": 3830000,
+      "priceIncrement": 30000,
       "playedHome": 7,
       "playedAway": 7,
       "pointsHome": 34,
@@ -23581,7 +23668,7 @@
         15
       ],
       "points": 49,
-      "price": 2770000,
+      "price": 2720000,
       "priceIncrement": -50000,
       "playedHome": 7,
       "playedAway": 4,
@@ -23603,7 +23690,7 @@
         "injured"
       ],
       "points": 64,
-      "price": 4080000,
+      "price": 4110000,
       "priceIncrement": 30000,
       "playedHome": 5,
       "playedAway": 6,
@@ -23625,8 +23712,8 @@
         4
       ],
       "points": 71,
-      "price": 5270000,
-      "priceIncrement": 70000,
+      "price": 5330000,
+      "priceIncrement": 60000,
       "playedHome": 4,
       "playedAway": 6,
       "pointsHome": 29,
@@ -23647,8 +23734,8 @@
         4
       ],
       "points": 77,
-      "price": 12870000,
-      "priceIncrement": 120000,
+      "price": 12970000,
+      "priceIncrement": 100000,
       "playedHome": 6,
       "playedAway": 7,
       "pointsHome": 46,
@@ -23669,7 +23756,7 @@
         6
       ],
       "points": 55,
-      "price": 3220000,
+      "price": 3270000,
       "priceIncrement": 50000,
       "playedHome": 5,
       "playedAway": 6,
@@ -23691,8 +23778,8 @@
         5
       ],
       "points": 41,
-      "price": 1300000,
-      "priceIncrement": -10000,
+      "price": 1280000,
+      "priceIncrement": -20000,
       "playedHome": 7,
       "playedAway": 5,
       "pointsHome": 33,
@@ -23735,8 +23822,8 @@
         3
       ],
       "points": 60,
-      "price": 2750000,
-      "priceIncrement": 20000,
+      "price": 2790000,
+      "priceIncrement": 40000,
       "playedHome": 7,
       "playedAway": 7,
       "pointsHome": 29,
@@ -23757,8 +23844,8 @@
         3
       ],
       "points": 52,
-      "price": 2540000,
-      "priceIncrement": 60000,
+      "price": 2610000,
+      "priceIncrement": 70000,
       "playedHome": 7,
       "playedAway": 6,
       "pointsHome": 30,
@@ -23779,8 +23866,8 @@
         "sanctioned"
       ],
       "points": 45,
-      "price": 3980000,
-      "priceIncrement": -70000,
+      "price": 3920000,
+      "priceIncrement": -60000,
       "playedHome": 6,
       "playedAway": 6,
       "pointsHome": 29,
@@ -23801,8 +23888,8 @@
         6
       ],
       "points": 47,
-      "price": 2830000,
-      "priceIncrement": -30000,
+      "price": 2790000,
+      "priceIncrement": -40000,
       "playedHome": 6,
       "playedAway": 7,
       "pointsHome": 19,
@@ -23823,7 +23910,7 @@
         3
       ],
       "points": 20,
-      "price": 820000,
+      "price": 810000,
       "priceIncrement": -10000,
       "playedHome": 3,
       "playedAway": 2,
@@ -23845,7 +23932,7 @@
         3
       ],
       "points": 37,
-      "price": 810000,
+      "price": 790000,
       "priceIncrement": -20000,
       "playedHome": 5,
       "playedAway": 6,
@@ -23867,8 +23954,8 @@
         9
       ],
       "points": 43,
-      "price": 2380000,
-      "priceIncrement": -50000,
+      "price": 2310000,
+      "priceIncrement": -70000,
       "playedHome": 6,
       "playedAway": 6,
       "pointsHome": 18,
@@ -23889,8 +23976,8 @@
         4
       ],
       "points": 66,
-      "price": 3650000,
-      "priceIncrement": 30000,
+      "price": 3670000,
+      "priceIncrement": 20000,
       "playedHome": 7,
       "playedAway": 7,
       "pointsHome": 32,
@@ -23977,8 +24064,8 @@
         4
       ],
       "points": 46,
-      "price": 1020000,
-      "priceIncrement": 10000,
+      "price": 1040000,
+      "priceIncrement": 20000,
       "playedHome": 7,
       "playedAway": 5,
       "pointsHome": 32,
@@ -23999,8 +24086,8 @@
         11
       ],
       "points": 64,
-      "price": 4390000,
-      "priceIncrement": -40000,
+      "price": 4360000,
+      "priceIncrement": -30000,
       "playedHome": 6,
       "playedAway": 8,
       "pointsHome": 33,
@@ -24021,8 +24108,8 @@
         3
       ],
       "points": 44,
-      "price": 2730000,
-      "priceIncrement": 20000,
+      "price": 2740000,
+      "priceIncrement": 10000,
       "playedHome": 5,
       "playedAway": 6,
       "pointsHome": 25,
@@ -24043,8 +24130,8 @@
         3
       ],
       "points": 47,
-      "price": 4330000,
-      "priceIncrement": 20000,
+      "price": 4340000,
+      "priceIncrement": 10000,
       "playedHome": 6,
       "playedAway": 5,
       "pointsHome": 35,
@@ -24066,7 +24153,7 @@
       ],
       "points": 66,
       "price": 3470000,
-      "priceIncrement": -20000,
+      "priceIncrement": 0,
       "playedHome": 6,
       "playedAway": 7,
       "pointsHome": 41,
@@ -24087,8 +24174,8 @@
         11
       ],
       "points": 60,
-      "price": 4730000,
-      "priceIncrement": 80000,
+      "price": 4820000,
+      "priceIncrement": 90000,
       "playedHome": 7,
       "playedAway": 6,
       "pointsHome": 38,
@@ -24100,7 +24187,7 @@
       "name": "Ceballos",
       "teamID": 87,
       "position": 3,
-      "status": "doubt",
+      "status": "ok",
       "fitness": [
         "doubt",
         "doubt",
@@ -24109,8 +24196,8 @@
         4
       ],
       "points": 34,
-      "price": 2610000,
-      "priceIncrement": -30000,
+      "price": 2600000,
+      "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 4,
       "pointsHome": 13,
@@ -24131,7 +24218,7 @@
         4
       ],
       "points": 45,
-      "price": 1500000,
+      "price": 1480000,
       "priceIncrement": -20000,
       "playedHome": 6,
       "playedAway": 5,
@@ -24175,8 +24262,8 @@
         1
       ],
       "points": 70,
-      "price": 2770000,
-      "priceIncrement": -20000,
+      "price": 2760000,
+      "priceIncrement": -10000,
       "playedHome": 7,
       "playedAway": 7,
       "pointsHome": 23,
@@ -24197,8 +24284,8 @@
         "doubt"
       ],
       "points": 46,
-      "price": 2680000,
-      "priceIncrement": -30000,
+      "price": 2660000,
+      "priceIncrement": -20000,
       "playedHome": 7,
       "playedAway": 6,
       "pointsHome": 27,
@@ -24219,7 +24306,7 @@
         null
       ],
       "points": 28,
-      "price": 1430000,
+      "price": 1410000,
       "priceIncrement": -20000,
       "playedHome": 3,
       "playedAway": 1,
@@ -24232,21 +24319,21 @@
       "name": "Mario Martín",
       "teamID": 8,
       "position": 3,
-      "status": "warned",
+      "status": "doubt",
       "fitness": [
+        5,
         3,
         0,
         "sanctioned",
-        -3,
-        2
+        -3
       ],
-      "points": 9,
+      "points": 14,
       "price": 580000,
       "priceIncrement": 0,
       "playedHome": 4,
-      "playedAway": 5,
+      "playedAway": 6,
       "pointsHome": 10,
-      "pointsAway": -1,
+      "pointsAway": 4,
       "pointsLastSeason": 108
     },
     "2480": {
@@ -24263,8 +24350,8 @@
         2
       ],
       "points": 46,
-      "price": 1420000,
-      "priceIncrement": -30000,
+      "price": 1400000,
+      "priceIncrement": -20000,
       "playedHome": 6,
       "playedAway": 6,
       "pointsHome": 19,
@@ -24285,8 +24372,8 @@
         4
       ],
       "points": 67,
-      "price": 6290000,
-      "priceIncrement": 20000,
+      "price": 6320000,
+      "priceIncrement": 30000,
       "playedHome": 6,
       "playedAway": 8,
       "pointsHome": 27,
@@ -24307,7 +24394,7 @@
         4
       ],
       "points": 51,
-      "price": 1620000,
+      "price": 1600000,
       "priceIncrement": -20000,
       "playedHome": 6,
       "playedAway": 5,
@@ -24329,7 +24416,7 @@
         6
       ],
       "points": 74,
-      "price": 10560000,
+      "price": 10620000,
       "priceIncrement": 60000,
       "playedHome": 6,
       "playedAway": 7,
@@ -24351,8 +24438,8 @@
         2
       ],
       "points": 52,
-      "price": 1930000,
-      "priceIncrement": 10000,
+      "price": 1950000,
+      "priceIncrement": 20000,
       "playedHome": 7,
       "playedAway": 6,
       "pointsHome": 43,
@@ -24373,7 +24460,7 @@
         "injured"
       ],
       "points": 44,
-      "price": 1520000,
+      "price": 1510000,
       "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 3,
@@ -24395,7 +24482,7 @@
         4
       ],
       "points": 21,
-      "price": 440000,
+      "price": 430000,
       "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 5,
@@ -24417,7 +24504,7 @@
         "injured"
       ],
       "points": 34,
-      "price": 860000,
+      "price": 850000,
       "priceIncrement": -10000,
       "playedHome": 6,
       "playedAway": 4,
@@ -24439,7 +24526,7 @@
         2
       ],
       "points": 19,
-      "price": 1470000,
+      "price": 1460000,
       "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 2,
@@ -24461,8 +24548,8 @@
         2
       ],
       "points": 30,
-      "price": 2140000,
-      "priceIncrement": 40000,
+      "price": 2200000,
+      "priceIncrement": 60000,
       "playedHome": 4,
       "playedAway": 4,
       "pointsHome": 12,
@@ -24483,7 +24570,7 @@
         null
       ],
       "points": 45,
-      "price": 3570000,
+      "price": 3510000,
       "priceIncrement": -60000,
       "playedHome": 6,
       "playedAway": 6,
@@ -24505,7 +24592,7 @@
         null
       ],
       "points": 33,
-      "price": 760000,
+      "price": 750000,
       "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 6,
@@ -24571,7 +24658,7 @@
         null
       ],
       "points": 15,
-      "price": 420000,
+      "price": 450000,
       "priceIncrement": 30000,
       "playedHome": 3,
       "playedAway": 1,
@@ -24593,8 +24680,8 @@
         1
       ],
       "points": 76,
-      "price": 2650000,
-      "priceIncrement": 20000,
+      "price": 2710000,
+      "priceIncrement": 60000,
       "playedHome": 7,
       "playedAway": 7,
       "pointsHome": 37,
@@ -24615,8 +24702,8 @@
         null
       ],
       "points": 19,
-      "price": 680000,
-      "priceIncrement": -30000,
+      "price": 660000,
+      "priceIncrement": -20000,
       "playedHome": 5,
       "playedAway": 3,
       "pointsHome": 13,
@@ -24637,7 +24724,7 @@
         4
       ],
       "points": 59,
-      "price": 3280000,
+      "price": 3310000,
       "priceIncrement": 30000,
       "playedHome": 5,
       "playedAway": 6,
@@ -24659,8 +24746,8 @@
         2
       ],
       "points": 31,
-      "price": 790000,
-      "priceIncrement": 20000,
+      "price": 830000,
+      "priceIncrement": 40000,
       "playedHome": 7,
       "playedAway": 5,
       "pointsHome": 21,
@@ -24682,7 +24769,7 @@
       ],
       "points": 20,
       "price": 570000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "playedHome": 4,
       "playedAway": 5,
       "pointsHome": 10,
@@ -24703,8 +24790,8 @@
         null
       ],
       "points": 60,
-      "price": 4930000,
-      "priceIncrement": -40000,
+      "price": 4880000,
+      "priceIncrement": -50000,
       "playedHome": 6,
       "playedAway": 7,
       "pointsHome": 23,
@@ -24747,8 +24834,8 @@
         3
       ],
       "points": 54,
-      "price": 2850000,
-      "priceIncrement": -30000,
+      "price": 2790000,
+      "priceIncrement": -60000,
       "playedHome": 7,
       "playedAway": 6,
       "pointsHome": 24,
@@ -24769,8 +24856,8 @@
         null
       ],
       "points": 28,
-      "price": 910000,
-      "priceIncrement": -20000,
+      "price": 860000,
+      "priceIncrement": -50000,
       "playedHome": 4,
       "playedAway": 5,
       "pointsHome": 20,
@@ -24813,8 +24900,8 @@
         6
       ],
       "points": 96,
-      "price": 18530000,
-      "priceIncrement": -70000,
+      "price": 18450000,
+      "priceIncrement": -80000,
       "playedHome": 7,
       "playedAway": 7,
       "pointsHome": 51,
@@ -24835,8 +24922,8 @@
         null
       ],
       "points": 51,
-      "price": 2180000,
-      "priceIncrement": -60000,
+      "price": 2130000,
+      "priceIncrement": -50000,
       "playedHome": 6,
       "playedAway": 6,
       "pointsHome": 27,
@@ -24857,7 +24944,7 @@
         null
       ],
       "points": 19,
-      "price": 930000,
+      "price": 920000,
       "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 2,
@@ -24879,7 +24966,7 @@
         3
       ],
       "points": 42,
-      "price": 1340000,
+      "price": 1330000,
       "priceIncrement": -10000,
       "playedHome": 7,
       "playedAway": 7,
@@ -24894,19 +24981,19 @@
       "position": 4,
       "status": "ok",
       "fitness": [
+        4,
         -1,
         3,
         13,
-        2,
-        4
+        2
       ],
-      "points": 45,
-      "price": 2300000,
+      "points": 49,
+      "price": 2280000,
       "priceIncrement": -20000,
       "playedHome": 7,
-      "playedAway": 5,
+      "playedAway": 6,
       "pointsHome": 34,
-      "pointsAway": 11,
+      "pointsAway": 15,
       "pointsLastSeason": null
     },
     "9065": {
@@ -24923,7 +25010,7 @@
         null
       ],
       "points": 23,
-      "price": 640000,
+      "price": 630000,
       "priceIncrement": -10000,
       "playedHome": 5,
       "playedAway": 5,
@@ -24945,7 +25032,7 @@
         null
       ],
       "points": 28,
-      "price": 1220000,
+      "price": 1210000,
       "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 3,
@@ -24967,8 +25054,8 @@
         5
       ],
       "points": 72,
-      "price": 12840000,
-      "priceIncrement": 40000,
+      "price": 12910000,
+      "priceIncrement": 70000,
       "playedHome": 7,
       "playedAway": 6,
       "pointsHome": 38,
@@ -25011,8 +25098,8 @@
         2
       ],
       "points": 33,
-      "price": 1540000,
-      "priceIncrement": 0,
+      "price": 1530000,
+      "priceIncrement": -10000,
       "playedHome": 5,
       "playedAway": 8,
       "pointsHome": 16,
@@ -25033,8 +25120,8 @@
         3
       ],
       "points": 73,
-      "price": 3120000,
-      "priceIncrement": 10000,
+      "price": 3150000,
+      "priceIncrement": 30000,
       "playedHome": 7,
       "playedAway": 7,
       "pointsHome": 34,
@@ -25046,16 +25133,16 @@
       "name": "Djené",
       "teamID": 8,
       "position": 2,
-      "status": "sanctioned",
+      "status": "warned",
       "fitness": [
+        "sanctioned",
         -4,
         5,
         5,
-        "sanctioned",
-        -7
+        "sanctioned"
       ],
       "points": 18,
-      "price": 840000,
+      "price": 830000,
       "priceIncrement": -10000,
       "playedHome": 7,
       "playedAway": 5,
@@ -25077,8 +25164,8 @@
         2
       ],
       "points": 24,
-      "price": 940000,
-      "priceIncrement": -20000,
+      "price": 890000,
+      "priceIncrement": -50000,
       "playedHome": 7,
       "playedAway": 5,
       "pointsHome": 14,
@@ -25114,14 +25201,14 @@
       "position": 2,
       "status": "ok",
       "fitness": [
+        null,
         3,
         null,
         null,
-        0,
-        2
+        0
       ],
       "points": 23,
-      "price": 760000,
+      "price": 750000,
       "priceIncrement": -10000,
       "playedHome": 5,
       "playedAway": 3,
@@ -25165,8 +25252,8 @@
         "injured"
       ],
       "points": 34,
-      "price": 950000,
-      "priceIncrement": 0,
+      "price": 960000,
+      "priceIncrement": 10000,
       "playedHome": 5,
       "playedAway": 5,
       "pointsHome": 20,
@@ -25182,17 +25269,17 @@
       "fitness": [
         3,
         3,
+        3,
         "sanctioned",
-        1,
-        5
+        1
       ],
-      "points": 39,
-      "price": 1570000,
+      "points": 42,
+      "price": 1560000,
       "priceIncrement": -10000,
       "playedHome": 6,
-      "playedAway": 5,
+      "playedAway": 6,
       "pointsHome": 26,
-      "pointsAway": 13,
+      "pointsAway": 16,
       "pointsLastSeason": 125
     },
     "10276": {
@@ -25209,7 +25296,7 @@
         "injured"
       ],
       "points": 46,
-      "price": 4990000,
+      "price": 5030000,
       "priceIncrement": 40000,
       "playedHome": 6,
       "playedAway": 5,
@@ -25231,8 +25318,8 @@
         2
       ],
       "points": 31,
-      "price": 810000,
-      "priceIncrement": -10000,
+      "price": 790000,
+      "priceIncrement": -20000,
       "playedHome": 5,
       "playedAway": 6,
       "pointsHome": 20,
@@ -25253,8 +25340,8 @@
         2
       ],
       "points": 50,
-      "price": 1930000,
-      "priceIncrement": -20000,
+      "price": 1890000,
+      "priceIncrement": -40000,
       "playedHome": 7,
       "playedAway": 6,
       "pointsHome": 30,
@@ -25297,8 +25384,8 @@
         4
       ],
       "points": 56,
-      "price": 3980000,
-      "priceIncrement": 30000,
+      "price": 3990000,
+      "priceIncrement": 10000,
       "playedHome": 7,
       "playedAway": 6,
       "pointsHome": 22,
@@ -25313,17 +25400,17 @@
       "status": "ok",
       "fitness": [
         3,
+        3,
         null,
         6,
-        null,
         null
       ],
-      "points": 17,
+      "points": 20,
       "price": 360000,
       "priceIncrement": 0,
-      "playedHome": 2,
+      "playedHome": 3,
       "playedAway": 4,
-      "pointsHome": 7,
+      "pointsHome": 10,
       "pointsAway": 10,
       "pointsLastSeason": null
     },
@@ -25341,7 +25428,7 @@
         null
       ],
       "points": 10,
-      "price": 450000,
+      "price": 440000,
       "priceIncrement": -10000,
       "playedHome": 3,
       "playedAway": 1,
@@ -25363,8 +25450,8 @@
         11
       ],
       "points": 55,
-      "price": 3610000,
-      "priceIncrement": -40000,
+      "price": 3580000,
+      "priceIncrement": -30000,
       "playedHome": 4,
       "playedAway": 5,
       "pointsHome": 27,
@@ -25407,8 +25494,8 @@
         1
       ],
       "points": 73,
-      "price": 3170000,
-      "priceIncrement": 30000,
+      "price": 3190000,
+      "priceIncrement": 20000,
       "playedHome": 8,
       "playedAway": 6,
       "pointsHome": 34,
@@ -25422,18 +25509,18 @@
       "position": 2,
       "status": "ok",
       "fitness": [
+        7,
         4,
         7,
         15,
-        5,
         5
       ],
-      "points": 53,
-      "price": 4710000,
-      "priceIncrement": 20000,
-      "playedHome": 4,
+      "points": 60,
+      "price": 4750000,
+      "priceIncrement": 40000,
+      "playedHome": 5,
       "playedAway": 6,
-      "pointsHome": 16,
+      "pointsHome": 23,
       "pointsAway": 37,
       "pointsLastSeason": 174
     },
@@ -25473,8 +25560,8 @@
         7
       ],
       "points": 56,
-      "price": 3840000,
-      "priceIncrement": 20000,
+      "price": 3850000,
+      "priceIncrement": 10000,
       "playedHome": 8,
       "playedAway": 6,
       "pointsHome": 31,
@@ -25495,8 +25582,8 @@
         7
       ],
       "points": 23,
-      "price": 2940000,
-      "priceIncrement": 30000,
+      "price": 2980000,
+      "priceIncrement": 40000,
       "playedHome": 2,
       "playedAway": 1,
       "pointsHome": 15,
@@ -25517,8 +25604,8 @@
         5
       ],
       "points": 53,
-      "price": 2060000,
-      "priceIncrement": 30000,
+      "price": 2100000,
+      "priceIncrement": 40000,
       "playedHome": 6,
       "playedAway": 6,
       "pointsHome": 33,
@@ -25583,7 +25670,7 @@
         3
       ],
       "points": 78,
-      "price": 4780000,
+      "price": 4790000,
       "priceIncrement": 10000,
       "playedHome": 6,
       "playedAway": 6,
@@ -25627,7 +25714,7 @@
         8
       ],
       "points": 49,
-      "price": 1630000,
+      "price": 1680000,
       "priceIncrement": 50000,
       "playedHome": 5,
       "playedAway": 7,
@@ -25664,18 +25751,18 @@
       "position": 2,
       "status": "ok",
       "fitness": [
+        4,
         2,
         "sanctioned",
         6,
-        null,
-        6
+        null
       ],
-      "points": 34,
+      "points": 38,
       "price": 990000,
       "priceIncrement": 0,
-      "playedHome": 5,
+      "playedHome": 6,
       "playedAway": 6,
-      "pointsHome": 15,
+      "pointsHome": 19,
       "pointsAway": 19,
       "pointsLastSeason": null
     },
@@ -25715,7 +25802,7 @@
         4
       ],
       "points": 59,
-      "price": 2680000,
+      "price": 2700000,
       "priceIncrement": 20000,
       "playedHome": 7,
       "playedAway": 7,
@@ -25737,7 +25824,7 @@
         4
       ],
       "points": 56,
-      "price": 2080000,
+      "price": 2070000,
       "priceIncrement": -10000,
       "playedHome": 7,
       "playedAway": 7,
@@ -25781,8 +25868,8 @@
         2
       ],
       "points": 78,
-      "price": 3980000,
-      "priceIncrement": -100000,
+      "price": 3900000,
+      "priceIncrement": -80000,
       "playedHome": 7,
       "playedAway": 6,
       "pointsHome": 56,
@@ -25803,8 +25890,8 @@
         7
       ],
       "points": 54,
-      "price": 7360000,
-      "priceIncrement": 30000,
+      "price": 7400000,
+      "priceIncrement": 40000,
       "playedHome": 7,
       "playedAway": 7,
       "pointsHome": 26,
@@ -25820,8 +25907,8 @@
       "fitness": [
         null,
         null,
-        "injured",
         null,
+        "injured",
         null
       ],
       "points": 0,
@@ -25847,8 +25934,8 @@
         "sanctioned"
       ],
       "points": 36,
-      "price": 13000000,
-      "priceIncrement": 100000,
+      "price": 13080000,
+      "priceIncrement": 80000,
       "playedHome": 6,
       "playedAway": 4,
       "pointsHome": 29,
@@ -25913,8 +26000,8 @@
         "doubt"
       ],
       "points": 49,
-      "price": 5700000,
-      "priceIncrement": -40000,
+      "price": 5680000,
+      "priceIncrement": -20000,
       "playedHome": 2,
       "playedAway": 4,
       "pointsHome": 16,
@@ -25929,17 +26016,17 @@
       "status": "ok",
       "fitness": [
         2,
+        2,
         null,
         3,
-        2,
         2
       ],
-      "points": 9,
+      "points": 11,
       "price": 1200000,
-      "priceIncrement": -10000,
-      "playedHome": 1,
+      "priceIncrement": 0,
+      "playedHome": 2,
       "playedAway": 3,
-      "pointsHome": 2,
+      "pointsHome": 4,
       "pointsAway": 7,
       "pointsLastSeason": 36
     },
@@ -25957,7 +26044,7 @@
         4
       ],
       "points": 25,
-      "price": 700000,
+      "price": 690000,
       "priceIncrement": -10000,
       "playedHome": 3,
       "playedAway": 3,
@@ -25979,8 +26066,8 @@
         "injured"
       ],
       "points": 66,
-      "price": 6780000,
-      "priceIncrement": -10000,
+      "price": 6750000,
+      "priceIncrement": -30000,
       "playedHome": 7,
       "playedAway": 6,
       "pointsHome": 37,
@@ -26001,7 +26088,7 @@
         2
       ],
       "points": 48,
-      "price": 2640000,
+      "price": 2610000,
       "priceIncrement": -30000,
       "playedHome": 5,
       "playedAway": 6,
@@ -26023,8 +26110,8 @@
         5
       ],
       "points": 61,
-      "price": 3960000,
-      "priceIncrement": -40000,
+      "price": 3910000,
+      "priceIncrement": -50000,
       "playedHome": 7,
       "playedAway": 6,
       "pointsHome": 29,
@@ -26045,7 +26132,7 @@
         "injured"
       ],
       "points": 9,
-      "price": 760000,
+      "price": 750000,
       "priceIncrement": -10000,
       "playedHome": 2,
       "playedAway": 3,
@@ -26067,7 +26154,7 @@
         "injured"
       ],
       "points": 47,
-      "price": 4170000,
+      "price": 4240000,
       "priceIncrement": 70000,
       "playedHome": 6,
       "playedAway": 4,
@@ -26104,18 +26191,18 @@
       "position": 3,
       "status": "ok",
       "fitness": [
+        4,
         5,
-        3,
         3,
         3,
         3
       ],
-      "points": 26,
-      "price": 650000,
+      "points": 30,
+      "price": 660000,
       "priceIncrement": 10000,
-      "playedHome": 4,
+      "playedHome": 5,
       "playedAway": 5,
-      "pointsHome": 11,
+      "pointsHome": 15,
       "pointsAway": 15,
       "pointsLastSeason": 115
     },
@@ -26155,7 +26242,7 @@
         3
       ],
       "points": 35,
-      "price": 1030000,
+      "price": 1020000,
       "priceIncrement": -10000,
       "playedHome": 5,
       "playedAway": 4,
@@ -26199,7 +26286,7 @@
         4
       ],
       "points": 37,
-      "price": 1390000,
+      "price": 1380000,
       "priceIncrement": -10000,
       "playedHome": 6,
       "playedAway": 4,
@@ -26221,8 +26308,8 @@
         11
       ],
       "points": 58,
-      "price": 3620000,
-      "priceIncrement": -80000,
+      "price": 3550000,
+      "priceIncrement": -70000,
       "playedHome": 7,
       "playedAway": 7,
       "pointsHome": 21,
@@ -26265,7 +26352,7 @@
         5
       ],
       "points": 80,
-      "price": 6800000,
+      "price": 6830000,
       "priceIncrement": 30000,
       "playedHome": 6,
       "playedAway": 8,
@@ -26309,8 +26396,8 @@
         3
       ],
       "points": 98,
-      "price": 8690000,
-      "priceIncrement": -230000,
+      "price": 8500000,
+      "priceIncrement": -190000,
       "playedHome": 6,
       "playedAway": 7,
       "pointsHome": 46,
@@ -26331,7 +26418,7 @@
         3
       ],
       "points": 80,
-      "price": 4410000,
+      "price": 4440000,
       "priceIncrement": 30000,
       "playedHome": 7,
       "playedAway": 7,
@@ -26353,7 +26440,7 @@
         null
       ],
       "points": 40,
-      "price": 870000,
+      "price": 860000,
       "priceIncrement": -10000,
       "playedHome": 7,
       "playedAway": 5,
@@ -26366,7 +26453,7 @@
       "name": "De Jong",
       "teamID": 3,
       "position": 3,
-      "status": "doubt",
+      "status": "injured",
       "fitness": [
         6,
         7,
@@ -26375,8 +26462,8 @@
         2
       ],
       "points": 31,
-      "price": 6950000,
-      "priceIncrement": 40000,
+      "price": 6610000,
+      "priceIncrement": -340000,
       "playedHome": 3,
       "playedAway": 2,
       "pointsHome": 19,
@@ -26397,8 +26484,8 @@
         null
       ],
       "points": 31,
-      "price": 1500000,
-      "priceIncrement": 0,
+      "price": 1490000,
+      "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 4,
       "pointsHome": 16,
@@ -26419,7 +26506,7 @@
         2
       ],
       "points": 29,
-      "price": 460000,
+      "price": 450000,
       "priceIncrement": -10000,
       "playedHome": 6,
       "playedAway": 4,
@@ -26441,7 +26528,7 @@
         2
       ],
       "points": 37,
-      "price": 650000,
+      "price": 640000,
       "priceIncrement": -10000,
       "playedHome": 7,
       "playedAway": 7,
@@ -26463,8 +26550,8 @@
         -1
       ],
       "points": 56,
-      "price": 4420000,
-      "priceIncrement": 60000,
+      "price": 4500000,
+      "priceIncrement": 80000,
       "playedHome": 5,
       "playedAway": 6,
       "pointsHome": 25,
@@ -26485,8 +26572,8 @@
         2
       ],
       "points": 102,
-      "price": 13330000,
-      "priceIncrement": 10000,
+      "price": 13300000,
+      "priceIncrement": -30000,
       "playedHome": 7,
       "playedAway": 7,
       "pointsHome": 54,
@@ -26507,8 +26594,8 @@
         7
       ],
       "points": 85,
-      "price": 5970000,
-      "priceIncrement": 60000,
+      "price": 6020000,
+      "priceIncrement": 50000,
       "playedHome": 7,
       "playedAway": 7,
       "pointsHome": 57,
@@ -26529,7 +26616,7 @@
         "injured"
       ],
       "points": 33,
-      "price": 600000,
+      "price": 590000,
       "priceIncrement": -10000,
       "playedHome": 7,
       "playedAway": 5,
@@ -26544,19 +26631,19 @@
       "position": 3,
       "status": "ok",
       "fitness": [
+        6,
         "sanctioned",
         3,
         3,
-        1,
-        4
+        1
       ],
-      "points": 25,
+      "points": 31,
       "price": 770000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "playedHome": 5,
-      "playedAway": 5,
+      "playedAway": 6,
       "pointsHome": 15,
-      "pointsAway": 10,
+      "pointsAway": 16,
       "pointsLastSeason": 108
     },
     "18945": {
@@ -26573,8 +26660,8 @@
         "injured"
       ],
       "points": 39,
-      "price": 2900000,
-      "priceIncrement": 30000,
+      "price": 2960000,
+      "priceIncrement": 60000,
       "playedHome": 4,
       "playedAway": 4,
       "pointsHome": 18,
@@ -26595,7 +26682,7 @@
         null
       ],
       "points": 15,
-      "price": 1600000,
+      "price": 1580000,
       "priceIncrement": -20000,
       "playedHome": 2,
       "playedAway": 2,
@@ -26617,8 +26704,8 @@
         1
       ],
       "points": 58,
-      "price": 2170000,
-      "priceIncrement": 0,
+      "price": 2180000,
+      "priceIncrement": 10000,
       "playedHome": 7,
       "playedAway": 7,
       "pointsHome": 24,
@@ -26639,7 +26726,7 @@
         3
       ],
       "points": 50,
-      "price": 2270000,
+      "price": 2290000,
       "priceIncrement": 20000,
       "playedHome": 7,
       "playedAway": 7,
@@ -26661,8 +26748,8 @@
         8
       ],
       "points": 104,
-      "price": 16510000,
-      "priceIncrement": 110000,
+      "price": 16600000,
+      "priceIncrement": 90000,
       "playedHome": 7,
       "playedAway": 7,
       "pointsHome": 52,
@@ -26683,7 +26770,7 @@
         3
       ],
       "points": 34,
-      "price": 660000,
+      "price": 650000,
       "priceIncrement": -10000,
       "playedHome": 6,
       "playedAway": 5,
@@ -26705,8 +26792,8 @@
         2
       ],
       "points": 112,
-      "price": 13800000,
-      "priceIncrement": 60000,
+      "price": 13880000,
+      "priceIncrement": 80000,
       "playedHome": 6,
       "playedAway": 8,
       "pointsHome": 35,
@@ -26727,8 +26814,8 @@
         15
       ],
       "points": 143,
-      "price": 26520000,
-      "priceIncrement": 20000,
+      "price": 26560000,
+      "priceIncrement": 40000,
       "playedHome": 7,
       "playedAway": 7,
       "pointsHome": 86,
@@ -26749,7 +26836,7 @@
         5
       ],
       "points": 73,
-      "price": 6070000,
+      "price": 6080000,
       "priceIncrement": 10000,
       "playedHome": 6,
       "playedAway": 6,
@@ -26786,18 +26873,18 @@
       "position": 3,
       "status": "ok",
       "fitness": [
+        4,
         "injured",
         4,
         7,
-        13,
-        3
+        13
       ],
-      "points": 66,
-      "price": 4770000,
+      "points": 70,
+      "price": 4780000,
       "priceIncrement": 10000,
-      "playedHome": 6,
+      "playedHome": 7,
       "playedAway": 6,
-      "pointsHome": 30,
+      "pointsHome": 34,
       "pointsAway": 36,
       "pointsLastSeason": 187
     },
@@ -26815,8 +26902,8 @@
         null
       ],
       "points": 41,
-      "price": 2800000,
-      "priceIncrement": 0,
+      "price": 2790000,
+      "priceIncrement": -10000,
       "playedHome": 5,
       "playedAway": 5,
       "pointsHome": 15,
@@ -26837,8 +26924,8 @@
         11
       ],
       "points": 71,
-      "price": 5400000,
-      "priceIncrement": 10000,
+      "price": 5420000,
+      "priceIncrement": 20000,
       "playedHome": 7,
       "playedAway": 7,
       "pointsHome": 27,
@@ -26859,8 +26946,8 @@
         7
       ],
       "points": 82,
-      "price": 10800000,
-      "priceIncrement": 180000,
+      "price": 11000000,
+      "priceIncrement": 200000,
       "playedHome": 7,
       "playedAway": 5,
       "pointsHome": 53,
@@ -26903,8 +26990,8 @@
         6
       ],
       "points": 57,
-      "price": 2680000,
-      "priceIncrement": 30000,
+      "price": 2730000,
+      "priceIncrement": 50000,
       "playedHome": 8,
       "playedAway": 6,
       "pointsHome": 39,
@@ -26925,7 +27012,7 @@
         7
       ],
       "points": 77,
-      "price": 4590000,
+      "price": 4520000,
       "priceIncrement": -70000,
       "playedHome": 7,
       "playedAway": 7,
@@ -26969,7 +27056,7 @@
         4
       ],
       "points": 40,
-      "price": 960000,
+      "price": 940000,
       "priceIncrement": -20000,
       "playedHome": 6,
       "playedAway": 7,
@@ -26982,16 +27069,16 @@
       "name": "Urko",
       "teamID": 7,
       "position": 3,
-      "status": "injured",
+      "status": "doubt",
       "fitness": [
+        "doubt",
         "injured",
         "injured",
         "injured",
-        2,
-        null
+        2
       ],
       "points": 19,
-      "price": 700000,
+      "price": 690000,
       "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 5,
@@ -27013,7 +27100,7 @@
         3
       ],
       "points": 27,
-      "price": 1720000,
+      "price": 1700000,
       "priceIncrement": -20000,
       "playedHome": 1,
       "playedAway": 5,
@@ -27079,8 +27166,8 @@
         null
       ],
       "points": 23,
-      "price": 700000,
-      "priceIncrement": -10000,
+      "price": 670000,
+      "priceIncrement": -30000,
       "playedHome": 2,
       "playedAway": 3,
       "pointsHome": 14,
@@ -27101,7 +27188,7 @@
         null
       ],
       "points": 25,
-      "price": 470000,
+      "price": 460000,
       "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 3,
@@ -27167,8 +27254,8 @@
         null
       ],
       "points": 9,
-      "price": 790000,
-      "priceIncrement": -10000,
+      "price": 760000,
+      "priceIncrement": -30000,
       "playedHome": 1,
       "playedAway": 1,
       "pointsHome": 8,
@@ -27189,8 +27276,8 @@
         -1
       ],
       "points": 45,
-      "price": 2160000,
-      "priceIncrement": 40000,
+      "price": 2220000,
+      "priceIncrement": 60000,
       "playedHome": 5,
       "playedAway": 7,
       "pointsHome": 20,
@@ -27233,8 +27320,8 @@
         null
       ],
       "points": 62,
-      "price": 4180000,
-      "priceIncrement": -110000,
+      "price": 4080000,
+      "priceIncrement": -100000,
       "playedHome": 5,
       "playedAway": 6,
       "pointsHome": 29,
@@ -27255,8 +27342,8 @@
         2
       ],
       "points": 50,
-      "price": 1890000,
-      "priceIncrement": -20000,
+      "price": 1860000,
+      "priceIncrement": -30000,
       "playedHome": 8,
       "playedAway": 5,
       "pointsHome": 26,
@@ -27277,8 +27364,8 @@
         2
       ],
       "points": 9,
-      "price": 1500000,
-      "priceIncrement": -40000,
+      "price": 1470000,
+      "priceIncrement": -30000,
       "playedHome": 2,
       "playedAway": 3,
       "pointsHome": 1,
@@ -27343,8 +27430,8 @@
         4
       ],
       "points": 69,
-      "price": 11890000,
-      "priceIncrement": -220000,
+      "price": 11660000,
+      "priceIncrement": -230000,
       "playedHome": 5,
       "playedAway": 6,
       "pointsHome": 41,
@@ -27365,7 +27452,7 @@
         4
       ],
       "points": 36,
-      "price": 1670000,
+      "price": 1650000,
       "priceIncrement": -20000,
       "playedHome": 3,
       "playedAway": 6,
@@ -27381,17 +27468,17 @@
       "status": "ok",
       "fitness": [
         2,
+        2,
         3,
         5,
-        5,
-        4
+        5
       ],
-      "points": 51,
-      "price": 2420000,
-      "priceIncrement": -20000,
-      "playedHome": 6,
+      "points": 53,
+      "price": 2390000,
+      "priceIncrement": -30000,
+      "playedHome": 7,
       "playedAway": 7,
-      "pointsHome": 24,
+      "pointsHome": 26,
       "pointsAway": 27,
       "pointsLastSeason": null
     },
@@ -27431,8 +27518,8 @@
         6
       ],
       "points": 66,
-      "price": 3550000,
-      "priceIncrement": 10000,
+      "price": 3570000,
+      "priceIncrement": 20000,
       "playedHome": 7,
       "playedAway": 7,
       "pointsHome": 44,
@@ -27446,18 +27533,18 @@
       "position": 4,
       "status": "ok",
       "fitness": [
+        2,
         null,
         "injured",
         "injured",
-        "doubt",
         "doubt"
       ],
-      "points": 3,
+      "points": 5,
       "price": 170000,
       "priceIncrement": 0,
-      "playedHome": 2,
+      "playedHome": 3,
       "playedAway": 1,
-      "pointsHome": 1,
+      "pointsHome": 3,
       "pointsAway": 2,
       "pointsLastSeason": 75
     },
@@ -27475,7 +27562,7 @@
         null
       ],
       "points": 12,
-      "price": 510000,
+      "price": 500000,
       "priceIncrement": -10000,
       "playedHome": 2,
       "playedAway": 3,
@@ -27497,8 +27584,8 @@
         7
       ],
       "points": 51,
-      "price": 1810000,
-      "priceIncrement": -20000,
+      "price": 1800000,
+      "priceIncrement": -10000,
       "playedHome": 6,
       "playedAway": 7,
       "pointsHome": 19,
@@ -27519,7 +27606,7 @@
         5
       ],
       "points": 41,
-      "price": 1720000,
+      "price": 1700000,
       "priceIncrement": -20000,
       "playedHome": 5,
       "playedAway": 6,
@@ -27541,8 +27628,8 @@
         "injured"
       ],
       "points": 93,
-      "price": 11830000,
-      "priceIncrement": 130000,
+      "price": 11990000,
+      "priceIncrement": 160000,
       "playedHome": 6,
       "playedAway": 5,
       "pointsHome": 48,
@@ -27563,8 +27650,8 @@
         2
       ],
       "points": 58,
-      "price": 2020000,
-      "priceIncrement": -20000,
+      "price": 1990000,
+      "priceIncrement": -30000,
       "playedHome": 7,
       "playedAway": 7,
       "pointsHome": 26,
@@ -27607,8 +27694,8 @@
         9
       ],
       "points": 43,
-      "price": 5800000,
-      "priceIncrement": -30000,
+      "price": 5760000,
+      "priceIncrement": -40000,
       "playedHome": 4,
       "playedAway": 5,
       "pointsHome": 17,
@@ -27629,7 +27716,7 @@
         "doubt"
       ],
       "points": 26,
-      "price": 1480000,
+      "price": 1460000,
       "priceIncrement": -20000,
       "playedHome": 4,
       "playedAway": 3,
@@ -27644,19 +27731,19 @@
       "position": 3,
       "status": "warned",
       "fitness": [
+        5,
         3,
         2,
         2,
-        3,
-        2
+        3
       ],
-      "points": 56,
-      "price": 2550000,
+      "points": 61,
+      "price": 2520000,
       "priceIncrement": -30000,
       "playedHome": 7,
-      "playedAway": 5,
+      "playedAway": 6,
       "pointsHome": 37,
-      "pointsAway": 19,
+      "pointsAway": 24,
       "pointsLastSeason": 84
     },
     "26095": {
@@ -27688,19 +27775,19 @@
       "position": 2,
       "status": "ok",
       "fitness": [
+        6,
         3,
         2,
         7,
-        1,
-        6
+        1
       ],
-      "points": 46,
-      "price": 1600000,
-      "priceIncrement": 0,
+      "points": 52,
+      "price": 1610000,
+      "priceIncrement": 10000,
       "playedHome": 6,
-      "playedAway": 6,
+      "playedAway": 7,
       "pointsHome": 33,
-      "pointsAway": 13,
+      "pointsAway": 19,
       "pointsLastSeason": null
     },
     "26271": {
@@ -27717,7 +27804,7 @@
         3
       ],
       "points": 163,
-      "price": 26740000,
+      "price": 26760000,
       "priceIncrement": 20000,
       "playedHome": 7,
       "playedAway": 7,
@@ -27739,7 +27826,7 @@
         "doubt"
       ],
       "points": 48,
-      "price": 3710000,
+      "price": 3750000,
       "priceIncrement": 40000,
       "playedHome": 5,
       "playedAway": 5,
@@ -27761,8 +27848,8 @@
         5
       ],
       "points": 20,
-      "price": 350000,
-      "priceIncrement": 0,
+      "price": 340000,
+      "priceIncrement": -10000,
       "playedHome": 2,
       "playedAway": 3,
       "pointsHome": 11,
@@ -27783,8 +27870,8 @@
         null
       ],
       "points": 22,
-      "price": 1340000,
-      "priceIncrement": 100000,
+      "price": 1460000,
+      "priceIncrement": 120000,
       "playedHome": 1,
       "playedAway": 1,
       "pointsHome": 6,
@@ -27805,7 +27892,7 @@
         4
       ],
       "points": 34,
-      "price": 740000,
+      "price": 730000,
       "priceIncrement": -10000,
       "playedHome": 6,
       "playedAway": 7,
@@ -27827,8 +27914,8 @@
         "doubt"
       ],
       "points": 39,
-      "price": 2870000,
-      "priceIncrement": -30000,
+      "price": 2830000,
+      "priceIncrement": -40000,
       "playedHome": 3,
       "playedAway": 7,
       "pointsHome": 19,
@@ -27849,8 +27936,8 @@
         3
       ],
       "points": 43,
-      "price": 2030000,
-      "priceIncrement": 50000,
+      "price": 2090000,
+      "priceIncrement": 60000,
       "playedHome": 7,
       "playedAway": 4,
       "pointsHome": 26,
@@ -27893,8 +27980,8 @@
         "injured"
       ],
       "points": 22,
-      "price": 980000,
-      "priceIncrement": 0,
+      "price": 990000,
+      "priceIncrement": 10000,
       "playedHome": 2,
       "playedAway": 6,
       "pointsHome": 0,
@@ -27937,8 +28024,8 @@
         3
       ],
       "points": 38,
-      "price": 1090000,
-      "priceIncrement": 10000,
+      "price": 1110000,
+      "priceIncrement": 20000,
       "playedHome": 8,
       "playedAway": 5,
       "pointsHome": 21,
@@ -27959,8 +28046,8 @@
         10
       ],
       "points": 170,
-      "price": 24550000,
-      "priceIncrement": 0,
+      "price": 24620000,
+      "priceIncrement": 70000,
       "playedHome": 6,
       "playedAway": 7,
       "pointsHome": 82,
@@ -28025,8 +28112,8 @@
         "injured"
       ],
       "points": 17,
-      "price": 2320000,
-      "priceIncrement": 120000,
+      "price": 2420000,
+      "priceIncrement": 100000,
       "playedHome": 3,
       "playedAway": 2,
       "pointsHome": 12,
@@ -28113,7 +28200,7 @@
         14
       ],
       "points": 54,
-      "price": 2050000,
+      "price": 2040000,
       "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 4,
@@ -28135,8 +28222,8 @@
         4
       ],
       "points": 46,
-      "price": 2670000,
-      "priceIncrement": 0,
+      "price": 2660000,
+      "priceIncrement": -10000,
       "playedHome": 6,
       "playedAway": 5,
       "pointsHome": 19,
@@ -28150,18 +28237,18 @@
       "position": 2,
       "status": "ok",
       "fitness": [
+        6,
         5,
         9,
         7,
-        6,
-        2
+        6
       ],
-      "points": 58,
-      "price": 4030000,
-      "priceIncrement": 20000,
-      "playedHome": 5,
+      "points": 64,
+      "price": 4070000,
+      "priceIncrement": 40000,
+      "playedHome": 6,
       "playedAway": 7,
-      "pointsHome": 22,
+      "pointsHome": 28,
       "pointsAway": 36,
       "pointsLastSeason": 113
     },
@@ -28179,8 +28266,8 @@
         7
       ],
       "points": 74,
-      "price": 5660000,
-      "priceIncrement": 80000,
+      "price": 5730000,
+      "priceIncrement": 70000,
       "playedHome": 6,
       "playedAway": 6,
       "pointsHome": 41,
@@ -28201,7 +28288,7 @@
         "injured"
       ],
       "points": 25,
-      "price": 580000,
+      "price": 570000,
       "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 5,
@@ -28245,8 +28332,8 @@
         2
       ],
       "points": 60,
-      "price": 8550000,
-      "priceIncrement": 40000,
+      "price": 8570000,
+      "priceIncrement": 20000,
       "playedHome": 4,
       "playedAway": 7,
       "pointsHome": 20,
@@ -28267,8 +28354,8 @@
         3
       ],
       "points": 48,
-      "price": 1150000,
-      "priceIncrement": 10000,
+      "price": 1140000,
+      "priceIncrement": -10000,
       "playedHome": 5,
       "playedAway": 6,
       "pointsHome": 30,
@@ -28311,8 +28398,8 @@
         3
       ],
       "points": 73,
-      "price": 2930000,
-      "priceIncrement": 90000,
+      "price": 3040000,
+      "priceIncrement": 110000,
       "playedHome": 7,
       "playedAway": 7,
       "pointsHome": 49,
@@ -28333,7 +28420,7 @@
         -1
       ],
       "points": 78,
-      "price": 7050000,
+      "price": 7080000,
       "priceIncrement": 30000,
       "playedHome": 5,
       "playedAway": 8,
@@ -28355,7 +28442,7 @@
         3
       ],
       "points": 54,
-      "price": 3120000,
+      "price": 3110000,
       "priceIncrement": -10000,
       "playedHome": 8,
       "playedAway": 6,
@@ -28392,18 +28479,18 @@
       "position": 1,
       "status": "ok",
       "fitness": [
+        9,
         12,
         8,
         11,
-        11,
-        8
+        11
       ],
-      "points": 55,
-      "price": 4910000,
-      "priceIncrement": 90000,
-      "playedHome": 2,
+      "points": 64,
+      "price": 5010000,
+      "priceIncrement": 100000,
+      "playedHome": 3,
       "playedAway": 4,
-      "pointsHome": 16,
+      "pointsHome": 25,
       "pointsAway": 39,
       "pointsLastSeason": 8
     },
@@ -28421,8 +28508,8 @@
         7
       ],
       "points": 130,
-      "price": 20960000,
-      "priceIncrement": 20000,
+      "price": 20990000,
+      "priceIncrement": 30000,
       "playedHome": 7,
       "playedAway": 7,
       "pointsHome": 72,
@@ -28443,7 +28530,7 @@
         10
       ],
       "points": 87,
-      "price": 5920000,
+      "price": 5870000,
       "priceIncrement": -50000,
       "playedHome": 7,
       "playedAway": 7,
@@ -28465,8 +28552,8 @@
         8
       ],
       "points": 31,
-      "price": 1350000,
-      "priceIncrement": -10000,
+      "price": 1330000,
+      "priceIncrement": -20000,
       "playedHome": 4,
       "playedAway": 5,
       "pointsHome": 11,
@@ -28480,18 +28567,18 @@
       "position": 4,
       "status": "ok",
       "fitness": [
+        4,
         null,
         3,
         6,
-        3,
-        4
+        3
       ],
-      "points": 39,
-      "price": 2100000,
-      "priceIncrement": -30000,
-      "playedHome": 4,
+      "points": 43,
+      "price": 2080000,
+      "priceIncrement": -20000,
+      "playedHome": 5,
       "playedAway": 5,
-      "pointsHome": 12,
+      "pointsHome": 16,
       "pointsAway": 27,
       "pointsLastSeason": 77
     },
@@ -28532,7 +28619,7 @@
       ],
       "points": 48,
       "price": 1280000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "playedHome": 7,
       "playedAway": 7,
       "pointsHome": 20,
@@ -28553,8 +28640,8 @@
         6
       ],
       "points": 83,
-      "price": 9090000,
-      "priceIncrement": 90000,
+      "price": 9150000,
+      "priceIncrement": 60000,
       "playedHome": 6,
       "playedAway": 8,
       "pointsHome": 44,
@@ -28597,7 +28684,7 @@
         3
       ],
       "points": 34,
-      "price": 1320000,
+      "price": 1310000,
       "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 7,
@@ -28619,8 +28706,8 @@
         6
       ],
       "points": 123,
-      "price": 19340000,
-      "priceIncrement": 60000,
+      "price": 19440000,
+      "priceIncrement": 100000,
       "playedHome": 7,
       "playedAway": 7,
       "pointsHome": 64,
@@ -28663,8 +28750,8 @@
         3
       ],
       "points": 52,
-      "price": 1710000,
-      "priceIncrement": -70000,
+      "price": 1670000,
+      "priceIncrement": -40000,
       "playedHome": 6,
       "playedAway": 6,
       "pointsHome": 32,
@@ -28707,7 +28794,7 @@
         2
       ],
       "points": 114,
-      "price": 15620000,
+      "price": 15630000,
       "priceIncrement": 10000,
       "playedHome": 6,
       "playedAway": 6,
@@ -28795,7 +28882,7 @@
         null
       ],
       "points": 27,
-      "price": 620000,
+      "price": 610000,
       "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 2,
@@ -28817,8 +28904,8 @@
         3
       ],
       "points": 44,
-      "price": 1540000,
-      "priceIncrement": -10000,
+      "price": 1520000,
+      "priceIncrement": -20000,
       "playedHome": 6,
       "playedAway": 6,
       "pointsHome": 26,
@@ -28839,8 +28926,8 @@
         "injured"
       ],
       "points": 44,
-      "price": 2970000,
-      "priceIncrement": 40000,
+      "price": 3000000,
+      "priceIncrement": 30000,
       "playedHome": 3,
       "playedAway": 6,
       "pointsHome": 18,
@@ -28861,7 +28948,7 @@
         "injured"
       ],
       "points": 9,
-      "price": 760000,
+      "price": 750000,
       "priceIncrement": -10000,
       "playedHome": 1,
       "playedAway": 1,
@@ -28905,8 +28992,8 @@
         7
       ],
       "points": 72,
-      "price": 3900000,
-      "priceIncrement": -10000,
+      "price": 3910000,
+      "priceIncrement": 10000,
       "playedHome": 7,
       "playedAway": 7,
       "pointsHome": 34,
@@ -28927,8 +29014,8 @@
         10
       ],
       "points": 58,
-      "price": 1710000,
-      "priceIncrement": 10000,
+      "price": 1750000,
+      "priceIncrement": 40000,
       "playedHome": 7,
       "playedAway": 5,
       "pointsHome": 22,
@@ -28949,7 +29036,7 @@
         2
       ],
       "points": 20,
-      "price": 1110000,
+      "price": 1090000,
       "priceIncrement": -20000,
       "playedHome": 5,
       "playedAway": 4,
@@ -28971,8 +29058,8 @@
         3
       ],
       "points": 59,
-      "price": 8210000,
-      "priceIncrement": 0,
+      "price": 8200000,
+      "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 6,
       "pointsHome": 22,
@@ -28989,8 +29076,8 @@
         null,
         null,
         null,
-        2,
-        null
+        null,
+        2
       ],
       "points": 11,
       "price": 240000,
@@ -29015,8 +29102,8 @@
         "injured"
       ],
       "points": 21,
-      "price": 2650000,
-      "priceIncrement": -20000,
+      "price": 2640000,
+      "priceIncrement": -10000,
       "playedHome": 2,
       "playedAway": 4,
       "pointsHome": 8,
@@ -29059,7 +29146,7 @@
         6
       ],
       "points": 47,
-      "price": 3520000,
+      "price": 3480000,
       "priceIncrement": -40000,
       "playedHome": 6,
       "playedAway": 6,
@@ -29081,7 +29168,7 @@
         2
       ],
       "points": 41,
-      "price": 1250000,
+      "price": 1240000,
       "priceIncrement": -10000,
       "playedHome": 8,
       "playedAway": 6,
@@ -29103,8 +29190,8 @@
         7
       ],
       "points": 52,
-      "price": 1850000,
-      "priceIncrement": -20000,
+      "price": 1840000,
+      "priceIncrement": -10000,
       "playedHome": 6,
       "playedAway": 6,
       "pointsHome": 31,
@@ -29125,8 +29212,8 @@
         "injured"
       ],
       "points": 0,
-      "price": 680000,
-      "priceIncrement": 0,
+      "price": 670000,
+      "priceIncrement": -10000,
       "playedHome": 0,
       "playedAway": 0,
       "pointsHome": 0,
@@ -29147,8 +29234,8 @@
         5
       ],
       "points": 56,
-      "price": 2640000,
-      "priceIncrement": 0,
+      "price": 2600000,
+      "priceIncrement": -40000,
       "playedHome": 7,
       "playedAway": 5,
       "pointsHome": 29,
@@ -29191,8 +29278,8 @@
         5
       ],
       "points": 28,
-      "price": 1440000,
-      "priceIncrement": 10000,
+      "price": 1460000,
+      "priceIncrement": 20000,
       "playedHome": 4,
       "playedAway": 5,
       "pointsHome": 15,
@@ -29213,8 +29300,8 @@
         2
       ],
       "points": 32,
-      "price": 760000,
-      "priceIncrement": 0,
+      "price": 770000,
+      "priceIncrement": 10000,
       "playedHome": 6,
       "playedAway": 5,
       "pointsHome": 17,
@@ -29235,7 +29322,7 @@
         null
       ],
       "points": 12,
-      "price": 930000,
+      "price": 920000,
       "priceIncrement": -10000,
       "playedHome": 2,
       "playedAway": 3,
@@ -29279,8 +29366,8 @@
         4
       ],
       "points": 42,
-      "price": 2370000,
-      "priceIncrement": -10000,
+      "price": 2270000,
+      "priceIncrement": -100000,
       "playedHome": 5,
       "playedAway": 4,
       "pointsHome": 28,
@@ -29345,8 +29432,8 @@
         5
       ],
       "points": 30,
-      "price": 1810000,
-      "priceIncrement": 40000,
+      "price": 1840000,
+      "priceIncrement": 30000,
       "playedHome": 3,
       "playedAway": 4,
       "pointsHome": 17,
@@ -29367,7 +29454,7 @@
         2
       ],
       "points": 26,
-      "price": 730000,
+      "price": 720000,
       "priceIncrement": -10000,
       "playedHome": 6,
       "playedAway": 6,
@@ -29389,8 +29476,8 @@
         null
       ],
       "points": 45,
-      "price": 2540000,
-      "priceIncrement": -130000,
+      "price": 2440000,
+      "priceIncrement": -100000,
       "playedHome": 6,
       "playedAway": 5,
       "pointsHome": 28,
@@ -29433,8 +29520,8 @@
         4
       ],
       "points": 73,
-      "price": 5210000,
-      "priceIncrement": 50000,
+      "price": 5290000,
+      "priceIncrement": 80000,
       "playedHome": 6,
       "playedAway": 7,
       "pointsHome": 40,
@@ -29521,7 +29608,7 @@
         6
       ],
       "points": 26,
-      "price": 590000,
+      "price": 580000,
       "priceIncrement": -10000,
       "playedHome": 2,
       "playedAway": 2,
@@ -29543,8 +29630,8 @@
         6
       ],
       "points": 83,
-      "price": 6850000,
-      "priceIncrement": 90000,
+      "price": 6970000,
+      "priceIncrement": 120000,
       "playedHome": 7,
       "playedAway": 6,
       "pointsHome": 32,
@@ -29565,7 +29652,7 @@
         0
       ],
       "points": 38,
-      "price": 890000,
+      "price": 880000,
       "priceIncrement": -10000,
       "playedHome": 5,
       "playedAway": 7,
@@ -29587,8 +29674,8 @@
         "injured"
       ],
       "points": 83,
-      "price": 9800000,
-      "priceIncrement": 160000,
+      "price": 9990000,
+      "priceIncrement": 190000,
       "playedHome": 5,
       "playedAway": 6,
       "pointsHome": 32,
@@ -29609,8 +29696,8 @@
         13
       ],
       "points": 60,
-      "price": 11460000,
-      "priceIncrement": 150000,
+      "price": 11640000,
+      "priceIncrement": 180000,
       "playedHome": 4,
       "playedAway": 6,
       "pointsHome": 19,
@@ -29631,8 +29718,8 @@
         1
       ],
       "points": 47,
-      "price": 1420000,
-      "priceIncrement": 40000,
+      "price": 1480000,
+      "priceIncrement": 60000,
       "playedHome": 6,
       "playedAway": 4,
       "pointsHome": 25,
@@ -29675,7 +29762,7 @@
         null
       ],
       "points": -1,
-      "price": 790000,
+      "price": 780000,
       "priceIncrement": -10000,
       "playedHome": 1,
       "playedAway": 3,
@@ -29697,8 +29784,8 @@
         null
       ],
       "points": 24,
-      "price": 550000,
-      "priceIncrement": 40000,
+      "price": 600000,
+      "priceIncrement": 50000,
       "playedHome": 3,
       "playedAway": 1,
       "pointsHome": 19,
@@ -29719,8 +29806,8 @@
         3
       ],
       "points": 42,
-      "price": 1590000,
-      "priceIncrement": 40000,
+      "price": 1640000,
+      "priceIncrement": 50000,
       "playedHome": 6,
       "playedAway": 7,
       "pointsHome": 19,
@@ -29763,8 +29850,8 @@
         9
       ],
       "points": 45,
-      "price": 4370000,
-      "priceIncrement": 10000,
+      "price": 4310000,
+      "priceIncrement": -60000,
       "playedHome": 6,
       "playedAway": 6,
       "pointsHome": 35,
@@ -29829,8 +29916,8 @@
         6
       ],
       "points": 41,
-      "price": 2100000,
-      "priceIncrement": -20000,
+      "price": 2070000,
+      "priceIncrement": -30000,
       "playedHome": 5,
       "playedAway": 6,
       "pointsHome": 21,
@@ -29873,7 +29960,7 @@
         5
       ],
       "points": 52,
-      "price": 3810000,
+      "price": 3860000,
       "priceIncrement": 50000,
       "playedHome": 5,
       "playedAway": 7,
@@ -29895,7 +29982,7 @@
         5
       ],
       "points": 42,
-      "price": 1250000,
+      "price": 1260000,
       "priceIncrement": 10000,
       "playedHome": 6,
       "playedAway": 6,
@@ -29939,8 +30026,8 @@
         3
       ],
       "points": 18,
-      "price": 1150000,
-      "priceIncrement": 60000,
+      "price": 1230000,
+      "priceIncrement": 80000,
       "playedHome": 4,
       "playedAway": 3,
       "pointsHome": 7,
@@ -29954,18 +30041,18 @@
       "position": 4,
       "status": "ok",
       "fitness": [
+        3,
         10,
         4,
         3,
-        2,
         2
       ],
-      "points": 83,
-      "price": 6710000,
+      "points": 86,
+      "price": 6740000,
       "priceIncrement": 30000,
-      "playedHome": 6,
+      "playedHome": 7,
       "playedAway": 7,
-      "pointsHome": 31,
+      "pointsHome": 34,
       "pointsAway": 52,
       "pointsLastSeason": 157
     },
@@ -29983,8 +30070,8 @@
         11
       ],
       "points": 72,
-      "price": 6060000,
-      "priceIncrement": 60000,
+      "price": 6110000,
+      "priceIncrement": 50000,
       "playedHome": 5,
       "playedAway": 5,
       "pointsHome": 39,
@@ -30005,8 +30092,8 @@
         4
       ],
       "points": 71,
-      "price": 2940000,
-      "priceIncrement": 200000,
+      "price": 3150000,
+      "priceIncrement": 210000,
       "playedHome": 6,
       "playedAway": 7,
       "pointsHome": 22,
@@ -30049,7 +30136,7 @@
         1
       ],
       "points": 60,
-      "price": 6360000,
+      "price": 6370000,
       "priceIncrement": 10000,
       "playedHome": 6,
       "playedAway": 7,
@@ -30115,8 +30202,8 @@
         3
       ],
       "points": 48,
-      "price": 1870000,
-      "priceIncrement": -30000,
+      "price": 1850000,
+      "priceIncrement": -20000,
       "playedHome": 7,
       "playedAway": 7,
       "pointsHome": 24,
@@ -30137,7 +30224,7 @@
         2
       ],
       "points": 26,
-      "price": 420000,
+      "price": 410000,
       "priceIncrement": -10000,
       "playedHome": 5,
       "playedAway": 6,
@@ -30159,8 +30246,8 @@
         4
       ],
       "points": 58,
-      "price": 3370000,
-      "priceIncrement": 0,
+      "price": 3350000,
+      "priceIncrement": -20000,
       "playedHome": 6,
       "playedAway": 5,
       "pointsHome": 36,
@@ -30181,7 +30268,7 @@
         7
       ],
       "points": 63,
-      "price": 7700000,
+      "price": 7760000,
       "priceIncrement": 60000,
       "playedHome": 5,
       "playedAway": 7,
@@ -30203,8 +30290,8 @@
         0
       ],
       "points": 28,
-      "price": 1040000,
-      "priceIncrement": -20000,
+      "price": 1030000,
+      "priceIncrement": -10000,
       "playedHome": 3,
       "playedAway": 5,
       "pointsHome": 16,
@@ -30269,8 +30356,8 @@
         4
       ],
       "points": 73,
-      "price": 3380000,
-      "priceIncrement": -30000,
+      "price": 3340000,
+      "priceIncrement": -40000,
       "playedHome": 8,
       "playedAway": 6,
       "pointsHome": 41,
@@ -30284,18 +30371,18 @@
       "position": 4,
       "status": "ok",
       "fitness": [
+        3,
         null,
         2,
         null,
-        2,
         2
       ],
-      "points": 36,
-      "price": 880000,
+      "points": 39,
+      "price": 870000,
       "priceIncrement": -10000,
-      "playedHome": 5,
+      "playedHome": 6,
       "playedAway": 5,
-      "pointsHome": 19,
+      "pointsHome": 22,
       "pointsAway": 17,
       "pointsLastSeason": null
     },
@@ -30335,8 +30422,8 @@
         0
       ],
       "points": 38,
-      "price": 1630000,
-      "priceIncrement": -10000,
+      "price": 1610000,
+      "priceIncrement": -20000,
       "playedHome": 4,
       "playedAway": 5,
       "pointsHome": 13,
@@ -30379,7 +30466,7 @@
         "injured"
       ],
       "points": 26,
-      "price": 810000,
+      "price": 800000,
       "priceIncrement": -10000,
       "playedHome": 3,
       "playedAway": 3,
@@ -30445,7 +30532,7 @@
         2
       ],
       "points": 22,
-      "price": 420000,
+      "price": 410000,
       "priceIncrement": -10000,
       "playedHome": 5,
       "playedAway": 6,
@@ -30480,7 +30567,7 @@
       "name": "Oriol Rey",
       "teamID": 10,
       "position": 3,
-      "status": "doubt",
+      "status": "injured",
       "fitness": [
         6,
         3,
@@ -30489,7 +30576,7 @@
         null
       ],
       "points": 45,
-      "price": 620000,
+      "price": 610000,
       "priceIncrement": -10000,
       "playedHome": 7,
       "playedAway": 6,
@@ -30511,7 +30598,7 @@
         null
       ],
       "points": 30,
-      "price": 750000,
+      "price": 740000,
       "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 5,
@@ -30533,7 +30620,7 @@
         "doubt"
       ],
       "points": 72,
-      "price": 4070000,
+      "price": 4030000,
       "priceIncrement": -40000,
       "playedHome": 6,
       "playedAway": 6,
@@ -30643,8 +30730,8 @@
         5
       ],
       "points": 39,
-      "price": 1210000,
-      "priceIncrement": 30000,
+      "price": 1250000,
+      "priceIncrement": 40000,
       "playedHome": 4,
       "playedAway": 5,
       "pointsHome": 15,
@@ -30688,7 +30775,7 @@
       ],
       "points": 48,
       "price": 1760000,
-      "priceIncrement": 20000,
+      "priceIncrement": 0,
       "playedHome": 6,
       "playedAway": 7,
       "pointsHome": 25,
@@ -30709,7 +30796,7 @@
         null
       ],
       "points": 34,
-      "price": 610000,
+      "price": 600000,
       "priceIncrement": -10000,
       "playedHome": 6,
       "playedAway": 6,
@@ -30753,8 +30840,8 @@
         4
       ],
       "points": 58,
-      "price": 3210000,
-      "priceIncrement": 20000,
+      "price": 3240000,
+      "priceIncrement": 30000,
       "playedHome": 7,
       "playedAway": 7,
       "pointsHome": 32,
@@ -30775,7 +30862,7 @@
         5
       ],
       "points": 68,
-      "price": 5350000,
+      "price": 5380000,
       "priceIncrement": 30000,
       "playedHome": 6,
       "playedAway": 8,
@@ -30791,17 +30878,17 @@
       "status": "ok",
       "fitness": [
         5,
+        5,
         6,
         null,
-        2,
-        null
+        2
       ],
-      "points": 36,
-      "price": 1280000,
+      "points": 41,
+      "price": 1290000,
       "priceIncrement": 10000,
-      "playedHome": 5,
+      "playedHome": 6,
       "playedAway": 5,
-      "pointsHome": 20,
+      "pointsHome": 25,
       "pointsAway": 16,
       "pointsLastSeason": 133
     },
@@ -30819,7 +30906,7 @@
         6
       ],
       "points": 30,
-      "price": 790000,
+      "price": 780000,
       "priceIncrement": -10000,
       "playedHome": 2,
       "playedAway": 3,
@@ -30841,7 +30928,7 @@
         3
       ],
       "points": 31,
-      "price": 350000,
+      "price": 370000,
       "priceIncrement": 20000,
       "playedHome": 5,
       "playedAway": 5,
@@ -30863,7 +30950,7 @@
         2
       ],
       "points": 30,
-      "price": 670000,
+      "price": 660000,
       "priceIncrement": -10000,
       "playedHome": 7,
       "playedAway": 6,
@@ -30907,7 +30994,7 @@
         2
       ],
       "points": 47,
-      "price": 1980000,
+      "price": 1970000,
       "priceIncrement": -10000,
       "playedHome": 7,
       "playedAway": 7,
@@ -30929,8 +31016,8 @@
         10
       ],
       "points": 31,
-      "price": 1560000,
-      "priceIncrement": -30000,
+      "price": 1520000,
+      "priceIncrement": -40000,
       "playedHome": 5,
       "playedAway": 6,
       "pointsHome": 8,
@@ -30951,8 +31038,8 @@
         3
       ],
       "points": 44,
-      "price": 1830000,
-      "priceIncrement": 0,
+      "price": 1820000,
+      "priceIncrement": -10000,
       "playedHome": 5,
       "playedAway": 5,
       "pointsHome": 24,
@@ -31017,8 +31104,8 @@
         2
       ],
       "points": 60,
-      "price": 3380000,
-      "priceIncrement": -50000,
+      "price": 3260000,
+      "priceIncrement": -120000,
       "playedHome": 5,
       "playedAway": 8,
       "pointsHome": 31,
@@ -31030,13 +31117,13 @@
       "name": "Riedel",
       "teamID": 7,
       "position": 2,
-      "status": "sanctioned",
+      "status": "ok",
       "fitness": [
+        "sanctioned",
         4,
         null,
         "injured",
-        null,
-        3
+        null
       ],
       "points": 26,
       "price": 480000,
@@ -31061,8 +31148,8 @@
         null
       ],
       "points": 25,
-      "price": 1120000,
-      "priceIncrement": 80000,
+      "price": 1160000,
+      "priceIncrement": 40000,
       "playedHome": 5,
       "playedAway": 4,
       "pointsHome": 11,
@@ -31105,8 +31192,8 @@
         10
       ],
       "points": 76,
-      "price": 6160000,
-      "priceIncrement": 50000,
+      "price": 6240000,
+      "priceIncrement": 80000,
       "playedHome": 6,
       "playedAway": 8,
       "pointsHome": 23,
@@ -31171,7 +31258,7 @@
         "injured"
       ],
       "points": 51,
-      "price": 1780000,
+      "price": 1760000,
       "priceIncrement": -20000,
       "playedHome": 4,
       "playedAway": 4,
@@ -31193,7 +31280,7 @@
         4
       ],
       "points": 31,
-      "price": 780000,
+      "price": 770000,
       "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 6,
@@ -31237,7 +31324,7 @@
         7
       ],
       "points": 46,
-      "price": 1400000,
+      "price": 1380000,
       "priceIncrement": -20000,
       "playedHome": 6,
       "playedAway": 6,
@@ -31296,19 +31383,19 @@
       "position": 4,
       "status": "ok",
       "fitness": [
+        1,
         -1,
         2,
         13,
-        2,
-        13
+        2
       ],
-      "points": 57,
-      "price": 3220000,
+      "points": 58,
+      "price": 3190000,
       "priceIncrement": -30000,
       "playedHome": 7,
-      "playedAway": 6,
+      "playedAway": 7,
       "pointsHome": 48,
-      "pointsAway": 9,
+      "pointsAway": 10,
       "pointsLastSeason": 94
     },
     "39801": {
@@ -31318,19 +31405,19 @@
       "position": 2,
       "status": "ok",
       "fitness": [
+        5,
         "doubt",
         5,
         9,
-        null,
-        3
+        null
       ],
-      "points": 28,
-      "price": 610000,
-      "priceIncrement": -10000,
+      "points": 33,
+      "price": 620000,
+      "priceIncrement": 10000,
       "playedHome": 5,
-      "playedAway": 4,
+      "playedAway": 5,
       "pointsHome": 17,
-      "pointsAway": 11,
+      "pointsAway": 16,
       "pointsLastSeason": 31
     },
     "39804": {
@@ -31340,19 +31427,19 @@
       "position": 2,
       "status": "ok",
       "fitness": [
+        7,
         3,
         "doubt",
         "doubt",
-        "doubt",
-        "injured"
+        "doubt"
       ],
-      "points": 21,
-      "price": 1370000,
-      "priceIncrement": 0,
+      "points": 28,
+      "price": 1390000,
+      "priceIncrement": 20000,
       "playedHome": 4,
-      "playedAway": 4,
+      "playedAway": 5,
       "pointsHome": 10,
-      "pointsAway": 11,
+      "pointsAway": 18,
       "pointsLastSeason": 78
     },
     "39813": {
@@ -31391,8 +31478,8 @@
         4
       ],
       "points": 55,
-      "price": 1610000,
-      "priceIncrement": -20000,
+      "price": 1600000,
+      "priceIncrement": -10000,
       "playedHome": 7,
       "playedAway": 7,
       "pointsHome": 35,
@@ -31413,8 +31500,8 @@
         4
       ],
       "points": 74,
-      "price": 3190000,
-      "priceIncrement": 80000,
+      "price": 3290000,
+      "priceIncrement": 100000,
       "playedHome": 7,
       "playedAway": 6,
       "pointsHome": 45,
@@ -31435,8 +31522,8 @@
         13
       ],
       "points": 56,
-      "price": 3130000,
-      "priceIncrement": -30000,
+      "price": 3090000,
+      "priceIncrement": -40000,
       "playedHome": 6,
       "playedAway": 7,
       "pointsHome": 20,
@@ -31457,8 +31544,8 @@
         -1
       ],
       "points": 17,
-      "price": 1730000,
-      "priceIncrement": -30000,
+      "price": 1710000,
+      "priceIncrement": -20000,
       "playedHome": 5,
       "playedAway": 6,
       "pointsHome": 7,
@@ -31501,8 +31588,8 @@
         6
       ],
       "points": 48,
-      "price": 1300000,
-      "priceIncrement": 40000,
+      "price": 1350000,
+      "priceIncrement": 50000,
       "playedHome": 5,
       "playedAway": 7,
       "pointsHome": 18,
@@ -31523,7 +31610,7 @@
         1
       ],
       "points": 31,
-      "price": 540000,
+      "price": 530000,
       "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 5,
@@ -31545,8 +31632,8 @@
         4
       ],
       "points": 49,
-      "price": 2430000,
-      "priceIncrement": -20000,
+      "price": 2400000,
+      "priceIncrement": -30000,
       "playedHome": 4,
       "playedAway": 4,
       "pointsHome": 21,
@@ -31567,8 +31654,8 @@
         5
       ],
       "points": 39,
-      "price": 2190000,
-      "priceIncrement": 20000,
+      "price": 2200000,
+      "priceIncrement": 10000,
       "playedHome": 4,
       "playedAway": 4,
       "pointsHome": 20,
@@ -31589,8 +31676,8 @@
         2
       ],
       "points": 71,
-      "price": 3730000,
-      "priceIncrement": -20000,
+      "price": 3720000,
+      "priceIncrement": -10000,
       "playedHome": 7,
       "playedAway": 7,
       "pointsHome": 46,
@@ -31633,8 +31720,8 @@
         3
       ],
       "points": 46,
-      "price": 1890000,
-      "priceIncrement": -20000,
+      "price": 1860000,
+      "priceIncrement": -30000,
       "playedHome": 7,
       "playedAway": 7,
       "pointsHome": 28,
@@ -31677,8 +31764,8 @@
         5
       ],
       "points": 39,
-      "price": 1640000,
-      "priceIncrement": -30000,
+      "price": 1600000,
+      "priceIncrement": -40000,
       "playedHome": 5,
       "playedAway": 5,
       "pointsHome": 21,
@@ -31700,7 +31787,7 @@
       ],
       "points": 79,
       "price": 6430000,
-      "priceIncrement": 20000,
+      "priceIncrement": 0,
       "playedHome": 7,
       "playedAway": 7,
       "pointsHome": 42,
@@ -31721,7 +31808,7 @@
         2
       ],
       "points": 35,
-      "price": 720000,
+      "price": 710000,
       "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 4,
@@ -31765,8 +31852,8 @@
         2
       ],
       "points": 21,
-      "price": 340000,
-      "priceIncrement": 0,
+      "price": 330000,
+      "priceIncrement": -10000,
       "playedHome": 5,
       "playedAway": 5,
       "pointsHome": 11,
@@ -31787,8 +31874,8 @@
         7
       ],
       "points": 61,
-      "price": 6730000,
-      "priceIncrement": -90000,
+      "price": 6570000,
+      "priceIncrement": -160000,
       "playedHome": 6,
       "playedAway": 7,
       "pointsHome": 26,
@@ -31809,7 +31896,7 @@
         null
       ],
       "points": 20,
-      "price": 790000,
+      "price": 780000,
       "priceIncrement": -10000,
       "playedHome": 2,
       "playedAway": 4,
@@ -31831,8 +31918,8 @@
         3
       ],
       "points": 44,
-      "price": 4500000,
-      "priceIncrement": 20000,
+      "price": 4530000,
+      "priceIncrement": 30000,
       "playedHome": 6,
       "playedAway": 6,
       "pointsHome": 21,
@@ -31854,7 +31941,7 @@
       ],
       "points": 63,
       "price": 6630000,
-      "priceIncrement": 10000,
+      "priceIncrement": 0,
       "playedHome": 6,
       "playedAway": 7,
       "pointsHome": 27,
@@ -31919,7 +32006,7 @@
         4
       ],
       "points": 46,
-      "price": 1180000,
+      "price": 1160000,
       "priceIncrement": -20000,
       "playedHome": 6,
       "playedAway": 6,
@@ -31985,7 +32072,7 @@
         null
       ],
       "points": 16,
-      "price": 650000,
+      "price": 640000,
       "priceIncrement": -10000,
       "playedHome": 6,
       "playedAway": 3,
@@ -32029,7 +32116,7 @@
         6
       ],
       "points": 54,
-      "price": 2150000,
+      "price": 2130000,
       "priceIncrement": -20000,
       "playedHome": 7,
       "playedAway": 7,
@@ -32095,8 +32182,8 @@
         5
       ],
       "points": 87,
-      "price": 11690000,
-      "priceIncrement": 80000,
+      "price": 11780000,
+      "priceIncrement": 90000,
       "playedHome": 6,
       "playedAway": 7,
       "pointsHome": 52,
@@ -32117,7 +32204,7 @@
         null
       ],
       "points": 18,
-      "price": 660000,
+      "price": 650000,
       "priceIncrement": -10000,
       "playedHome": 1,
       "playedAway": 1,
@@ -32227,7 +32314,7 @@
         5
       ],
       "points": 27,
-      "price": 650000,
+      "price": 640000,
       "priceIncrement": -10000,
       "playedHome": 5,
       "playedAway": 2,
@@ -32294,7 +32381,7 @@
       ],
       "points": 12,
       "price": 490000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "playedHome": 3,
       "playedAway": 3,
       "pointsHome": 10,
@@ -32315,7 +32402,7 @@
         "injured"
       ],
       "points": 31,
-      "price": 800000,
+      "price": 790000,
       "priceIncrement": -10000,
       "playedHome": 3,
       "playedAway": 5,
@@ -32337,7 +32424,7 @@
         5
       ],
       "points": 32,
-      "price": 540000,
+      "price": 530000,
       "priceIncrement": -10000,
       "playedHome": 6,
       "playedAway": 7,
@@ -32359,7 +32446,7 @@
         "injured"
       ],
       "points": 11,
-      "price": 600000,
+      "price": 680000,
       "priceIncrement": 80000,
       "playedHome": 1,
       "playedAway": 1,
@@ -32381,8 +32468,8 @@
         5
       ],
       "points": 45,
-      "price": 1630000,
-      "priceIncrement": -40000,
+      "price": 1600000,
+      "priceIncrement": -30000,
       "playedHome": 7,
       "playedAway": 6,
       "pointsHome": 22,
@@ -32403,7 +32490,7 @@
         3
       ],
       "points": 30,
-      "price": 780000,
+      "price": 770000,
       "priceIncrement": -10000,
       "playedHome": 6,
       "playedAway": 6,
@@ -32469,7 +32556,7 @@
         3
       ],
       "points": 31,
-      "price": 470000,
+      "price": 460000,
       "priceIncrement": -10000,
       "playedHome": 6,
       "playedAway": 5,
@@ -32535,7 +32622,7 @@
         null
       ],
       "points": -3,
-      "price": 490000,
+      "price": 480000,
       "priceIncrement": -10000,
       "playedHome": 2,
       "playedAway": 0,
@@ -32594,19 +32681,19 @@
       "position": 3,
       "status": "ok",
       "fitness": [
+        4,
         -2,
         3,
         11,
-        "doubt",
         "doubt"
       ],
-      "points": 35,
-      "price": 1040000,
+      "points": 39,
+      "price": 1030000,
       "priceIncrement": -10000,
       "playedHome": 6,
-      "playedAway": 4,
+      "playedAway": 5,
       "pointsHome": 20,
-      "pointsAway": 15,
+      "pointsAway": 19,
       "pointsLastSeason": null
     },
     "41608": {
@@ -32623,7 +32710,7 @@
         6
       ],
       "points": 27,
-      "price": 520000,
+      "price": 510000,
       "priceIncrement": -10000,
       "playedHome": 5,
       "playedAway": 3,
@@ -32646,7 +32733,7 @@
       ],
       "points": 35,
       "price": 580000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "playedHome": 3,
       "playedAway": 6,
       "pointsHome": 9,
@@ -32667,8 +32754,8 @@
         9
       ],
       "points": 92,
-      "price": 11570000,
-      "priceIncrement": 150000,
+      "price": 11700000,
+      "priceIncrement": 130000,
       "playedHome": 5,
       "playedAway": 8,
       "pointsHome": 31,
@@ -32684,8 +32771,8 @@
       "fitness": [
         null,
         null,
-        3,
         null,
+        3,
         null
       ],
       "points": 4,
@@ -32711,8 +32798,8 @@
         2
       ],
       "points": 42,
-      "price": 1510000,
-      "priceIncrement": -20000,
+      "price": 1470000,
+      "priceIncrement": -40000,
       "playedHome": 7,
       "playedAway": 6,
       "pointsHome": 21,
@@ -32755,7 +32842,7 @@
         5
       ],
       "points": 39,
-      "price": 1410000,
+      "price": 1390000,
       "priceIncrement": -20000,
       "playedHome": 5,
       "playedAway": 5,
@@ -32793,13 +32880,13 @@
       "status": "ok",
       "fitness": [
         null,
+        null,
         0,
         5,
-        8,
-        4
+        8
       ],
       "points": 24,
-      "price": 720000,
+      "price": 710000,
       "priceIncrement": -10000,
       "playedHome": 3,
       "playedAway": 4,
@@ -32865,7 +32952,7 @@
         3
       ],
       "points": 23,
-      "price": 870000,
+      "price": 860000,
       "priceIncrement": -10000,
       "playedHome": 5,
       "playedAway": 2,
@@ -32887,8 +32974,8 @@
         null
       ],
       "points": 18,
-      "price": 310000,
-      "priceIncrement": 40000,
+      "price": 360000,
+      "priceIncrement": 50000,
       "playedHome": 3,
       "playedAway": 2,
       "pointsHome": 13,
@@ -32931,7 +33018,7 @@
         3
       ],
       "points": 23,
-      "price": 1400000,
+      "price": 1380000,
       "priceIncrement": -20000,
       "playedHome": 3,
       "playedAway": 5,
@@ -32953,8 +33040,8 @@
         "sanctioned"
       ],
       "points": 16,
-      "price": 890000,
-      "priceIncrement": -20000,
+      "price": 880000,
+      "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 4,
       "pointsHome": 5,
@@ -32975,7 +33062,7 @@
         null
       ],
       "points": 11,
-      "price": 750000,
+      "price": 740000,
       "priceIncrement": -10000,
       "playedHome": 3,
       "playedAway": 2,
@@ -32991,17 +33078,17 @@
       "status": "ok",
       "fitness": [
         5,
+        5,
         6,
         null,
-        2,
-        null
+        2
       ],
-      "points": 27,
-      "price": 1090000,
-      "priceIncrement": 10000,
-      "playedHome": 3,
+      "points": 32,
+      "price": 1110000,
+      "priceIncrement": 20000,
+      "playedHome": 4,
       "playedAway": 4,
-      "pointsHome": 11,
+      "pointsHome": 16,
       "pointsAway": 16,
       "pointsLastSeason": null
     },
@@ -33012,11 +33099,11 @@
       "position": 2,
       "status": "ok",
       "fitness": [
+        null,
         1,
         null,
         2,
-        1,
-        4
+        1
       ],
       "points": 9,
       "price": 150000,
@@ -33063,8 +33150,8 @@
         null
       ],
       "points": 18,
-      "price": 370000,
-      "priceIncrement": 0,
+      "price": 360000,
+      "priceIncrement": -10000,
       "playedHome": 3,
       "playedAway": 4,
       "pointsHome": 7,
@@ -33078,11 +33165,11 @@
       "position": 3,
       "status": "ok",
       "fitness": [
+        null,
         3,
         3,
         0,
-        null,
-        2
+        null
       ],
       "points": 17,
       "price": 340000,
@@ -33107,7 +33194,7 @@
         5
       ],
       "points": 53,
-      "price": 3040000,
+      "price": 3000000,
       "priceIncrement": -40000,
       "playedHome": 5,
       "playedAway": 7,
@@ -33129,7 +33216,7 @@
         3
       ],
       "points": 49,
-      "price": 2150000,
+      "price": 2140000,
       "priceIncrement": -10000,
       "playedHome": 6,
       "playedAway": 6,
@@ -33151,8 +33238,8 @@
         3
       ],
       "points": 18,
-      "price": 430000,
-      "priceIncrement": 0,
+      "price": 420000,
+      "priceIncrement": -10000,
       "playedHome": 5,
       "playedAway": 4,
       "pointsHome": 9,
@@ -33173,8 +33260,8 @@
         1
       ],
       "points": 48,
-      "price": 3710000,
-      "priceIncrement": -80000,
+      "price": 3560000,
+      "priceIncrement": -150000,
       "playedHome": 4,
       "playedAway": 3,
       "pointsHome": 32,
@@ -33195,8 +33282,8 @@
         1
       ],
       "points": 74,
-      "price": 6400000,
-      "priceIncrement": -80000,
+      "price": 6300000,
+      "priceIncrement": -100000,
       "playedHome": 7,
       "playedAway": 7,
       "pointsHome": 33,
@@ -33239,8 +33326,8 @@
         11
       ],
       "points": 117,
-      "price": 10750000,
-      "priceIncrement": 230000,
+      "price": 10960000,
+      "priceIncrement": 210000,
       "playedHome": 7,
       "playedAway": 7,
       "pointsHome": 77,
@@ -33276,19 +33363,19 @@
       "position": 3,
       "status": "ok",
       "fitness": [
+        2,
         -1,
         1,
         1,
-        3,
-        6
+        3
       ],
-      "points": 27,
-      "price": 510000,
-      "priceIncrement": 0,
+      "points": 29,
+      "price": 500000,
+      "priceIncrement": -10000,
       "playedHome": 6,
-      "playedAway": 5,
+      "playedAway": 6,
       "pointsHome": 16,
-      "pointsAway": 11,
+      "pointsAway": 13,
       "pointsLastSeason": null
     },
     "42748": {
@@ -33305,8 +33392,8 @@
         3
       ],
       "points": 28,
-      "price": 1960000,
-      "priceIncrement": -90000,
+      "price": 1920000,
+      "priceIncrement": -40000,
       "playedHome": 6,
       "playedAway": 5,
       "pointsHome": 21,
@@ -33327,8 +33414,8 @@
         2
       ],
       "points": 38,
-      "price": 1090000,
-      "priceIncrement": -90000,
+      "price": 1030000,
+      "priceIncrement": -60000,
       "playedHome": 4,
       "playedAway": 4,
       "pointsHome": 26,
@@ -33349,8 +33436,8 @@
         "doubt"
       ],
       "points": 24,
-      "price": 890000,
-      "priceIncrement": -20000,
+      "price": 860000,
+      "priceIncrement": -30000,
       "playedHome": 5,
       "playedAway": 2,
       "pointsHome": 17,
@@ -33371,7 +33458,7 @@
         null
       ],
       "points": 17,
-      "price": 270000,
+      "price": 260000,
       "priceIncrement": -10000,
       "playedHome": 3,
       "playedAway": 5,
@@ -33393,7 +33480,7 @@
         3
       ],
       "points": 31,
-      "price": 880000,
+      "price": 870000,
       "priceIncrement": -10000,
       "playedHome": 6,
       "playedAway": 5,
@@ -33437,8 +33524,8 @@
         4
       ],
       "points": 35,
-      "price": 530000,
-      "priceIncrement": 10000,
+      "price": 550000,
+      "priceIncrement": 20000,
       "playedHome": 5,
       "playedAway": 5,
       "pointsHome": 21,
@@ -33459,8 +33546,8 @@
         4
       ],
       "points": 40,
-      "price": 2600000,
-      "priceIncrement": 80000,
+      "price": 2650000,
+      "priceIncrement": 50000,
       "playedHome": 4,
       "playedAway": 4,
       "pointsHome": 18,
@@ -33481,8 +33568,8 @@
         11
       ],
       "points": 39,
-      "price": 1470000,
-      "priceIncrement": 90000,
+      "price": 1570000,
+      "priceIncrement": 100000,
       "playedHome": 5,
       "playedAway": 5,
       "pointsHome": 28,
@@ -33503,8 +33590,8 @@
         -2
       ],
       "points": 10,
-      "price": 660000,
-      "priceIncrement": -10000,
+      "price": 640000,
+      "priceIncrement": -20000,
       "playedHome": 4,
       "playedAway": 2,
       "pointsHome": 6,
@@ -33518,19 +33605,19 @@
       "position": 4,
       "status": "ok",
       "fitness": [
+        3,
         1,
         2,
         1,
-        2,
-        "doubt"
+        2
       ],
-      "points": 27,
-      "price": 990000,
+      "points": 30,
+      "price": 980000,
       "priceIncrement": -10000,
       "playedHome": 5,
-      "playedAway": 4,
+      "playedAway": 5,
       "pointsHome": 18,
-      "pointsAway": 9,
+      "pointsAway": 12,
       "pointsLastSeason": null
     },
     "43262": {
@@ -33547,8 +33634,8 @@
         11
       ],
       "points": 58,
-      "price": 4660000,
-      "priceIncrement": 30000,
+      "price": 4720000,
+      "priceIncrement": 60000,
       "playedHome": 5,
       "playedAway": 5,
       "pointsHome": 31,
@@ -33569,8 +33656,8 @@
         null
       ],
       "points": 43,
-      "price": 3920000,
-      "priceIncrement": -100000,
+      "price": 3810000,
+      "priceIncrement": -110000,
       "playedHome": 3,
       "playedAway": 5,
       "pointsHome": 21,
@@ -33591,8 +33678,8 @@
         3
       ],
       "points": 31,
-      "price": 1290000,
-      "priceIncrement": -20000,
+      "price": 1260000,
+      "priceIncrement": -30000,
       "playedHome": 4,
       "playedAway": 5,
       "pointsHome": 8,
@@ -33613,8 +33700,8 @@
         3
       ],
       "points": 27,
-      "price": 880000,
-      "priceIncrement": -70000,
+      "price": 820000,
+      "priceIncrement": -60000,
       "playedHome": 4,
       "playedAway": 4,
       "pointsHome": 16,
@@ -33635,7 +33722,7 @@
         7
       ],
       "points": 56,
-      "price": 3190000,
+      "price": 3200000,
       "priceIncrement": 10000,
       "playedHome": 6,
       "playedAway": 5,
@@ -33657,7 +33744,7 @@
         null
       ],
       "points": 21,
-      "price": 550000,
+      "price": 540000,
       "priceIncrement": -10000,
       "playedHome": 5,
       "playedAway": 1,
@@ -33679,7 +33766,7 @@
         2
       ],
       "points": 21,
-      "price": 280000,
+      "price": 270000,
       "priceIncrement": -10000,
       "playedHome": 5,
       "playedAway": 3,
@@ -33701,7 +33788,7 @@
         1
       ],
       "points": 15,
-      "price": 230000,
+      "price": 250000,
       "priceIncrement": 20000,
       "playedHome": 2,
       "playedAway": 2,
@@ -33723,8 +33810,8 @@
         7
       ],
       "points": 68,
-      "price": 5590000,
-      "priceIncrement": 10000,
+      "price": 5640000,
+      "priceIncrement": 50000,
       "playedHome": 5,
       "playedAway": 6,
       "pointsHome": 32,
@@ -33767,8 +33854,8 @@
         6
       ],
       "points": 40,
-      "price": 1560000,
-      "priceIncrement": 10000,
+      "price": 1580000,
+      "priceIncrement": 20000,
       "playedHome": 4,
       "playedAway": 5,
       "pointsHome": 17,
@@ -33782,16 +33869,17 @@
       "position": 4,
       "status": "ok",
       "fitness": [
+        3,
         6,
         4,
         6
       ],
-      "points": 16,
-      "price": 2630000,
-      "priceIncrement": 100000,
-      "playedHome": 1,
+      "points": 19,
+      "price": 2700000,
+      "priceIncrement": 70000,
+      "playedHome": 2,
       "playedAway": 2,
-      "pointsHome": 4,
+      "pointsHome": 7,
       "pointsAway": 12,
       "pointsLastSeason": null
     }
@@ -33826,15 +33914,15 @@
       "position": 4,
       "status": "ok",
       "fitness": [
+        null,
         1,
         null,
         null,
-        2,
-        1
+        2
       ],
       "points": 6,
-      "price": 370000,
-      "priceIncrement": 0,
+      "price": 360000,
+      "priceIncrement": -10000,
       "playedHome": 3,
       "playedAway": 2
     },
@@ -33852,7 +33940,7 @@
         null
       ],
       "points": 17,
-      "price": 740000,
+      "price": 730000,
       "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 3
@@ -33902,15 +33990,15 @@
       "position": 2,
       "status": "ok",
       "fitness": [
+        null,
         3,
         1,
         2,
-        -2,
-        2
+        -2
       ],
       "points": 6,
-      "price": 380000,
-      "priceIncrement": 0,
+      "price": 370000,
+      "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 5
     },
@@ -33928,8 +34016,8 @@
         5
       ],
       "points": 41,
-      "price": 1300000,
-      "priceIncrement": -10000,
+      "price": 1280000,
+      "priceIncrement": -20000,
       "playedHome": 7,
       "playedAway": 5
     },
@@ -33966,7 +34054,7 @@
         3
       ],
       "points": 20,
-      "price": 820000,
+      "price": 810000,
       "priceIncrement": -10000,
       "playedHome": 3,
       "playedAway": 2
@@ -33985,7 +34073,7 @@
         3
       ],
       "points": 37,
-      "price": 810000,
+      "price": 790000,
       "priceIncrement": -20000,
       "playedHome": 5,
       "playedAway": 6
@@ -34061,8 +34149,8 @@
         4
       ],
       "points": 46,
-      "price": 1020000,
-      "priceIncrement": 10000,
+      "price": 1040000,
+      "priceIncrement": 20000,
       "playedHome": 7,
       "playedAway": 5
     },
@@ -34080,7 +34168,7 @@
         4
       ],
       "points": 45,
-      "price": 1500000,
+      "price": 1480000,
       "priceIncrement": -20000,
       "playedHome": 6,
       "playedAway": 5
@@ -34118,7 +34206,7 @@
         3
       ],
       "points": 12,
-      "price": 510000,
+      "price": 500000,
       "priceIncrement": -10000,
       "playedHome": 3,
       "playedAway": 3
@@ -34137,7 +34225,7 @@
         null
       ],
       "points": 28,
-      "price": 1430000,
+      "price": 1410000,
       "priceIncrement": -20000,
       "playedHome": 3,
       "playedAway": 1
@@ -34147,19 +34235,19 @@
       "name": "Mario Martín",
       "teamID": 8,
       "position": 3,
-      "status": "warned",
+      "status": "doubt",
       "fitness": [
+        5,
         3,
         0,
         "sanctioned",
-        -3,
-        2
+        -3
       ],
-      "points": 9,
+      "points": 14,
       "price": 580000,
       "priceIncrement": 0,
       "playedHome": 4,
-      "playedAway": 5
+      "playedAway": 6
     },
     {
       "id": 2480,
@@ -34175,8 +34263,8 @@
         2
       ],
       "points": 46,
-      "price": 1420000,
-      "priceIncrement": -30000,
+      "price": 1400000,
+      "priceIncrement": -20000,
       "playedHome": 6,
       "playedAway": 6
     },
@@ -34194,7 +34282,7 @@
         4
       ],
       "points": 21,
-      "price": 440000,
+      "price": 430000,
       "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 5
@@ -34213,7 +34301,7 @@
         "injured"
       ],
       "points": 34,
-      "price": 860000,
+      "price": 850000,
       "priceIncrement": -10000,
       "playedHome": 6,
       "playedAway": 4
@@ -34232,7 +34320,7 @@
         2
       ],
       "points": 19,
-      "price": 1470000,
+      "price": 1460000,
       "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 2
@@ -34251,7 +34339,7 @@
         null
       ],
       "points": 33,
-      "price": 760000,
+      "price": 750000,
       "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 6
@@ -34308,7 +34396,7 @@
         null
       ],
       "points": 15,
-      "price": 420000,
+      "price": 450000,
       "priceIncrement": 30000,
       "playedHome": 3,
       "playedAway": 1
@@ -34327,8 +34415,8 @@
         null
       ],
       "points": 19,
-      "price": 680000,
-      "priceIncrement": -30000,
+      "price": 660000,
+      "priceIncrement": -20000,
       "playedHome": 5,
       "playedAway": 3
     },
@@ -34346,7 +34434,7 @@
         null
       ],
       "points": 5,
-      "price": 190000,
+      "price": 180000,
       "priceIncrement": -10000,
       "playedHome": 2,
       "playedAway": 5
@@ -34365,8 +34453,8 @@
         2
       ],
       "points": 31,
-      "price": 790000,
-      "priceIncrement": 20000,
+      "price": 830000,
+      "priceIncrement": 40000,
       "playedHome": 7,
       "playedAway": 5
     },
@@ -34385,7 +34473,7 @@
       ],
       "points": 20,
       "price": 570000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "playedHome": 4,
       "playedAway": 5
     },
@@ -34422,8 +34510,8 @@
         null
       ],
       "points": 28,
-      "price": 910000,
-      "priceIncrement": -20000,
+      "price": 860000,
+      "priceIncrement": -50000,
       "playedHome": 4,
       "playedAway": 5
     },
@@ -34460,7 +34548,7 @@
         null
       ],
       "points": 19,
-      "price": 930000,
+      "price": 920000,
       "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 2
@@ -34479,7 +34567,7 @@
         3
       ],
       "points": 42,
-      "price": 1340000,
+      "price": 1330000,
       "priceIncrement": -10000,
       "playedHome": 7,
       "playedAway": 7
@@ -34491,15 +34579,15 @@
       "position": 4,
       "status": "ok",
       "fitness": [
+        null,
         3,
         5,
-        null,
         null,
         null
       ],
       "points": 22,
-      "price": 930000,
-      "priceIncrement": 10000,
+      "price": 920000,
+      "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 4
     },
@@ -34517,7 +34605,7 @@
         null
       ],
       "points": 23,
-      "price": 640000,
+      "price": 630000,
       "priceIncrement": -10000,
       "playedHome": 5,
       "playedAway": 5
@@ -34536,7 +34624,7 @@
         null
       ],
       "points": 28,
-      "price": 1220000,
+      "price": 1210000,
       "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 3
@@ -34565,16 +34653,16 @@
       "name": "Djené",
       "teamID": 8,
       "position": 2,
-      "status": "sanctioned",
+      "status": "warned",
       "fitness": [
+        "sanctioned",
         -4,
         5,
         5,
-        "sanctioned",
-        -7
+        "sanctioned"
       ],
       "points": 18,
-      "price": 840000,
+      "price": 830000,
       "priceIncrement": -10000,
       "playedHome": 7,
       "playedAway": 5
@@ -34593,8 +34681,8 @@
         2
       ],
       "points": 24,
-      "price": 940000,
-      "priceIncrement": -20000,
+      "price": 890000,
+      "priceIncrement": -50000,
       "playedHome": 7,
       "playedAway": 5
     },
@@ -34603,7 +34691,7 @@
       "name": "Balde",
       "teamID": 3,
       "position": 2,
-      "status": "doubt",
+      "status": "ok",
       "fitness": [
         "doubt",
         null,
@@ -34612,7 +34700,7 @@
         1
       ],
       "points": 12,
-      "price": 790000,
+      "price": 780000,
       "priceIncrement": -10000,
       "playedHome": 3,
       "playedAway": 0
@@ -34643,14 +34731,14 @@
       "position": 2,
       "status": "ok",
       "fitness": [
+        null,
         3,
         null,
         null,
-        0,
-        2
+        0
       ],
       "points": 23,
-      "price": 760000,
+      "price": 750000,
       "priceIncrement": -10000,
       "playedHome": 5,
       "playedAway": 3
@@ -34688,8 +34776,8 @@
         "injured"
       ],
       "points": 34,
-      "price": 950000,
-      "priceIncrement": 0,
+      "price": 960000,
+      "priceIncrement": 10000,
       "playedHome": 5,
       "playedAway": 5
     },
@@ -34726,8 +34814,8 @@
         2
       ],
       "points": 31,
-      "price": 810000,
-      "priceIncrement": -10000,
+      "price": 790000,
+      "priceIncrement": -20000,
       "playedHome": 5,
       "playedAway": 6
     },
@@ -34758,15 +34846,15 @@
       "status": "ok",
       "fitness": [
         3,
+        3,
         null,
         6,
-        null,
         null
       ],
-      "points": 17,
+      "points": 20,
       "price": 360000,
       "priceIncrement": 0,
-      "playedHome": 2,
+      "playedHome": 3,
       "playedAway": 4
     },
     {
@@ -34783,7 +34871,7 @@
         null
       ],
       "points": 10,
-      "price": 450000,
+      "price": 440000,
       "priceIncrement": -10000,
       "playedHome": 3,
       "playedAway": 1
@@ -34821,7 +34909,7 @@
         3
       ],
       "points": 10,
-      "price": 1460000,
+      "price": 1440000,
       "priceIncrement": -20000,
       "playedHome": 1,
       "playedAway": 2
@@ -34928,16 +35016,16 @@
       "position": 2,
       "status": "ok",
       "fitness": [
+        4,
         2,
         "sanctioned",
         6,
-        null,
-        6
+        null
       ],
-      "points": 34,
+      "points": 38,
       "price": 990000,
       "priceIncrement": 0,
-      "playedHome": 5,
+      "playedHome": 6,
       "playedAway": 6
     },
     {
@@ -34974,7 +35062,7 @@
       ],
       "points": 13,
       "price": 610000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "playedHome": 8,
       "playedAway": 6
     },
@@ -35006,8 +35094,8 @@
       "fitness": [
         null,
         null,
-        "injured",
         null,
+        "injured",
         null
       ],
       "points": 0,
@@ -35030,8 +35118,8 @@
         null
       ],
       "points": 13,
-      "price": 340000,
-      "priceIncrement": 0,
+      "price": 330000,
+      "priceIncrement": -10000,
       "playedHome": 3,
       "playedAway": 4
     },
@@ -35081,15 +35169,15 @@
       "status": "ok",
       "fitness": [
         2,
+        2,
         null,
         3,
-        2,
         2
       ],
-      "points": 9,
+      "points": 11,
       "price": 1200000,
-      "priceIncrement": -10000,
-      "playedHome": 1,
+      "priceIncrement": 0,
+      "playedHome": 2,
       "playedAway": 3
     },
     {
@@ -35106,7 +35194,7 @@
         4
       ],
       "points": 25,
-      "price": 700000,
+      "price": 690000,
       "priceIncrement": -10000,
       "playedHome": 3,
       "playedAway": 3
@@ -35125,7 +35213,7 @@
         "injured"
       ],
       "points": 9,
-      "price": 760000,
+      "price": 750000,
       "priceIncrement": -10000,
       "playedHome": 2,
       "playedAway": 3
@@ -35156,16 +35244,16 @@
       "position": 3,
       "status": "ok",
       "fitness": [
+        4,
         5,
-        3,
         3,
         3,
         3
       ],
-      "points": 26,
-      "price": 650000,
+      "points": 30,
+      "price": 660000,
       "priceIncrement": 10000,
-      "playedHome": 4,
+      "playedHome": 5,
       "playedAway": 5
     },
     {
@@ -35201,7 +35289,7 @@
         3
       ],
       "points": 35,
-      "price": 1030000,
+      "price": 1020000,
       "priceIncrement": -10000,
       "playedHome": 5,
       "playedAway": 4
@@ -35239,7 +35327,7 @@
         4
       ],
       "points": 37,
-      "price": 1390000,
+      "price": 1380000,
       "priceIncrement": -10000,
       "playedHome": 6,
       "playedAway": 4
@@ -35277,7 +35365,7 @@
         null
       ],
       "points": 40,
-      "price": 870000,
+      "price": 860000,
       "priceIncrement": -10000,
       "playedHome": 7,
       "playedAway": 5
@@ -35315,8 +35403,8 @@
         null
       ],
       "points": 31,
-      "price": 1500000,
-      "priceIncrement": 0,
+      "price": 1490000,
+      "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 4
     },
@@ -35334,7 +35422,7 @@
         2
       ],
       "points": 29,
-      "price": 460000,
+      "price": 450000,
       "priceIncrement": -10000,
       "playedHome": 6,
       "playedAway": 4
@@ -35353,7 +35441,7 @@
         2
       ],
       "points": 37,
-      "price": 650000,
+      "price": 640000,
       "priceIncrement": -10000,
       "playedHome": 7,
       "playedAway": 7
@@ -35372,7 +35460,7 @@
         "injured"
       ],
       "points": 33,
-      "price": 600000,
+      "price": 590000,
       "priceIncrement": -10000,
       "playedHome": 7,
       "playedAway": 5
@@ -35384,17 +35472,17 @@
       "position": 3,
       "status": "ok",
       "fitness": [
+        6,
         "sanctioned",
         3,
         3,
-        1,
-        4
+        1
       ],
-      "points": 25,
+      "points": 31,
       "price": 770000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "playedHome": 5,
-      "playedAway": 5
+      "playedAway": 6
     },
     {
       "id": 19485,
@@ -35410,7 +35498,7 @@
         3
       ],
       "points": 34,
-      "price": 660000,
+      "price": 650000,
       "priceIncrement": -10000,
       "playedHome": 6,
       "playedAway": 5
@@ -35422,17 +35510,17 @@
       "position": 5,
       "status": "ok",
       "fitness": [
+        1,
         0,
         0,
         3,
-        0,
-        1
+        0
       ],
-      "points": 12,
+      "points": 13,
       "price": 580000,
       "priceIncrement": 0,
       "playedHome": 7,
-      "playedAway": 6
+      "playedAway": 7
     },
     {
       "id": 19508,
@@ -35486,8 +35574,8 @@
         6
       ],
       "points": 18,
-      "price": 1490000,
-      "priceIncrement": -30000,
+      "price": 1420000,
+      "priceIncrement": -70000,
       "playedHome": 3,
       "playedAway": 4
     },
@@ -35524,8 +35612,8 @@
         3
       ],
       "points": 20,
-      "price": 340000,
-      "priceIncrement": 0,
+      "price": 330000,
+      "priceIncrement": -10000,
       "playedHome": 3,
       "playedAway": 5
     },
@@ -35581,7 +35669,7 @@
         4
       ],
       "points": 40,
-      "price": 960000,
+      "price": 940000,
       "priceIncrement": -20000,
       "playedHome": 6,
       "playedAway": 7
@@ -35591,16 +35679,16 @@
       "name": "Urko",
       "teamID": 7,
       "position": 3,
-      "status": "injured",
+      "status": "doubt",
       "fitness": [
+        "doubt",
         "injured",
         "injured",
         "injured",
-        2,
-        null
+        2
       ],
       "points": 19,
-      "price": 700000,
+      "price": 690000,
       "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 5
@@ -35657,8 +35745,8 @@
         null
       ],
       "points": 23,
-      "price": 700000,
-      "priceIncrement": -10000,
+      "price": 670000,
+      "priceIncrement": -30000,
       "playedHome": 2,
       "playedAway": 3
     },
@@ -35676,7 +35764,7 @@
         null
       ],
       "points": 25,
-      "price": 470000,
+      "price": 460000,
       "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 3
@@ -35733,8 +35821,8 @@
         null
       ],
       "points": 9,
-      "price": 790000,
-      "priceIncrement": -10000,
+      "price": 760000,
+      "priceIncrement": -30000,
       "playedHome": 1,
       "playedAway": 1
     },
@@ -35771,8 +35859,8 @@
         2
       ],
       "points": 9,
-      "price": 1500000,
-      "priceIncrement": -40000,
+      "price": 1470000,
+      "priceIncrement": -30000,
       "playedHome": 2,
       "playedAway": 3
     },
@@ -35790,8 +35878,8 @@
         null
       ],
       "points": 20,
-      "price": 1040000,
-      "priceIncrement": 10000,
+      "price": 1070000,
+      "priceIncrement": 30000,
       "playedHome": 3,
       "playedAway": 4
     },
@@ -35897,16 +35985,16 @@
       "position": 4,
       "status": "ok",
       "fitness": [
+        2,
         null,
         "injured",
         "injured",
-        "doubt",
         "doubt"
       ],
-      "points": 3,
+      "points": 5,
       "price": 170000,
       "priceIncrement": 0,
-      "playedHome": 2,
+      "playedHome": 3,
       "playedAway": 1
     },
     {
@@ -35923,7 +36011,7 @@
         null
       ],
       "points": 12,
-      "price": 510000,
+      "price": 500000,
       "priceIncrement": -10000,
       "playedHome": 2,
       "playedAway": 3
@@ -35980,7 +36068,7 @@
         "doubt"
       ],
       "points": 26,
-      "price": 1480000,
+      "price": 1460000,
       "priceIncrement": -20000,
       "playedHome": 4,
       "playedAway": 3
@@ -36018,8 +36106,8 @@
         5
       ],
       "points": 20,
-      "price": 350000,
-      "priceIncrement": 0,
+      "price": 340000,
+      "priceIncrement": -10000,
       "playedHome": 2,
       "playedAway": 3
     },
@@ -36037,8 +36125,8 @@
         null
       ],
       "points": 22,
-      "price": 1340000,
-      "priceIncrement": 100000,
+      "price": 1460000,
+      "priceIncrement": 120000,
       "playedHome": 1,
       "playedAway": 1
     },
@@ -36056,7 +36144,7 @@
         4
       ],
       "points": 34,
-      "price": 740000,
+      "price": 730000,
       "priceIncrement": -10000,
       "playedHome": 6,
       "playedAway": 7
@@ -36094,8 +36182,8 @@
         "injured"
       ],
       "points": 22,
-      "price": 980000,
-      "priceIncrement": 0,
+      "price": 990000,
+      "priceIncrement": 10000,
       "playedHome": 2,
       "playedAway": 6
     },
@@ -36151,8 +36239,8 @@
         3
       ],
       "points": 38,
-      "price": 1090000,
-      "priceIncrement": 10000,
+      "price": 1110000,
+      "priceIncrement": 20000,
       "playedHome": 8,
       "playedAway": 5
     },
@@ -36284,7 +36372,7 @@
         "injured"
       ],
       "points": 25,
-      "price": 580000,
+      "price": 570000,
       "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 5
@@ -36322,8 +36410,8 @@
         3
       ],
       "points": 48,
-      "price": 1150000,
-      "priceIncrement": 10000,
+      "price": 1140000,
+      "priceIncrement": -10000,
       "playedHome": 5,
       "playedAway": 6
     },
@@ -36379,7 +36467,7 @@
         null
       ],
       "points": 17,
-      "price": 870000,
+      "price": 860000,
       "priceIncrement": -10000,
       "playedHome": 3,
       "playedAway": 4
@@ -36398,8 +36486,8 @@
         8
       ],
       "points": 31,
-      "price": 1350000,
-      "priceIncrement": -10000,
+      "price": 1330000,
+      "priceIncrement": -20000,
       "playedHome": 4,
       "playedAway": 5
     },
@@ -36410,11 +36498,11 @@
       "position": 2,
       "status": "ok",
       "fitness": [
+        "doubt",
         null,
         null,
         null,
-        null,
-        3
+        null
       ],
       "points": 7,
       "price": 310000,
@@ -36456,7 +36544,7 @@
       ],
       "points": 48,
       "price": 1280000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "playedHome": 7,
       "playedAway": 7
     },
@@ -36493,7 +36581,7 @@
         3
       ],
       "points": 34,
-      "price": 1320000,
+      "price": 1310000,
       "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 7
@@ -36588,8 +36676,8 @@
         4
       ],
       "points": 28,
-      "price": 870000,
-      "priceIncrement": -10000,
+      "price": 850000,
+      "priceIncrement": -20000,
       "playedHome": 5,
       "playedAway": 2
     },
@@ -36645,7 +36733,7 @@
         null
       ],
       "points": 27,
-      "price": 620000,
+      "price": 610000,
       "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 2
@@ -36664,8 +36752,8 @@
         5
       ],
       "points": 32,
-      "price": 1300000,
-      "priceIncrement": -10000,
+      "price": 1280000,
+      "priceIncrement": -20000,
       "playedHome": 6,
       "playedAway": 4
     },
@@ -36683,7 +36771,7 @@
         "injured"
       ],
       "points": 9,
-      "price": 760000,
+      "price": 750000,
       "priceIncrement": -10000,
       "playedHome": 1,
       "playedAway": 1
@@ -36721,7 +36809,7 @@
         2
       ],
       "points": 20,
-      "price": 1110000,
+      "price": 1090000,
       "priceIncrement": -20000,
       "playedHome": 5,
       "playedAway": 4
@@ -36740,7 +36828,7 @@
         5
       ],
       "points": 25,
-      "price": 1190000,
+      "price": 1180000,
       "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 4
@@ -36755,8 +36843,8 @@
         null,
         null,
         null,
-        2,
-        null
+        null,
+        2
       ],
       "points": 11,
       "price": 240000,
@@ -36797,7 +36885,7 @@
         2
       ],
       "points": 41,
-      "price": 1250000,
+      "price": 1240000,
       "priceIncrement": -10000,
       "playedHome": 8,
       "playedAway": 6
@@ -36816,8 +36904,8 @@
         "injured"
       ],
       "points": 0,
-      "price": 680000,
-      "priceIncrement": 0,
+      "price": 670000,
+      "priceIncrement": -10000,
       "playedHome": 0,
       "playedAway": 0
     },
@@ -36854,8 +36942,8 @@
         5
       ],
       "points": 28,
-      "price": 1440000,
-      "priceIncrement": 10000,
+      "price": 1460000,
+      "priceIncrement": 20000,
       "playedHome": 4,
       "playedAway": 5
     },
@@ -36873,8 +36961,8 @@
         2
       ],
       "points": 32,
-      "price": 760000,
-      "priceIncrement": 0,
+      "price": 770000,
+      "priceIncrement": 10000,
       "playedHome": 6,
       "playedAway": 5
     },
@@ -36892,7 +36980,7 @@
         null
       ],
       "points": 12,
-      "price": 930000,
+      "price": 920000,
       "priceIncrement": -10000,
       "playedHome": 2,
       "playedAway": 3
@@ -36968,7 +37056,7 @@
         2
       ],
       "points": 26,
-      "price": 730000,
+      "price": 720000,
       "priceIncrement": -10000,
       "playedHome": 6,
       "playedAway": 6
@@ -37063,7 +37151,7 @@
         6
       ],
       "points": 26,
-      "price": 590000,
+      "price": 580000,
       "priceIncrement": -10000,
       "playedHome": 2,
       "playedAway": 2
@@ -37082,7 +37170,7 @@
         0
       ],
       "points": 38,
-      "price": 890000,
+      "price": 880000,
       "priceIncrement": -10000,
       "playedHome": 5,
       "playedAway": 7
@@ -37101,8 +37189,8 @@
         1
       ],
       "points": 47,
-      "price": 1420000,
-      "priceIncrement": 40000,
+      "price": 1480000,
+      "priceIncrement": 60000,
       "playedHome": 6,
       "playedAway": 4
     },
@@ -37139,7 +37227,7 @@
         null
       ],
       "points": -1,
-      "price": 790000,
+      "price": 780000,
       "priceIncrement": -10000,
       "playedHome": 1,
       "playedAway": 3
@@ -37158,8 +37246,8 @@
         null
       ],
       "points": 24,
-      "price": 550000,
-      "priceIncrement": 40000,
+      "price": 600000,
+      "priceIncrement": 50000,
       "playedHome": 3,
       "playedAway": 1
     },
@@ -37272,7 +37360,7 @@
         5
       ],
       "points": 42,
-      "price": 1250000,
+      "price": 1260000,
       "priceIncrement": 10000,
       "playedHome": 6,
       "playedAway": 6
@@ -37329,8 +37417,8 @@
         3
       ],
       "points": 18,
-      "price": 1150000,
-      "priceIncrement": 60000,
+      "price": 1230000,
+      "priceIncrement": 80000,
       "playedHome": 4,
       "playedAway": 3
     },
@@ -37367,7 +37455,7 @@
         2
       ],
       "points": 4,
-      "price": 210000,
+      "price": 200000,
       "priceIncrement": -10000,
       "playedHome": 3,
       "playedAway": 2
@@ -37424,7 +37512,7 @@
         2
       ],
       "points": 26,
-      "price": 420000,
+      "price": 410000,
       "priceIncrement": -10000,
       "playedHome": 5,
       "playedAway": 6
@@ -37443,8 +37531,8 @@
         0
       ],
       "points": 28,
-      "price": 1040000,
-      "priceIncrement": -20000,
+      "price": 1030000,
+      "priceIncrement": -10000,
       "playedHome": 3,
       "playedAway": 5
     },
@@ -37493,16 +37581,16 @@
       "position": 4,
       "status": "ok",
       "fitness": [
+        3,
         null,
         2,
         null,
-        2,
         2
       ],
-      "points": 36,
-      "price": 880000,
+      "points": 39,
+      "price": 870000,
       "priceIncrement": -10000,
-      "playedHome": 5,
+      "playedHome": 6,
       "playedAway": 5
     },
     {
@@ -37576,7 +37664,7 @@
         "injured"
       ],
       "points": 26,
-      "price": 810000,
+      "price": 800000,
       "priceIncrement": -10000,
       "playedHome": 3,
       "playedAway": 3
@@ -37633,7 +37721,7 @@
         2
       ],
       "points": 22,
-      "price": 420000,
+      "price": 410000,
       "priceIncrement": -10000,
       "playedHome": 5,
       "playedAway": 6
@@ -37662,7 +37750,7 @@
       "name": "Oriol Rey",
       "teamID": 10,
       "position": 3,
-      "status": "doubt",
+      "status": "injured",
       "fitness": [
         6,
         3,
@@ -37671,7 +37759,7 @@
         null
       ],
       "points": 45,
-      "price": 620000,
+      "price": 610000,
       "priceIncrement": -10000,
       "playedHome": 7,
       "playedAway": 6
@@ -37690,7 +37778,7 @@
         null
       ],
       "points": 30,
-      "price": 750000,
+      "price": 740000,
       "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 5
@@ -37785,8 +37873,8 @@
         5
       ],
       "points": 39,
-      "price": 1210000,
-      "priceIncrement": 30000,
+      "price": 1250000,
+      "priceIncrement": 40000,
       "playedHome": 4,
       "playedAway": 5
     },
@@ -37816,11 +37904,11 @@
       "position": 2,
       "status": "ok",
       "fitness": [
+        null,
         1,
         null,
         3,
-        2,
-        null
+        2
       ],
       "points": 11,
       "price": 370000,
@@ -37842,7 +37930,7 @@
         null
       ],
       "points": 34,
-      "price": 610000,
+      "price": 600000,
       "priceIncrement": -10000,
       "playedHome": 6,
       "playedAway": 6
@@ -37892,14 +37980,15 @@
       "position": 5,
       "status": "ok",
       "fitness": [
+        1,
         3,
         1,
         3
       ],
-      "points": 7,
+      "points": 8,
       "price": 670000,
       "priceIncrement": 0,
-      "playedHome": 1,
+      "playedHome": 2,
       "playedAway": 2
     },
     {
@@ -37910,15 +37999,15 @@
       "status": "ok",
       "fitness": [
         5,
+        5,
         6,
         null,
-        2,
-        null
+        2
       ],
-      "points": 36,
-      "price": 1280000,
+      "points": 41,
+      "price": 1290000,
       "priceIncrement": 10000,
-      "playedHome": 5,
+      "playedHome": 6,
       "playedAway": 5
     },
     {
@@ -37935,7 +38024,7 @@
         6
       ],
       "points": 30,
-      "price": 790000,
+      "price": 780000,
       "priceIncrement": -10000,
       "playedHome": 2,
       "playedAway": 3
@@ -37954,7 +38043,7 @@
         3
       ],
       "points": 31,
-      "price": 350000,
+      "price": 370000,
       "priceIncrement": 20000,
       "playedHome": 5,
       "playedAway": 5
@@ -37973,7 +38062,7 @@
         2
       ],
       "points": 30,
-      "price": 670000,
+      "price": 660000,
       "priceIncrement": -10000,
       "playedHome": 7,
       "playedAway": 6
@@ -38040,13 +38129,13 @@
       "name": "Riedel",
       "teamID": 7,
       "position": 2,
-      "status": "sanctioned",
+      "status": "ok",
       "fitness": [
+        "sanctioned",
         4,
         null,
         "injured",
-        null,
-        3
+        null
       ],
       "points": 26,
       "price": 480000,
@@ -38068,8 +38157,8 @@
         null
       ],
       "points": 25,
-      "price": 1120000,
-      "priceIncrement": 80000,
+      "price": 1160000,
+      "priceIncrement": 40000,
       "playedHome": 5,
       "playedAway": 4
     },
@@ -38163,7 +38252,7 @@
         4
       ],
       "points": 31,
-      "price": 780000,
+      "price": 770000,
       "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 6
@@ -38201,7 +38290,7 @@
         0
       ],
       "points": 12,
-      "price": 360000,
+      "price": 350000,
       "priceIncrement": -10000,
       "playedHome": 7,
       "playedAway": 7
@@ -38220,8 +38309,8 @@
         3
       ],
       "points": 22,
-      "price": 1290000,
-      "priceIncrement": -10000,
+      "price": 1270000,
+      "priceIncrement": -20000,
       "playedHome": 7,
       "playedAway": 7
     },
@@ -38239,7 +38328,7 @@
         7
       ],
       "points": 46,
-      "price": 1400000,
+      "price": 1380000,
       "priceIncrement": -20000,
       "playedHome": 6,
       "playedAway": 6
@@ -38289,17 +38378,17 @@
       "position": 2,
       "status": "ok",
       "fitness": [
+        5,
         "doubt",
         5,
         9,
-        null,
-        3
+        null
       ],
-      "points": 28,
-      "price": 610000,
-      "priceIncrement": -10000,
+      "points": 33,
+      "price": 620000,
+      "priceIncrement": 10000,
       "playedHome": 5,
-      "playedAway": 4
+      "playedAway": 5
     },
     {
       "id": 39804,
@@ -38308,17 +38397,17 @@
       "position": 2,
       "status": "ok",
       "fitness": [
+        7,
         3,
         "doubt",
         "doubt",
-        "doubt",
-        "injured"
+        "doubt"
       ],
-      "points": 21,
-      "price": 1370000,
-      "priceIncrement": 0,
+      "points": 28,
+      "price": 1390000,
+      "priceIncrement": 20000,
       "playedHome": 4,
-      "playedAway": 4
+      "playedAway": 5
     },
     {
       "id": 39813,
@@ -38391,8 +38480,8 @@
         6
       ],
       "points": 48,
-      "price": 1300000,
-      "priceIncrement": 40000,
+      "price": 1350000,
+      "priceIncrement": 50000,
       "playedHome": 5,
       "playedAway": 7
     },
@@ -38410,7 +38499,7 @@
         1
       ],
       "points": 31,
-      "price": 540000,
+      "price": 530000,
       "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 5
@@ -38429,7 +38518,7 @@
         null
       ],
       "points": 3,
-      "price": 400000,
+      "price": 390000,
       "priceIncrement": -10000,
       "playedHome": 3,
       "playedAway": 3
@@ -38505,7 +38594,7 @@
         2
       ],
       "points": 35,
-      "price": 720000,
+      "price": 710000,
       "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 4
@@ -38562,8 +38651,8 @@
         2
       ],
       "points": 21,
-      "price": 340000,
-      "priceIncrement": 0,
+      "price": 330000,
+      "priceIncrement": -10000,
       "playedHome": 5,
       "playedAway": 5
     },
@@ -38581,7 +38670,7 @@
         null
       ],
       "points": 20,
-      "price": 790000,
+      "price": 780000,
       "priceIncrement": -10000,
       "playedHome": 2,
       "playedAway": 4
@@ -38657,7 +38746,7 @@
         4
       ],
       "points": 46,
-      "price": 1180000,
+      "price": 1160000,
       "priceIncrement": -20000,
       "playedHome": 6,
       "playedAway": 6
@@ -38714,7 +38803,7 @@
         null
       ],
       "points": 16,
-      "price": 650000,
+      "price": 640000,
       "priceIncrement": -10000,
       "playedHome": 6,
       "playedAway": 3
@@ -38790,7 +38879,7 @@
         null
       ],
       "points": 18,
-      "price": 660000,
+      "price": 650000,
       "priceIncrement": -10000,
       "playedHome": 1,
       "playedAway": 1
@@ -38904,7 +38993,7 @@
         5
       ],
       "points": 27,
-      "price": 650000,
+      "price": 640000,
       "priceIncrement": -10000,
       "playedHome": 5,
       "playedAway": 2
@@ -38962,7 +39051,7 @@
       ],
       "points": 12,
       "price": 490000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "playedHome": 3,
       "playedAway": 3
     },
@@ -38980,7 +39069,7 @@
         "injured"
       ],
       "points": 31,
-      "price": 800000,
+      "price": 790000,
       "priceIncrement": -10000,
       "playedHome": 3,
       "playedAway": 5
@@ -39018,7 +39107,7 @@
         5
       ],
       "points": 32,
-      "price": 540000,
+      "price": 530000,
       "priceIncrement": -10000,
       "playedHome": 6,
       "playedAway": 7
@@ -39037,7 +39126,7 @@
         "injured"
       ],
       "points": 11,
-      "price": 600000,
+      "price": 680000,
       "priceIncrement": 80000,
       "playedHome": 1,
       "playedAway": 1
@@ -39056,7 +39145,7 @@
         5
       ],
       "points": 42,
-      "price": 1120000,
+      "price": 1110000,
       "priceIncrement": -10000,
       "playedHome": 6,
       "playedAway": 6
@@ -39075,7 +39164,7 @@
         3
       ],
       "points": 30,
-      "price": 780000,
+      "price": 770000,
       "priceIncrement": -10000,
       "playedHome": 6,
       "playedAway": 6
@@ -39094,7 +39183,7 @@
         3
       ],
       "points": 22,
-      "price": 1370000,
+      "price": 1350000,
       "priceIncrement": -20000,
       "playedHome": 7,
       "playedAway": 7
@@ -39151,7 +39240,7 @@
         3
       ],
       "points": 31,
-      "price": 470000,
+      "price": 460000,
       "priceIncrement": -10000,
       "playedHome": 6,
       "playedAway": 5
@@ -39208,7 +39297,7 @@
         null
       ],
       "points": -3,
-      "price": 490000,
+      "price": 480000,
       "priceIncrement": -10000,
       "playedHome": 2,
       "playedAway": 0
@@ -39258,17 +39347,17 @@
       "position": 3,
       "status": "ok",
       "fitness": [
+        4,
         -2,
         3,
         11,
-        "doubt",
         "doubt"
       ],
-      "points": 35,
-      "price": 1040000,
+      "points": 39,
+      "price": 1030000,
       "priceIncrement": -10000,
       "playedHome": 6,
-      "playedAway": 4
+      "playedAway": 5
     },
     {
       "id": 41608,
@@ -39284,7 +39373,7 @@
         6
       ],
       "points": 27,
-      "price": 520000,
+      "price": 510000,
       "priceIncrement": -10000,
       "playedHome": 5,
       "playedAway": 3
@@ -39304,7 +39393,7 @@
       ],
       "points": 35,
       "price": 580000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "playedHome": 3,
       "playedAway": 6
     },
@@ -39317,8 +39406,8 @@
       "fitness": [
         null,
         null,
-        3,
         null,
+        3,
         null
       ],
       "points": 4,
@@ -39326,6 +39415,25 @@
       "priceIncrement": 0,
       "playedHome": 1,
       "playedAway": 1
+    },
+    {
+      "id": 41807,
+      "name": "Robbie Ure",
+      "teamID": 17,
+      "position": 4,
+      "status": "ok",
+      "fitness": [
+        null,
+        2,
+        2,
+        2,
+        2
+      ],
+      "points": 42,
+      "price": 1470000,
+      "priceIncrement": -40000,
+      "playedHome": 7,
+      "playedAway": 6
     },
     {
       "id": 41932,
@@ -39360,7 +39468,7 @@
         5
       ],
       "points": 39,
-      "price": 1410000,
+      "price": 1390000,
       "priceIncrement": -20000,
       "playedHome": 5,
       "playedAway": 5
@@ -39392,13 +39500,13 @@
       "status": "ok",
       "fitness": [
         null,
+        null,
         0,
         5,
-        8,
-        4
+        8
       ],
       "points": 24,
-      "price": 720000,
+      "price": 710000,
       "priceIncrement": -10000,
       "playedHome": 3,
       "playedAway": 4
@@ -39417,8 +39525,8 @@
         "injured"
       ],
       "points": 6,
-      "price": 470000,
-      "priceIncrement": -10000,
+      "price": 450000,
+      "priceIncrement": -20000,
       "playedHome": 1,
       "playedAway": 1
     },
@@ -39474,7 +39582,7 @@
         3
       ],
       "points": 23,
-      "price": 870000,
+      "price": 860000,
       "priceIncrement": -10000,
       "playedHome": 5,
       "playedAway": 2
@@ -39493,8 +39601,8 @@
         null
       ],
       "points": 18,
-      "price": 310000,
-      "priceIncrement": 40000,
+      "price": 360000,
+      "priceIncrement": 50000,
       "playedHome": 3,
       "playedAway": 2
     },
@@ -39506,14 +39614,14 @@
       "status": "injured",
       "fitness": [
         "injured",
-        4,
         "injured",
         4,
-        2
+        "injured",
+        4
       ],
       "points": 38,
-      "price": 1170000,
-      "priceIncrement": -10000,
+      "price": 1150000,
+      "priceIncrement": -20000,
       "playedHome": 6,
       "playedAway": 5
     },
@@ -39550,7 +39658,7 @@
         3
       ],
       "points": 23,
-      "price": 1400000,
+      "price": 1380000,
       "priceIncrement": -20000,
       "playedHome": 3,
       "playedAway": 5
@@ -39569,8 +39677,8 @@
         "sanctioned"
       ],
       "points": 16,
-      "price": 890000,
-      "priceIncrement": -20000,
+      "price": 880000,
+      "priceIncrement": -10000,
       "playedHome": 4,
       "playedAway": 4
     },
@@ -39588,7 +39696,7 @@
         null
       ],
       "points": 11,
-      "price": 750000,
+      "price": 740000,
       "priceIncrement": -10000,
       "playedHome": 3,
       "playedAway": 2
@@ -39601,15 +39709,15 @@
       "status": "ok",
       "fitness": [
         5,
+        5,
         6,
         null,
-        2,
-        null
+        2
       ],
-      "points": 27,
-      "price": 1090000,
-      "priceIncrement": 10000,
-      "playedHome": 3,
+      "points": 32,
+      "price": 1110000,
+      "priceIncrement": 20000,
+      "playedHome": 4,
       "playedAway": 4
     },
     {
@@ -39619,11 +39727,11 @@
       "position": 2,
       "status": "ok",
       "fitness": [
+        null,
         1,
         null,
         2,
-        1,
-        4
+        1
       ],
       "points": 9,
       "price": 150000,
@@ -39664,8 +39772,8 @@
         null
       ],
       "points": 18,
-      "price": 370000,
-      "priceIncrement": 0,
+      "price": 360000,
+      "priceIncrement": -10000,
       "playedHome": 3,
       "playedAway": 4
     },
@@ -39676,11 +39784,11 @@
       "position": 3,
       "status": "ok",
       "fitness": [
+        null,
         3,
         3,
         0,
-        null,
-        2
+        null
       ],
       "points": 17,
       "price": 340000,
@@ -39702,8 +39810,8 @@
         3
       ],
       "points": 18,
-      "price": 430000,
-      "priceIncrement": 0,
+      "price": 420000,
+      "priceIncrement": -10000,
       "playedHome": 5,
       "playedAway": 4
     },
@@ -39740,7 +39848,7 @@
         3
       ],
       "points": 20,
-      "price": 400000,
+      "price": 410000,
       "priceIncrement": 10000,
       "playedHome": 7,
       "playedAway": 7
@@ -39828,17 +39936,17 @@
       "position": 3,
       "status": "ok",
       "fitness": [
+        2,
         -1,
         1,
         1,
-        3,
-        6
+        3
       ],
-      "points": 27,
-      "price": 510000,
-      "priceIncrement": 0,
+      "points": 29,
+      "price": 500000,
+      "priceIncrement": -10000,
       "playedHome": 6,
-      "playedAway": 5
+      "playedAway": 6
     },
     {
       "id": 42747,
@@ -39873,8 +39981,8 @@
         2
       ],
       "points": 38,
-      "price": 1090000,
-      "priceIncrement": -90000,
+      "price": 1030000,
+      "priceIncrement": -60000,
       "playedHome": 4,
       "playedAway": 4
     },
@@ -39911,8 +40019,8 @@
         "doubt"
       ],
       "points": 24,
-      "price": 890000,
-      "priceIncrement": -20000,
+      "price": 860000,
+      "priceIncrement": -30000,
       "playedHome": 5,
       "playedAway": 2
     },
@@ -39930,7 +40038,7 @@
         null
       ],
       "points": 17,
-      "price": 270000,
+      "price": 260000,
       "priceIncrement": -10000,
       "playedHome": 3,
       "playedAway": 5
@@ -39949,7 +40057,7 @@
         3
       ],
       "points": 31,
-      "price": 880000,
+      "price": 870000,
       "priceIncrement": -10000,
       "playedHome": 6,
       "playedAway": 5
@@ -39987,8 +40095,8 @@
         4
       ],
       "points": 35,
-      "price": 530000,
-      "priceIncrement": 10000,
+      "price": 550000,
+      "priceIncrement": 20000,
       "playedHome": 5,
       "playedAway": 5
     },
@@ -40012,25 +40120,6 @@
       "playedAway": 1
     },
     {
-      "id": 43259,
-      "name": "Belocian",
-      "teamID": 812,
-      "position": 2,
-      "status": "ok",
-      "fitness": [
-        6,
-        8,
-        5,
-        1,
-        11
-      ],
-      "points": 39,
-      "price": 1470000,
-      "priceIncrement": 90000,
-      "playedHome": 5,
-      "playedAway": 5
-    },
-    {
       "id": 43260,
       "name": "Elliott",
       "teamID": 18,
@@ -40044,8 +40133,8 @@
         -2
       ],
       "points": 10,
-      "price": 660000,
-      "priceIncrement": -10000,
+      "price": 640000,
+      "priceIncrement": -20000,
       "playedHome": 4,
       "playedAway": 2
     },
@@ -40056,17 +40145,17 @@
       "position": 4,
       "status": "ok",
       "fitness": [
+        3,
         1,
         2,
         1,
-        2,
-        "doubt"
+        2
       ],
-      "points": 27,
-      "price": 990000,
+      "points": 30,
+      "price": 980000,
       "priceIncrement": -10000,
       "playedHome": 5,
-      "playedAway": 4
+      "playedAway": 5
     },
     {
       "id": 43264,
@@ -40082,8 +40171,8 @@
         3
       ],
       "points": 31,
-      "price": 1290000,
-      "priceIncrement": -20000,
+      "price": 1260000,
+      "priceIncrement": -30000,
       "playedHome": 4,
       "playedAway": 5
     },
@@ -40101,8 +40190,8 @@
         3
       ],
       "points": 27,
-      "price": 880000,
-      "priceIncrement": -70000,
+      "price": 820000,
+      "priceIncrement": -60000,
       "playedHome": 4,
       "playedAway": 4
     },
@@ -40120,7 +40209,7 @@
         null
       ],
       "points": 21,
-      "price": 550000,
+      "price": 540000,
       "priceIncrement": -10000,
       "playedHome": 5,
       "playedAway": 1
@@ -40139,7 +40228,7 @@
         2
       ],
       "points": 21,
-      "price": 280000,
+      "price": 270000,
       "priceIncrement": -10000,
       "playedHome": 5,
       "playedAway": 3
@@ -40158,7 +40247,7 @@
         1
       ],
       "points": 15,
-      "price": 230000,
+      "price": 250000,
       "priceIncrement": 20000,
       "playedHome": 2,
       "playedAway": 2
@@ -40196,7 +40285,7 @@
         null
       ],
       "points": 0,
-      "price": 310000,
+      "price": 300000,
       "priceIncrement": -10000,
       "playedHome": 0,
       "playedAway": 0
