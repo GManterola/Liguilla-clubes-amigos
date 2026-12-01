@@ -1,0 +1,54 @@
+name: 🎙️ Narración (texto a voz)
+
+# Convierte media/<jornada>/narracion.txt en audio (un mp3 por párrafo) con Piper,
+# una voz sintética libre en castellano. Se lanza al subir un narracion.txt.
+on:
+  push:
+    branches: [main]
+    paths: ['media/**/narracion.txt']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Instalar Piper y la voz
+        run: |
+          pip install piper-tts==1.2.0
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          V=https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_ES/davefx/medium
+          curl -sSL -o voz.onnx "$V/es_ES-davefx-medium.onnx"
+          curl -sSL -o voz.onnx.json "$V/es_ES-davefx-medium.onnx.json"
+      - name: Generar audio por párrafos
+        run: |
+          set -e
+          for f in media/*/narracion.txt; do
+            d=$(dirname "$f")
+            python3 - "$f" "$d" <<'PY'
+          import sys, subprocess, pathlib
+          src, out = sys.argv[1], pathlib.Path(sys.argv[2])
+          paras = [p.strip().replace("\n", " ") for p in open(src, encoding="utf-8").read().split("\n\n") if p.strip()]
+          for old in out.glob("voz-*.mp3"): old.unlink()
+          for i, p in enumerate(paras, 1):
+              wav = out / f"voz-{i:02d}.wav"
+              subprocess.run(["piper", "--model", "voz.onnx", "--output_file", str(wav), "--length_scale", "0.95", "--sentence_silence", "0.25"], input=p.encode("utf-8"), check=True)
+              subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-ac", "1", "-b:a", "96k", str(out / f"voz-{i:02d}.mp3")], check=True)
+              wav.unlink()
+          print(f"{src}: {len(paras)} párrafos")
+          PY
+          done
+      - name: Guardar en el repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add media/
+          git diff --cached --quiet && echo "Sin cambios" && exit 0
+          git commit -m "Narración generada"
+          git pull --rebase origin main && git push
