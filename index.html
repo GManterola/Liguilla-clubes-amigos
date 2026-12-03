@@ -80,7 +80,7 @@ button{font:inherit;color:inherit}
 
 /* ── Barra inferior ── */
 .nav{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--surface);border-top:1px solid var(--line);
-  display:grid;grid-template-columns:repeat(6,1fr);padding-bottom:env(safe-area-inset-bottom,0px);
+  display:grid;grid-template-columns:repeat(7,1fr);padding-bottom:env(safe-area-inset-bottom,0px);
   padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
 .nav a{display:flex;flex-direction:column;align-items:center;gap:3px;padding:9px 2px 10px;color:var(--muted);text-decoration:none;font-size:10.5px;font-weight:600}
 .nav a[aria-current="page"]{color:var(--accent)}
@@ -454,6 +454,29 @@ table.cmp{width:100%;border-collapse:separate;border-spacing:0;font-size:13.5px}
   .crest-note{padding:12px}
   .crest-note>.crest{width:42px;height:46px}
 }
+/* ── Himno ── */
+.himno-cta{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:14px;padding:14px 16px;text-decoration:none;color:inherit;border-color:var(--accent);background:linear-gradient(90deg,rgba(245,200,66,.12),transparent)}
+.himno-cta .hc-ico{width:40px;height:40px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center}.himno-cta .hc-ico svg{width:20px;height:20px}
+.himno-cta b{display:block;font-family:var(--font-display);font-size:20px;text-transform:uppercase}.himno-cta small{color:var(--muted);font-size:13px}
+.himno{padding:22px;display:grid;gap:18px;overflow:hidden;position:relative}
+.hm-art{display:flex;align-items:center;gap:22px}
+.hm-disc{width:110px;height:110px;flex-shrink:0;border-radius:50%;background:radial-gradient(circle,#2a2a35 0 22%,#111 23% 100%);display:grid;place-items:center;box-shadow:0 0 0 4px var(--surface-2),0 10px 30px rgba(0,0,0,.5)}
+.hm-disc .logo{width:44px;height:44px;border-radius:12px;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center}.hm-disc .logo svg{width:24px;height:24px}
+.himno.on .hm-disc{animation:spin 4s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hm-bars{flex:1;height:70px;display:flex;align-items:flex-end;gap:4px;min-width:0}
+.hm-bars i{flex:1;height:18%;background:var(--accent);border-radius:3px;opacity:.35;transition:height .3s}
+.himno.on .hm-bars i{opacity:.9;animation:eq 0.9s ease-in-out var(--d) infinite alternate}
+@keyframes eq{from{height:15%}to{height:var(--h)}}
+.hm-info h3{font-size:30px;text-transform:uppercase;line-height:1.05;margin-top:4px}.hm-info small{color:var(--muted)}
+.hm-player{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center}
+.hm-btn{width:62px;height:62px;border-radius:50%;border:0;background:var(--accent);color:var(--accent-ink);font-size:22px;font-weight:800;cursor:pointer;box-shadow:0 6px 18px rgba(245,200,66,.3)}
+.hm-track{display:grid;gap:6px;min-width:0}
+.hm-track input{width:100%;accent-color:var(--accent);--p:0%}
+.hm-time{display:flex;justify-content:space-between;color:var(--muted);font-size:13px}
+.hm-chorus{padding:18px 20px}.hm-chorus p{margin:8px 0 0;font-size:18px;line-height:1.6;font-style:italic}.hm-chorus b{color:var(--accent)}
+@media (max-width:639px){ .hm-disc{width:84px;height:84px} .hm-info h3{font-size:22px} .hm-bars{height:54px} .hm-chorus p{font-size:15.5px} .nav a{font-size:9.5px} }
+@media (prefers-reduced-motion:reduce){ .himno.on .hm-disc,.himno.on .hm-bars i{animation:none} }
 @media (prefers-reduced-motion:no-preference){ .view:not([hidden]){animation:in .25s ease} @keyframes in{from{opacity:.4;transform:translateY(4px)}} }
 </style>
 </head>
@@ -476,6 +499,7 @@ table.cmp{width:100%;border-collapse:separate;border-spacing:0;font-size:13.5px}
     <section class="view" id="v-pagos" aria-label="Pagos" hidden></section>
     <section class="view" id="v-equipos" aria-label="Equipos" hidden></section>
     <section class="view" id="v-equipo" aria-label="Ficha de equipo" hidden></section>
+    <section class="view" id="v-himno" aria-label="Himno" hidden></section>
   </main>
 </div>
 
@@ -599,7 +623,7 @@ const ICONS = {
   trophy:'<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5c0 3 1.5 4.5 3.5 4.8M16 6h3c0 3-1.5 4.5-3.5 4.8M12 13v4M8.5 20h7"/></svg>',
   lantern:'<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v3M8 5h8l1 3v9l-1 3H8l-1-3V8z"/><path d="M12 10v5"/></svg>',
 };
-const VIEWS = [['inicio','Inicio','Inicio'],['clasificacion','Clasificación','Tabla'],['jornadas','Jornadas','Jornadas'],['cronica','Crónica','Crónica'],['pagos','Pagos','Pagos'],['equipos','Equipos','Equipos']];
+const VIEWS = [['inicio','Inicio','Inicio'],['clasificacion','Clasificación','Tabla'],['jornadas','Jornadas','Jornadas'],['cronica','Crónica','Crónica'],['pagos','Pagos','Pagos'],['equipos','Equipos','Equipos'],['himno','Himno','Himno']];
 
 // ═════════════ Vistas ═════════════
 function renderInicio(){
@@ -637,6 +661,7 @@ function renderInicio(){
         <div class="card-h"><span class="eyebrow">Crónica · ${cr.j}</span><a class="link" href="#cronica">Leer entera →</a></div>
         <div class="card-b"><h3>${cr.titular}</h3><p>${cr.parrafos[0]}</p></div>
       </div>
+      <a class="card himno-cta" href="#himno"><span class="hc-ico">${ICONS.himno}</span><span><b>Ya tenemos himno</b><small>«Clubes Amigos, amigos de nada» · Escúchalo</small></span><span class="link">▶</span></a>
   </div>
 
   <div class="grid-2">
@@ -792,6 +817,41 @@ function renderCronica(){
   </div>
   </aside>
   </div>`;
+}
+
+// ═════════════ Himno ═════════════
+const HIMNO_SRC = 'media/himno.mp3';
+function renderHimno(){
+  const v = document.getElementById('v-himno');
+  v.innerHTML = `
+  <div class="hero-title"><div><div class="eyebrow">Temporada ${TEMPORADA} · Himno oficial</div><h2 class="h-page">Himno</h2></div></div>
+  <div class="card himno">
+    <div class="hm-art" aria-hidden="true">
+      <div class="hm-disc"><div class="logo">${document.querySelector('.logo').innerHTML}</div></div>
+      <div class="hm-bars">${Array.from({length:28},(_,i)=>`<i style="--d:${(i*37%11)/10}s;--h:${30+(i*53%70)}%"></i>`).join('')}</div>
+    </div>
+    <div class="hm-info"><span class="eyebrow">Liga Clubes Amigos</span><h3>Clubes Amigos, amigos de nada</h3><small>6:00 · himno oficial de la liga</small></div>
+    <div class="hm-player">
+      <button type="button" id="hm-play" class="hm-btn" aria-label="Reproducir el himno">▶</button>
+      <div class="hm-track"><input type="range" id="hm-seek" min="0" max="360" value="0" step="1" aria-label="Posición"><div class="hm-time num"><span id="hm-cur">0:00</span><span id="hm-dur">6:00</span></div></div>
+    </div>
+    <audio id="hm-audio" src="${HIMNO_SRC}" preload="none"></audio>
+    ${document.documentElement.dataset.routing === 'hash' ? `<p class="intro">En esta copia no se puede reproducir. Escúchalo en <a href="https://liguilla-clubes-amigos.vercel.app/himno" target="_blank" rel="noopener">liguilla-clubes-amigos.vercel.app/himno</a>.</p>` : ''}
+  </div>
+  <div class="card hm-chorus">
+    <span class="eyebrow">Estribillo</span>
+    <p>¡Clubes Amigos, amigos de nada!<br>Cláusula a traición y puñalada,<br>uno gana siempre, los demás a pagar,<br><b>¡y el Celta de Viño invita a cenar!</b></p>
+  </div>
+  <p class="intro">Se sigue oyendo aunque cambies de pestaña. Para pararlo, vuelve aquí.</p>`;
+  const a = v.querySelector('#hm-audio'), btn = v.querySelector('#hm-play'), seek = v.querySelector('#hm-seek');
+  const fmt = t => `${Math.floor(t/60)}:${String(Math.floor(t%60)).padStart(2,'0')}`;
+  btn.addEventListener('click', () => { a.paused ? a.play().catch(()=>{}) : a.pause(); });
+  a.addEventListener('play', () => { btn.textContent = '❚❚'; btn.setAttribute('aria-label','Pausar el himno'); v.querySelector('.himno').classList.add('on'); });
+  a.addEventListener('pause', () => { btn.textContent = '▶'; btn.setAttribute('aria-label','Reproducir el himno'); v.querySelector('.himno').classList.remove('on'); });
+  a.addEventListener('loadedmetadata', () => { seek.max = Math.floor(a.duration); v.querySelector('#hm-dur').textContent = fmt(a.duration); });
+  a.addEventListener('timeupdate', () => { if (!seek.matches(':active')) seek.value = Math.floor(a.currentTime); v.querySelector('#hm-cur').textContent = fmt(a.currentTime);
+    seek.style.setProperty('--p', (a.duration ? a.currentTime / a.duration * 100 : 0) + '%'); });
+  seek.addEventListener('input', () => { a.currentTime = +seek.value; });
 }
 
 // ═════════════ Pagos ═════════════
@@ -958,6 +1018,7 @@ Object.assign(ICONS,{
   jornadas:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>',
   cronica:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h13v14a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v10a2 2 0 0 1-2 2M8 9h5M8 13h5M8 17h3"/></svg>',
   pagos:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5a4 4 0 1 0 0 7M7 11h6M7 13.5h6"/></svg>',
+  himno:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>',
   equipos:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg>',
 });
 const navHtml = (withIcons) => VIEWS.map(([id,n,short])=>`<a href="#${id}" data-v="${id}">${withIcons?ICONS[id]+short:n}</a>`).join('');
@@ -990,11 +1051,11 @@ function route(){
   if (v==='escudos') v='equipos';
   let cur = VIEWS.some(([id])=>id===v) ? v : 'inicio', active = cur;
   if (v.startsWith('equipo-') && BY_SLUG[v.slice(7)]) { renderEquipo(BY_SLUG[v.slice(7)]); cur='equipo'; active='equipos'; }
-  ['inicio','clasificacion','jornadas','cronica','pagos','equipos','equipo'].forEach(id=>document.getElementById('v-'+id).hidden = id!==cur);
+  ['inicio','clasificacion','jornadas','cronica','pagos','equipos','equipo','himno'].forEach(id=>document.getElementById('v-'+id).hidden = id!==cur);
   document.querySelectorAll('[data-v]').forEach(a=>{ if(a.dataset.v===active) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current'); });
   if (cur==='jornadas') drawJornada();
 }
-renderInicio(); renderClasificacion(); renderJornadas(); renderCronica(); renderPagos(); renderEquipos();
+renderInicio(); renderClasificacion(); renderJornadas(); renderCronica(); renderPagos(); renderEquipos(); renderHimno();
 if (PATH_MODE) window.addEventListener('popstate', route);
 else window.addEventListener('hashchange',()=>{route();window.scrollTo(0,0)});
 route();
