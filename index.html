@@ -474,8 +474,13 @@ table.cmp{width:100%;border-collapse:separate;border-spacing:0;font-size:13.5px}
 .hm-track{display:grid;gap:6px;min-width:0}
 .hm-track input{width:100%;accent-color:var(--accent);--p:0%}
 .hm-time{display:flex;justify-content:space-between;color:var(--muted);font-size:13px}
-.hm-chorus{padding:18px 20px}.hm-chorus p{margin:8px 0 0;font-size:18px;line-height:1.6;font-style:italic}.hm-chorus b{color:var(--accent)}
-@media (max-width:639px){ .hm-disc{width:84px;height:84px} .hm-info h3{font-size:22px} .hm-bars{height:54px} .hm-chorus p{font-size:15.5px} .nav a{font-size:9.5px} }
+.hm-letra .card-b{display:grid;gap:18px}
+.lt p{margin:6px 0 0;font-size:16.5px;line-height:1.65;max-width:60ch}
+.lt p+p{margin-top:12px}
+.lt em{color:var(--muted)}
+.lt.ch{border-left:3px solid var(--accent);padding-left:14px}
+.lt.ch p{font-style:italic;font-weight:600;color:var(--accent)}
+@media (max-width:639px){ .hm-disc{width:84px;height:84px} .hm-info h3{font-size:22px} .hm-bars{height:54px} .lt p{font-size:15px} .nav a{font-size:9.5px} }
 @media (prefers-reduced-motion:reduce){ .himno.on .hm-disc,.himno.on .hm-bars i{animation:none} }
 @media (prefers-reduced-motion:no-preference){ .view:not([hidden]){animation:in .25s ease} @keyframes in{from{opacity:.4;transform:translateY(4px)}} }
 </style>
@@ -821,6 +826,17 @@ function renderCronica(){
 
 // ═════════════ Himno ═════════════
 const HIMNO_SRC = 'media/himno.mp3';
+const HIMNO_LETRA = "[Intro]\n(palmas)\n¡Ay, que empieza la jornada!\n¡Clubes Amigos, aquí no se salva nada!\n\n[Verse 1]\nHansi Tic, Hansi Tic, el frito del clic,\nveinticuatro horas en Biwenger, tic, tic, tic,\nse sabe la talla del suplente de Osasuna,\ndoce de doce… y de mujeres, ninguna.\nPrefiere el partido de las dos a tener una cita,\ny usa a los más débiles, ¡qué jugada tan bonita!\n\nY Sors, su equipo B, no viene ni a las cenas,\nle compra caro al jefe, ¡le paga hasta las verbenas!\nLleva VZ en el escudo, que no engañe a nadie,\nsi Sors pierde o gana, el que cobra es su padre.\n\nCucuDaris con horario de Nueva York,\nalinea sancionados de madrugada, ¡qué horror!\nCalentón, clausulazo sin ningún sentido,\nel recadero de Hansi, ¡qué buen marido!\nLe aprieta la correa, no sale ni a la esquina,\n¡pide permiso pa' fichar hasta en la cocina!\n\n[Chorus]\n¡Clubes Amigos, amigos de nada!\nCláusula a traición y puñalada,\nuno gana siempre, los demás a pagar,\n¡y el Celta de Viño invita a cenar!\n\n[Verse 2]\nRaphontino, el presi, nómada digital,\nva de aventurero pero vive en la app, ¡qué mal!\nSábado a las dos, la Rata sale de la cueva,\nmarca el suplentazo y te clausula, ¡con la grimilla que lleva!\nSe cree Florentino, pero no sabe negociar,\ndoscientos mil por otro es un disparate de pagar,\npero lo suyo, un kilo más… ¡rata de remate!\n\nCardonistas, el mago de las mentiras,\nte cuenta una nueva cada vez que lo miras,\nclub amigo solo cuando le interesa,\nte come la cabeza hasta que firmas la promesa.\nLleva la crítica peor que uno del PSOE,\no se renueva ya o desaparece, ya se ve,\nde segundón a decepción, la mala suerte en persona,\n¡Se busca desde el veintitrés… el falso club amigo, Cardona!\n\nKingsquare ganó una vez y aún no sabe cómo,\nno se sabe ni un jugador, ni uno, ¡y no me asombro!\nSu mejor mentor es la IA, le pregunta hasta el once,\npero es el único legal pa' negociar, ¡que conste!\n\nCastriano Ronaldo, que trabaja en el banco,\nni gana ni pierde… y en Biwenger, ¡también en el banco!\nSolo mola cuando se inmola, lo demás es un muermo,\nsu jornada en Abanca es más divertida… ¡y es un infierno!\n\n[Chorus]\n¡Clubes Amigos, amigos de nada!\nCláusula a traición y puñalada,\nuno gana siempre, los demás a pagar,\n¡y el Celta de Viño invita a cenar!\n\n[Verse 3]\nAvaricius, el Dani Pedrosa del Biwenger,\nsiempre en el podio, nunca campeón, ¿quién lo entiende?\nRey del metal, plata y bronce sin parar,\ncon tanta medalla una cubertería se va a montar.\nDesde que vive en pareja no da ni una,\ndespistado perdido… ¡mirando a la luna!\n\nAnceLuni llora, siempre llora,\nla culpa es del cronista, de la app y de la hora,\nsi gana se queja, si pierde se queja,\nno sabe perder ni ganar, ¡qué pena me deja!\n\nJosisi Mourinho, ojeador mundial,\nse ve hasta la liga de Bután, ¡qué animal!\nCallado y regular, siempre arriba al final,\ny este año octavo… ¡regular, lo normal!\n\nEsta liga era mejor antes de Puro Llorente,\nmolesta en general, ¡pregúntale a la gente!\nFicha desde el box, entre burpee y burpee,\nbusca endurance pero ninguno le sirve.\n\n[Verse 4]\nDanilo Stars, de los que más saben de fútbol,\ny cada temporada, ridículo total, ¡qué estorbo!\nSiempre promete más de lo que da, el chiquillo,\ny como Cardonistas: mucho saber, poco brillo.\n\nTano Amunt, el más rata del lugar,\nno ficha ni aunque le paguen por fichar,\nde bajos vuelos, sobreviviendo bajito,\nle levantaron a Baena… ¡pobrecito!\n\nY aquí viene el trío que baja el nivel,\ndan vergüenza ajena, ¡qué cruz, qué papel!\nSe vende Cuenta, leyenda sin sudar,\ncon un menos uno se ganó su altar.\nSergchenko, kilómetros se le dan mejor,\nda vergüenza y va cuarto… ¡imagina el resto, qué temblor!\nY el Celta de Viño, el manual de cómo empezar peor,\núltimo en todas, cabeza gacha… ¡y paga la cena, señor!\n\n[Bridge]\n(hablado, con coros de fondo)\nDieciséis mánagers, un solo jefe en la sombra…\npero que conste en acta:\nla liga crece cada año gracias al presi…\n¡y el formato es la hostia!\n\n[Final Chorus]\n¡Clubes Amigos, amigos de nada!\nCláusula a traición y puñalada,\nuno gana siempre, los demás a pagar,\n¡y el Celta de Viño invita a cenar!\n\n[Outro]\n¡Clubes Amigos!\n¡Olé!";
+function letraHtml(txt){
+  const NOMBRES = { 'Intro':'Intro', 'Chorus':'Estribillo', 'Final Chorus':'Estribillo final', 'Bridge':'Puente', 'Outro':'Final' };
+  const name = t => NOMBRES[t] || t.replace(/^Verse (\d+)$/, 'Estrofa $1');
+  return txt.split(/\n(?=\[)/).map(block => {
+    const m = /^\[([^\]]+)\]\n?([\s\S]*)$/.exec(block.trim()); if (!m) return '';
+    const chorus = /Chorus/.test(m[1]);
+    const paras = m[2].trim().split(/\n\s*\n/).map(par => `<p>${par.split('\n').map(l => /^\(.*\)$/.test(l.trim()) ? `<em>${esc(l)}</em>` : esc(l)).join('<br>')}</p>`).join('');
+    return `<div class="lt ${chorus ? 'ch' : ''}"><span class="eyebrow">${name(m[1])}</span>${paras}</div>`;
+  }).join('');
+}
 function renderHimno(){
   const v = document.getElementById('v-himno');
   v.innerHTML = `
@@ -838,10 +854,7 @@ function renderHimno(){
     <audio id="hm-audio" src="${HIMNO_SRC}" preload="none"></audio>
     ${document.documentElement.dataset.routing === 'hash' ? `<p class="intro">En esta copia no se puede reproducir. Escúchalo en <a href="https://liguilla-clubes-amigos.vercel.app/himno" target="_blank" rel="noopener">liguilla-clubes-amigos.vercel.app/himno</a>.</p>` : ''}
   </div>
-  <div class="card hm-chorus">
-    <span class="eyebrow">Estribillo</span>
-    <p>¡Clubes Amigos, amigos de nada!<br>Cláusula a traición y puñalada,<br>uno gana siempre, los demás a pagar,<br><b>¡y el Celta de Viño invita a cenar!</b></p>
-  </div>
+  <div class="card hm-letra"><div class="card-h"><h3>Letra</h3><span class="eyebrow">Himno oficial</span></div><div class="card-b">${letraHtml(HIMNO_LETRA)}</div></div>
   <p class="intro">Se sigue oyendo aunque cambies de pestaña. Para pararlo, vuelve aquí.</p>`;
   const a = v.querySelector('#hm-audio'), btn = v.querySelector('#hm-play'), seek = v.querySelector('#hm-seek');
   const fmt = t => `${Math.floor(t/60)}:${String(Math.floor(t%60)).padStart(2,'0')}`;
