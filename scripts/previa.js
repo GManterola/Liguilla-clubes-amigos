@@ -40,8 +40,9 @@ if (!OUT) { console.error('Uso: node scripts/previa.js <salida.png>'); process.e
     free().filter(m => pos[m[0]] >= 14 && pos[m[3]] >= 14).forEach(m => tags.set(m, 'Duelo del sótano'));
     // 4. Racha contra racha: uno con 3+ victorias seguidas contra otro con 3+ derrotas seguidas
     free().filter(m => { const a = streak(m[0]), b = streak(m[3]); return a.n >= 3 && b.n >= 3 && a.r !== b.r; }).forEach(m => tags.set(m, 'Racha contra racha'));
-    // 5. Duelo de pagadores: los que más han pagado entre los partidos que quedan
-    if (free().length) { const r = free().reduce((b, m) => sumPaid(m) > sumPaid(b) ? m : b); if (sumPaid(r) >= 15) tags.set(r, 'Duelo de pagadores'); }
+    // 5. Duelo de pagadores: los dos equipos llevan 8 € o más pagados (se elige el que más suma)
+    { const c = free().filter(m => PAID[m[0]].amt >= 8 && PAID[m[3]].amt >= 8);
+      if (c.length) tags.set(c.reduce((b, m) => sumPaid(m) > sumPaid(b) ? m : b), 'Duelo de pagadores'); }
     // 6. En racha: algún equipo con 4+ resultados iguales seguidos
     free().forEach(m => { const a = streak(m[0]), b = streak(m[3]); const x = [a, b].find(s => s.n >= 4 && s.r !== 'D');
       if (x) tags.set(m, x.r === 'W' ? 'Racha de victorias' : 'Racha negra'); });
