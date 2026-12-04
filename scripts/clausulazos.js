@@ -61,7 +61,7 @@ if (!clauses.length) { console.error('No hay clausulazos en ese periodo'); proce
       <div class="cl-head">
         <div class="cl-brand"><div class="logo">${document.querySelector('.logo').innerHTML}</div>
           <div><b>LIGA CLUBES AMIGOS</b><small>TEMPORADA ${TEMPORADA}</small></div></div>
-        <div class="cl-title">${esc(titulo || 'CLAUSULAZOS')}</div>
+        <div class="cl-title" style="${(titulo || "").length > 14 ? "font-size:76px" : ""}">${esc(titulo || 'CLAUSULAZOS')}</div>
         <div class="cl-sub">${fecha(Math.min(...dates))} – ${fecha(Math.max(...dates))} · <b>${clauses.length} clausulazos</b> · <b>${mill(total)}</b></div>
       </div>
       <div class="cl-bomb">
