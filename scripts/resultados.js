@@ -3,14 +3,14 @@
  * resultados.js — Imagen vertical (1080×1350, para WhatsApp) con los resultados de la
  * última jornada disputada: marcadores con escudos, rey, farolillo, quién paga y el top 4.
  *
- * Uso:  node scripts/resultados.js <salida.png>
+ * Uso:  node scripts/resultados.js <salida.png> [jornada, p. ej. J7] [subtítulo]
  * Requiere Playwright con Chromium. No modifica el repo.
  */
 const path = require('path');
 const { chromium } = require('playwright');
 
 const ROOT = path.resolve(__dirname, '..');
-const OUT = process.argv[2];
+const [OUT, JOR, SUB] = process.argv.slice(2);
 if (!OUT) { console.error('Uso: node scripts/resultados.js <salida.png>'); process.exit(1); }
 
 (async () => {
@@ -19,8 +19,8 @@ if (!OUT) { console.error('Uso: node scripts/resultados.js <salida.png>'); proce
   await page.goto('file://' + path.join(ROOT, 'index.html'));
   await page.waitForFunction(() => document.fonts.ready.then(() => true));
 
-  const info = await page.evaluate(() => {
-    const r = lastR, j = r.j;
+  const info = await page.evaluate(({ JOR, SUB }) => {
+    const r = JOR ? played.find(x => x.j === JOR) : lastR, j = r.j;
     const rk = jornadasRanking2627.find(x => x.j === j).ranking;
     const pts = jorStatsHistory.find(h => h.j === j).data;
     const table = standingsUpTo(played.length);
@@ -42,7 +42,7 @@ if (!OUT) { console.error('Uso: node scripts/resultados.js <salida.png>'); proce
       <div class="rs-head">
         <div class="rs-brand"><div class="logo">${document.querySelector('.logo').innerHTML}</div>
           <div><b>LIGA CLUBES AMIGOS</b><small>TEMPORADA ${TEMPORADA}</small></div></div>
-        <div class="rs-title">RESULTADOS <span>J${jorNum(j)}</span></div>
+        <div class="rs-title">RESULTADOS <span>J${jorNum(j)}</span>${SUB ? `<em>${esc(SUB)}</em>` : ''}</div>
       </div>
       <div class="rs-duo">
         <div class="rs-spot king"><small>REY DE LA JORNADA</small><div>${crest(king, 52)}<b>${esc(king)}</b><em>${pts[king]}</em></div></div>
@@ -69,6 +69,7 @@ if (!OUT) { console.error('Uso: node scripts/resultados.js <salida.png>'); proce
       .rs-brand small{display:block;color:var(--muted);font-size:14px;letter-spacing:.14em;font-weight:600;margin-top:4px}
       .rs-title{font-family:var(--font-display);font-weight:800;font-size:92px;line-height:.9;margin-top:10px}
       .rs-title span{color:var(--accent)}
+      .rs-title em{font-style:normal;font-size:40px;color:var(--muted);margin-left:18px;letter-spacing:.02em}
       .rs-duo{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:14px}
       .rs-spot{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:14px 18px;display:grid;gap:8px}
       .rs-spot small{font-size:14px;font-weight:800;letter-spacing:.14em}
@@ -98,7 +99,7 @@ if (!OUT) { console.error('Uso: node scripts/resultados.js <salida.png>'); proce
       .rs-top b{color:var(--accent);margin-left:auto;font-family:var(--font-display);font-size:22px}`;
     document.head.appendChild(css);
     return { j, king, last };
-  });
+  }, { JOR, SUB });
   await page.waitForTimeout(300);
   await page.locator('#rs').screenshot({ path: OUT });
   await browser.close();
