@@ -75,14 +75,14 @@ const rounds2627 = [
     ["Raphontino","54","41","Celta de Viño"],
     ["Josisi Mourinho","32","46","AnceLuni"],
   ]},
-  { j:"J7", partialPending:true, pendingMatches:1, matches:[
+  { j:"J7", matches:[
     ["Danilo Stars","32","57","Tano Amunt"],
-    ["Castriano Ronaldo","41","23","Puro Llorente"],
-    ["Kingsquare","44","39","Cardonistas"],
-    ["Sors","20","48","Vicentine Zidane"],
+    ["Castriano Ronaldo","54","26","Puro Llorente"],
+    ["Kingsquare","44","55","Cardonistas"],
+    ["Sors","24","63","Vicentine Zidane"],
     ["Avaricius Jr.","22","30","CucuDaris"],
-    ["Se vende Cuenta","28","29","Raphontino"],
-    ["Sergchenko","16","59","Josisi Mourinho"],
+    ["Se vende Cuenta","37","32","Raphontino"],
+    ["Sergchenko","21","72","Josisi Mourinho"],
     ["Celta de Viño","21","43","AnceLuni"],
   ]},
   { j:"J8", matches:[
@@ -382,11 +382,11 @@ const jornadasRanking2627 = [
     "Sors","Castriano Ronaldo",
     "Josisi Mourinho","Cardonistas","Tano Amunt","Sergchenko","CucuDaris","Se vende Cuenta",
   ]},
-  { j:"J7", partialPending:true, ranking:[
-    "Josisi Mourinho","Tano Amunt","Vicentine Zidane","Kingsquare",
-    "AnceLuni","Castriano Ronaldo","Cardonistas","Danilo Stars",
-    "CucuDaris","Raphontino",
-    "Se vende Cuenta","Puro Llorente","Avaricius Jr.","Celta de Viño","Sors","Sergchenko",
+  { j:"J7", ranking:[
+    "Josisi Mourinho","Vicentine Zidane","Tano Amunt","Cardonistas",
+    "Castriano Ronaldo","Kingsquare","AnceLuni","Se vende Cuenta",
+    "Raphontino","Danilo Stars",
+    "CucuDaris","Puro Llorente","Sors","Avaricius Jr.","Celta de Viño","Sergchenko",
   ]},
   { j:"J8", ranking:[
     "Josisi Mourinho","Sors","Raphontino","Danilo Stars",
@@ -471,11 +471,11 @@ const jorStatsHistory = [
     "Sors":35,"Castriano Ronaldo":33,"Josisi Mourinho":32,"Cardonistas":23,
     "Tano Amunt":20,"Sergchenko":17,"CucuDaris":16,"Se vende Cuenta":-1,
   }},
-  { j:"J7", partialPending:true, data:{
-    "Josisi Mourinho":59,"Tano Amunt":57,"Vicentine Zidane":48,"Kingsquare":44,
-    "AnceLuni":43,"Castriano Ronaldo":41,"Cardonistas":39,"Danilo Stars":32,
-    "CucuDaris":30,"Raphontino":29,"Se vende Cuenta":28,"Puro Llorente":23,
-    "Avaricius Jr.":22,"Celta de Viño":21,"Sors":20,"Sergchenko":16,
+  { j:"J7", data:{
+    "Josisi Mourinho":72,"Vicentine Zidane":63,"Tano Amunt":57,"Cardonistas":55,
+    "Castriano Ronaldo":54,"Kingsquare":44,"AnceLuni":43,"Se vende Cuenta":37,
+    "Raphontino":32,"Danilo Stars":32,"CucuDaris":30,"Puro Llorente":26,
+    "Sors":24,"Avaricius Jr.":22,"Celta de Viño":21,"Sergchenko":21,
   }},
   { j:"J8", data:{
     "Josisi Mourinho":48,"Sors":44,"Raphontino":43,"Danilo Stars":43,
@@ -527,7 +527,7 @@ const cronicas2627 = [
   { j:"J14",
     titular:"SORS FIRMA EL RÉCORD CON 74 Y AVARICIUS JR. TUMBA AL LÍDER: SE ACABÓ EL PLENO DE VICENTINE ZIDANE",
     parrafos:[
-      "Catorce jornadas tardó alguien en ganarle a <strong>Vicentine Zidane</strong>, y fue <strong>Avaricius Jr.</strong>: 64-40, con los fichajes de la semana rindiendo desde el primer día. Se acabó el pleno; VZ sigue líder con 39, pero <strong>Kingsquare</strong> ganó a Puro Llorente (54-41) y se pone a 3. La J15 los cruza: Vicentine Zidane–Kingsquare. Que alguien reserve palco.",
+      "Catorce jornadas tardó alguien en ganarle a <strong>Vicentine Zidane</strong>, y fue <strong>Avaricius Jr.</strong>: 64-40, con los fichajes de la semana rindiendo desde el primer día. Se acabó el pleno; VZ sigue líder con 39, pero <strong>Kingsquare</strong> ganó a Puro Llorente (54-41) y sigue a 6: el partido aplazado de la J7 le dio la vuelta a su duelo con Cardonistas (44-55) y le costó tres puntos. Por el mismo partido, Se vende Cuenta le gana ahora a Raphontino (37-32). La J15 los cruza: Vicentine Zidane–Kingsquare. Que alguien reserve palco.",
       "<strong>Sors</strong> se marcó <strong>74 puntos</strong>, nuevo récord de la temporada (el 66 de Cardonistas duró una semana), y cortó en seco la racha de cinco victorias de Cardonistas (74-40). AnceLuni ganó a Danilo Stars (58-51) con la tercera mejor marca, Raphontino se llevó el duelo ante Sergchenko (53-36), Josisi Mourinho ganó en Vigo (44-41) y Tano Amunt le ganó a Castriano Ronaldo (33-25). Se vende Cuenta ganó a CucuDaris (40-32): ni rastro del -1, aunque en la redacción seguimos con el pañuelo preparado.",
       "En caja, triple empate a 40 en la frontera de pago entre Vicentine Zidane, Cardonistas y Se vende Cuenta: los 2 € del 11º y el 12º se reparten a partes iguales, 0,67 € cada uno. Además pagan Sergchenko y Tano Amunt (1,50 €), CucuDaris (2 €) y <strong>Castriano Ronaldo</strong>, farolillo con 25, que se lleva la factura gorda: 2,50 €.",
     ]},
