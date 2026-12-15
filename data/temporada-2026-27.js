@@ -155,15 +155,15 @@ const rounds2627 = [
     ["Kingsquare","54","41","Puro Llorente"],
     ["Castriano Ronaldo","25","33","Tano Amunt"],
   ]},
-  { j:"J15", pending:true, matches:[
-    ["Danilo Stars","","","Celta de Viño"],
-    ["AnceLuni","","","Sergchenko"],
-    ["Josisi Mourinho","","","Se vende Cuenta"],
-    ["Raphontino","","","Avaricius Jr."],
-    ["CucuDaris","","","Sors"],
-    ["Vicentine Zidane","","","Kingsquare"],
-    ["Cardonistas","","","Castriano Ronaldo"],
-    ["Puro Llorente","","","Tano Amunt"],
+  { j:"J15", matches:[
+    ["Danilo Stars","71","36","Celta de Viño"],
+    ["AnceLuni","30","32","Sergchenko"],
+    ["Josisi Mourinho","41","58","Se vende Cuenta"],
+    ["Raphontino","58","54","Avaricius Jr."],
+    ["CucuDaris","28","37","Sors"],
+    ["Vicentine Zidane","87","36","Kingsquare"],
+    ["Cardonistas","45","34","Castriano Ronaldo"],
+    ["Puro Llorente","38","36","Tano Amunt"],
   ]},
   { j:"J16 (Vuelta J1)", pending:true, matches:[
     ["Sergchenko","","","Danilo Stars"],
@@ -318,14 +318,14 @@ const rounds2627 = [
 ];
 
 const nextMatches2627 = [
-  ["Danilo Stars","Celta de Viño"],
-  ["AnceLuni","Sergchenko"],
-  ["Josisi Mourinho","Se vende Cuenta"],
-  ["Raphontino","Avaricius Jr."],
-  ["CucuDaris","Sors"],
-  ["Vicentine Zidane","Kingsquare"],
-  ["Cardonistas","Castriano Ronaldo"],
-  ["Puro Llorente","Tano Amunt"],
+  ["Sergchenko","Danilo Stars"],
+  ["Se vende Cuenta","Celta de Viño"],
+  ["Avaricius Jr.","AnceLuni"],
+  ["Sors","Josisi Mourinho"],
+  ["Kingsquare","Raphontino"],
+  ["Castriano Ronaldo","CucuDaris"],
+  ["Tano Amunt","Vicentine Zidane"],
+  ["Puro Llorente","Cardonistas"],
 ];
 
 // Fechas de las jornadas (inicio del primer partido y del último), sacadas de Biwenger
@@ -335,6 +335,8 @@ const fechas2627 = {
   J13: { inicio: "2026-11-27T20:00:00Z", fin: "2026-11-30T20:00:00Z" },
   J14: { inicio: "2026-12-04T20:00:00Z", fin: "2026-12-07T20:00:00Z" },
   J15: { inicio: "2026-12-11T20:00:00Z", fin: "2026-12-14T20:00:00Z" },
+  "J16 (Vuelta J1)": { inicio: "2026-12-19T13:00:00Z", fin: "2026-12-21T20:00:00Z" },
+  "J17 (Vuelta J2)": { inicio: "2027-01-02T13:00:00Z", fin: "2027-01-04T20:00:00Z" },
 };
 
 // Empates en la frontera de pago (10º-11º): el importe del 11º se reparte a medias entre los empatados.
@@ -432,6 +434,13 @@ const jornadasRanking2627 = [
     "Celta de Viño","Vicentine Zidane",
     "Cardonistas","Se vende Cuenta","Sergchenko","Tano Amunt","CucuDaris","Castriano Ronaldo",
   ]},
+  // J15: triple empate a 36 en 10º-12º → los 2,00 € del 11º y el 12º, a partes iguales (como en la J14)
+  { j:"J15", pagos:{ "Kingsquare":2/3, "Tano Amunt":2/3, "Celta de Viño":2/3 }, ranking:[
+    "Vicentine Zidane","Danilo Stars","Raphontino","Se vende Cuenta",
+    "Avaricius Jr.","Cardonistas","Josisi Mourinho","Puro Llorente",
+    "Sors","Kingsquare",
+    "Tano Amunt","Celta de Viño","Castriano Ronaldo","Sergchenko","AnceLuni","CucuDaris",
+  ]},
 ];
 
 const jorStatsHistory = [
@@ -519,11 +528,25 @@ const jorStatsHistory = [
     "Celta de Viño":41,"Vicentine Zidane":40,"Cardonistas":40,"Se vende Cuenta":40,
     "Sergchenko":36,"Tano Amunt":33,"CucuDaris":32,"Castriano Ronaldo":25,
   }},
+  { j:"J15", data:{
+    "Vicentine Zidane":87,"Danilo Stars":71,"Raphontino":58,"Se vende Cuenta":58,
+    "Avaricius Jr.":54,"Cardonistas":45,"Josisi Mourinho":41,"Puro Llorente":38,
+    "Sors":37,"Kingsquare":36,"Tano Amunt":36,"Celta de Viño":36,
+    "Castriano Ronaldo":34,"Sergchenko":32,"AnceLuni":30,"CucuDaris":28,
+  }},
 ];
 
 // Crónicas: la PRIMERA es la historia principal; el resto va al archivo desplegable.
 // Los párrafos admiten HTML sencillo (<strong>, <em>).
 const cronicas2627 = [
+  { j:"J15",
+    titular:"VICENTINE ZIDANE FIRMA 87, NUEVO RÉCORD, LE PASA POR ENCIMA A KINGSQUARE Y CIERRA LA IDA COMO CAMPEÓN DE INVIERNO",
+    parrafos:[
+      "Había un duelo de altura y acabó siendo una exhibición. <strong>Vicentine Zidane hizo 87 puntos</strong>, nuevo récord de la temporada (el 74 de Sors duró una semana), y despachó a Kingsquare por 87-36. Cierra la primera vuelta con 42 puntos y un 14-0-1: <strong>Campeón de invierno</strong> y con 9 puntos de colchón sobre Kingsquare, que además pasa por caja.",
+      "Detrás, tres equipos empatados a 27 en el podio de los mortales: <strong>Cardonistas</strong> ganó a Castriano Ronaldo (45-34), <strong>Raphontino</strong> se llevó el duelo ante Avaricius Jr. (58-54) y <strong>Se vende Cuenta</strong> le ganó a Josisi Mourinho (58-41). SVC, el del -1 histórico, termina la ida 5º. Quien lo apostó en septiembre, que pase a cobrar.",
+      "<strong>Danilo Stars</strong> hizo 71 en el duelo del sótano y le dio a Celta de Viño un repaso (71-36). Celta cierra la ida como la empezó: último, quince jornadas seguidas. Sors suma tres victorias seguidas tras ganar a CucuDaris (37-28), Sergchenko le ganó a AnceLuni por dos puntos (32-30) y Puro Llorente ganó a Tano Amunt (38-36) para cortar una racha de cuatro derrotas.",
+      "En caja, otra vez triple empate en la frontera: Kingsquare, Tano Amunt y Celta de Viño hicieron 36, así que los 2 € del 11º y el 12º se reparten a 0,67 € cada uno. Pagan también Castriano Ronaldo y Sergchenko (1,50 €), AnceLuni (2 €) y CucuDaris, farolillo con 28, 2,50 €. La vuelta arranca el sábado 19 con Kingsquare–Raphontino y Tano Amunt–Vicentine Zidane.",
+    ]},
   { j:"J14",
     titular:"SORS FIRMA EL RÉCORD CON 74 Y AVARICIUS JR. TUMBA AL LÍDER: SE ACABÓ EL PLENO DE VICENTINE ZIDANE",
     parrafos:[
