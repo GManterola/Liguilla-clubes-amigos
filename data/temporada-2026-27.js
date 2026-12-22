@@ -442,7 +442,8 @@ const jornadasRanking2627 = [
     "Sors","Kingsquare",
     "Tano Amunt","Celta de Viño","Castriano Ronaldo","Sergchenko","AnceLuni","CucuDaris",
   ]},
-  { j:"J16 (Vuelta J1)", ranking:[
+  // J16: empate a 42 en 12º-13º → se reparten 1,00 + 1,50 € a partes iguales (decisión del dueño de la liga)
+  { j:"J16 (Vuelta J1)", pagos:{ "Josisi Mourinho":1.25, "Sergchenko":1.25 }, ranking:[
     "Tano Amunt","Vicentine Zidane","Sors","CucuDaris",
     "Se vende Cuenta","Celta de Viño","Kingsquare","AnceLuni",
     "Puro Llorente","Avaricius Jr.",
@@ -558,7 +559,7 @@ const cronicas2627 = [
       "Arranca la vuelta y el primero en celebrar es quien menos se esperaba: <strong>Tano Amunt</strong> hizo <strong>64 puntos</strong>, rey de la jornada, y le ganó a <strong>Vicentine Zidane</strong> por 64-61. Segunda derrota de la temporada para VZ, que sigue líder con 42. Tano llevaba 16,67 € en el bote; esta semana, por fin, no paga.",
       "<strong>Kingsquare</strong> aprovechó para ganar a Raphontino (54-35) y se pone a <strong>6 puntos</strong>. Y atención al tercer puesto: <strong>Se vende Cuenta</strong> ganó a Celta de Viño (58-56), suma tres victorias seguidas y se sube al podio con 30. El del -1 histórico, tercero en Navidad. Que alguien le avise a Papá Noel de que esto ya no es una broma.",
       "<strong>Sors</strong> encadena cuatro victorias seguidas tras ganar a Josisi Mourinho (58-42). AnceLuni ganó a Avaricius Jr. por la mínima (53-51), Sergchenko a Danilo Stars (42-39), Puro Llorente a Cardonistas (52-44) y <strong>CucuDaris</strong> le pasó por encima a Castriano Ronaldo (58-20). Celta de Viño hizo 56, sexta mejor marca de la jornada, y aun así perdió: si hay un equipo al que el calendario le debe una, es este.",
-      "Pasan por caja Cardonistas y Josisi Mourinho (1 €), Sergchenko y Danilo Stars (1,50 €), Raphontino (2 €) y <strong>Castriano Ronaldo</strong>, farolillo con 20 y cinco derrotas seguidas, que paga 2,50 €. Ahora, turrón y parón: la liga vuelve el sábado 2 de enero con Vicentine Zidane–Cardonistas y AnceLuni–Kingsquare.",
+      "Pasan por caja Cardonistas (1 €), Josisi Mourinho y Sergchenko, empatados a 42 (1,25 € cada uno), Danilo Stars (1,50 €), Raphontino (2 €) y <strong>Castriano Ronaldo</strong>, farolillo con 20 y cinco derrotas seguidas, que paga 2,50 €. Ahora, turrón y parón: la liga vuelve el sábado 2 de enero con Vicentine Zidane–Cardonistas y AnceLuni–Kingsquare.",
     ]},
   { j:"J15",
     titular:"VICENTINE ZIDANE FIRMA 87, NUEVO RÉCORD, LE PASA POR ENCIMA A KINGSQUARE Y CIERRA LA IDA COMO CAMPEÓN DE INVIERNO",
