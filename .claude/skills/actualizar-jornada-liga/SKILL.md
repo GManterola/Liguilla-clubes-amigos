@@ -9,7 +9,7 @@ Los datos viven en `data/temporada-2026-27.js`. `index.html` no se toca para una
 
 ## Entrada
 - **Preferente: Biwenger.** Lanza la lectura (`date -u +%FT%TZ > .github/biwenger-trigger`, commit, push), espera al workflow "📡 Leer Biwenger", haz `git pull` y ejecuta `node scripts/biwenger-jornada.js`. Nuestra JN = Jornada N+1 de LaLiga. Solo se publica como cerrada si sale "🟢 TERMINADA"; si queda alguna "(aplazada)" de esa jornada, va como `partialPending`.
-- Alternativa: captura(s) con los puntos de la jornada (columna "Jor."). Es la vía normal si Biwenger aún no ha cerrado la ronda (sale "active" y sin puntos): no sumes jugadores. Comprueba General = total anterior + Jor. y respeta el orden de Biwenger en los empates.
+- Alternativa: captura(s) con los puntos de la jornada (columna "Jor."). Es la vía normal si Biwenger aún no ha cerrado la ronda (sale "active" y sin puntos): no sumes jugadores. Comprueba General = total anterior + Jor. y usa el orden de Biwenger para colocar a los empatados (pero el pago de los empatados se reparte, ver punto 4).
 - Si el usuario indica una corrección de una jornada anterior, aplícala antes de añadir la nueva.
 
 ## Pasos
@@ -17,7 +17,7 @@ Los datos viven en `data/temporada-2026-27.js`. `index.html` no se toca para una
 2. **`rounds2627`**: en la jornada siguiente pendiente, rellena los marcadores (strings, p. ej. `"43"`) con los emparejamientos ya cargados y quita `pending:true`.
    - Si falta algún partido por disputar: `partialPending:true, pendingMatches:N` (también en las entradas de esa jornada en `jornadasRanking2627` y `jorStatsHistory`). El aviso ámbar sale solo.
 3. **`jorStatsHistory`**: añade `{ j:"Jxx", data:{ equipo:puntos, ... } }` con los 16 equipos, ordenados de más a menos puntos.
-4. **`jornadasRanking2627`**: añade `{ j:"Jxx", ranking:[...] }` con los 16 equipos de 1º a 16º según los puntos de la jornada (en empates, el orden de Biwenger). **Empate en la frontera 10º/11º: el euro del 11º se paga a medias** → añade `pagos:{ "Equipo 10º":0.50, "Equipo 11º":0.50 }` (ver J13).
+4. **`jornadasRanking2627`**: añade `{ j:"Jxx", ranking:[...] }` con los 16 equipos de 1º a 16º según los puntos de la jornada (en empates, el orden de Biwenger). **Empates con algún puesto de pago (11º-16º): se suman los importes de los puestos empatados y se reparten a partes iguales** (el orden de Biwenger no decide quién paga) → añade `pagos:{ "Equipo A":1.25, "Equipo B":1.25 }` (ver J13, J14, J15 y J16; triple empate → 2/3).
 4b. **`fechas2627`**: copia las fechas que imprime `biwenger-jornada.js` (al menos la siguiente jornada pendiente).
 5. **`nextMatches2627`**: copia los emparejamientos de la siguiente jornada con `pending:true` en `rounds2627`.
 6. **Pagos**: los calcula la web con `PAY_RULES_2627` (11º 1,00 · 12º 1,00 · 13º 1,50 · 14º 1,50 · 15º 2,00 · 16º 2,50 €). No cambies la escala.
