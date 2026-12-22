@@ -349,7 +349,8 @@ const PAY_RULES_2627 = [
 ];
 
 const jornadasRanking2627 = [
-  { j:"J1", ranking:[
+  // J1-J12: empates con puestos de pago repartidos a partes iguales (norma aplicada con efecto retroactivo el 22/12/2026)
+  { j:"J1", pagos:{ "Raphontino":4/3, "AnceLuni":4/3, "Sors":4/3 }, ranking:[
     "Kingsquare","Vicentine Zidane","Castriano Ronaldo","Sergchenko",
     "CucuDaris","Avaricius Jr.","Cardonistas","Tano Amunt",
     "Josisi Mourinho","Puro Llorente",
@@ -361,7 +362,7 @@ const jornadasRanking2627 = [
     "Kingsquare","Cardonistas",
     "Sors","Avaricius Jr.","Danilo Stars","Puro Llorente","Celta de Viño","Sergchenko",
   ]},
-  { j:"J3", ranking:[
+  { j:"J3", pagos:{ "Avaricius Jr.":2/3, "Sors":2/3, "Sergchenko":2/3 }, ranking:[
     "Vicentine Zidane","Se vende Cuenta","Kingsquare","AnceLuni",
     "Puro Llorente","Josisi Mourinho","Castriano Ronaldo","Raphontino",
     "CucuDaris","Avaricius Jr.",
@@ -373,7 +374,7 @@ const jornadasRanking2627 = [
     "Puro Llorente","CucuDaris",
     "Josisi Mourinho","Sors","Sergchenko","Celta de Viño","Tano Amunt","Danilo Stars",
   ]},
-  { j:"J5", ranking:[
+  { j:"J5", pagos:{ "Tano Amunt":7/6, "Vicentine Zidane":7/6, "Danilo Stars":7/6 }, ranking:[
     "Kingsquare","Raphontino","Castriano Ronaldo","CucuDaris",
     "Puro Llorente","Josisi Mourinho","AnceLuni","Sergchenko",
     "Avaricius Jr.","Sors",
@@ -385,7 +386,7 @@ const jornadasRanking2627 = [
     "Sors","Castriano Ronaldo",
     "Josisi Mourinho","Cardonistas","Tano Amunt","Sergchenko","CucuDaris","Se vende Cuenta",
   ]},
-  { j:"J7", ranking:[
+  { j:"J7", pagos:{ "Celta de Viño":2.25, "Sergchenko":2.25 }, ranking:[
     "Josisi Mourinho","Vicentine Zidane","Tano Amunt","Cardonistas",
     "Castriano Ronaldo","Kingsquare","AnceLuni","Se vende Cuenta",
     "Raphontino","Danilo Stars",
@@ -397,13 +398,13 @@ const jornadasRanking2627 = [
     "Cardonistas","CucuDaris",
     "Vicentine Zidane","Se vende Cuenta","Celta de Viño","Sergchenko","Castriano Ronaldo","AnceLuni",
   ]},
-  { j:"J9", ranking:[
+  { j:"J9", pagos:{ "Avaricius Jr.":1.75, "Celta de Viño":1.75, "Tano Amunt":2/3, "Puro Llorente":2/3, "Sergchenko":2/3 }, ranking:[
     "Vicentine Zidane","Kingsquare","Cardonistas","Castriano Ronaldo",
     "Danilo Stars","Josisi Mourinho","Raphontino","AnceLuni",
     "Sors","Tano Amunt",
     "Puro Llorente","Sergchenko","CucuDaris","Avaricius Jr.","Celta de Viño","Se vende Cuenta",
   ]},
-  { j:"J10", ranking:[
+  { j:"J10", pagos:{ "Kingsquare":1.25, "CucuDaris":1.25 }, ranking:[
     "Cardonistas","Vicentine Zidane","Se vende Cuenta","Raphontino",
     "Avaricius Jr.","Danilo Stars","Josisi Mourinho","Castriano Ronaldo",
     "Sergchenko","Puro Llorente",
@@ -415,7 +416,7 @@ const jornadasRanking2627 = [
     "Celta de Viño","AnceLuni",
     "Puro Llorente","Se vende Cuenta","Josisi Mourinho","Tano Amunt","Kingsquare","Raphontino",
   ]},
-  { j:"J12", ranking:[
+  { j:"J12", pagos:{ "Avaricius Jr.":1.75, "Se vende Cuenta":1.75 }, ranking:[
     "Cardonistas","Vicentine Zidane","Josisi Mourinho","Celta de Viño",
     "AnceLuni","Danilo Stars","CucuDaris","Kingsquare",
     "Puro Llorente","Sergchenko",
