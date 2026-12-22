@@ -165,15 +165,15 @@ const rounds2627 = [
     ["Cardonistas","45","34","Castriano Ronaldo"],
     ["Puro Llorente","38","36","Tano Amunt"],
   ]},
-  { j:"J16 (Vuelta J1)", pending:true, matches:[
-    ["Sergchenko","","","Danilo Stars"],
-    ["Se vende Cuenta","","","Celta de Viño"],
-    ["Avaricius Jr.","","","AnceLuni"],
-    ["Sors","","","Josisi Mourinho"],
-    ["Kingsquare","","","Raphontino"],
-    ["Castriano Ronaldo","","","CucuDaris"],
-    ["Tano Amunt","","","Vicentine Zidane"],
-    ["Puro Llorente","","","Cardonistas"],
+  { j:"J16 (Vuelta J1)", matches:[
+    ["Sergchenko","42","39","Danilo Stars"],
+    ["Se vende Cuenta","58","56","Celta de Viño"],
+    ["Avaricius Jr.","51","53","AnceLuni"],
+    ["Sors","58","42","Josisi Mourinho"],
+    ["Kingsquare","54","35","Raphontino"],
+    ["Castriano Ronaldo","20","58","CucuDaris"],
+    ["Tano Amunt","64","61","Vicentine Zidane"],
+    ["Puro Llorente","52","44","Cardonistas"],
   ]},
   { j:"J17 (Vuelta J2)", pending:true, matches:[
     ["Danilo Stars","","","Se vende Cuenta"],
@@ -318,14 +318,14 @@ const rounds2627 = [
 ];
 
 const nextMatches2627 = [
-  ["Sergchenko","Danilo Stars"],
-  ["Se vende Cuenta","Celta de Viño"],
-  ["Avaricius Jr.","AnceLuni"],
-  ["Sors","Josisi Mourinho"],
-  ["Kingsquare","Raphontino"],
-  ["Castriano Ronaldo","CucuDaris"],
-  ["Tano Amunt","Vicentine Zidane"],
-  ["Puro Llorente","Cardonistas"],
+  ["Danilo Stars","Se vende Cuenta"],
+  ["Sergchenko","Avaricius Jr."],
+  ["Celta de Viño","Sors"],
+  ["AnceLuni","Kingsquare"],
+  ["Josisi Mourinho","Castriano Ronaldo"],
+  ["Raphontino","Tano Amunt"],
+  ["CucuDaris","Puro Llorente"],
+  ["Vicentine Zidane","Cardonistas"],
 ];
 
 // Fechas de las jornadas (inicio del primer partido y del último), sacadas de Biwenger
@@ -337,6 +337,7 @@ const fechas2627 = {
   J15: { inicio: "2026-12-11T20:00:00Z", fin: "2026-12-14T20:00:00Z" },
   "J16 (Vuelta J1)": { inicio: "2026-12-19T13:00:00Z", fin: "2026-12-21T20:00:00Z" },
   "J17 (Vuelta J2)": { inicio: "2027-01-02T13:00:00Z", fin: "2027-01-04T20:00:00Z" },
+  "J18 (Vuelta J3)": { inicio: "2027-01-08T20:00:00Z", fin: "2027-01-11T20:00:00Z" },
 };
 
 // Empates en la frontera de pago (10º-11º): el importe del 11º se reparte a medias entre los empatados.
@@ -441,6 +442,12 @@ const jornadasRanking2627 = [
     "Sors","Kingsquare",
     "Tano Amunt","Celta de Viño","Castriano Ronaldo","Sergchenko","AnceLuni","CucuDaris",
   ]},
+  { j:"J16 (Vuelta J1)", ranking:[
+    "Tano Amunt","Vicentine Zidane","Sors","CucuDaris",
+    "Se vende Cuenta","Celta de Viño","Kingsquare","AnceLuni",
+    "Puro Llorente","Avaricius Jr.",
+    "Cardonistas","Josisi Mourinho","Sergchenko","Danilo Stars","Raphontino","Castriano Ronaldo",
+  ]},
 ];
 
 const jorStatsHistory = [
@@ -534,11 +541,25 @@ const jorStatsHistory = [
     "Sors":37,"Kingsquare":36,"Tano Amunt":36,"Celta de Viño":36,
     "Castriano Ronaldo":34,"Sergchenko":32,"AnceLuni":30,"CucuDaris":28,
   }},
+  { j:"J16 (Vuelta J1)", data:{
+    "Tano Amunt":64,"Vicentine Zidane":61,"Sors":58,"CucuDaris":58,
+    "Se vende Cuenta":58,"Celta de Viño":56,"Kingsquare":54,"AnceLuni":53,
+    "Puro Llorente":52,"Avaricius Jr.":51,"Cardonistas":44,"Josisi Mourinho":42,
+    "Sergchenko":42,"Danilo Stars":39,"Raphontino":35,"Castriano Ronaldo":20,
+  }},
 ];
 
 // Crónicas: la PRIMERA es la historia principal; el resto va al archivo desplegable.
 // Los párrafos admiten HTML sencillo (<strong>, <em>).
 const cronicas2627 = [
+  { j:"J16 (Vuelta J1)",
+    titular:"TANO AMUNT FIRMA 64, ES REY Y LE GANA AL LÍDER; KINGSQUARE SE ACERCA A 6 Y SE VENDE CUENTA YA ES TERCERO",
+    parrafos:[
+      "Arranca la vuelta y el primero en celebrar es quien menos se esperaba: <strong>Tano Amunt</strong> hizo <strong>64 puntos</strong>, rey de la jornada, y le ganó a <strong>Vicentine Zidane</strong> por 64-61. Segunda derrota de la temporada para VZ, que sigue líder con 42. Tano llevaba 16,67 € en el bote; esta semana, por fin, no paga.",
+      "<strong>Kingsquare</strong> aprovechó para ganar a Raphontino (54-35) y se pone a <strong>6 puntos</strong>. Y atención al tercer puesto: <strong>Se vende Cuenta</strong> ganó a Celta de Viño (58-56), suma tres victorias seguidas y se sube al podio con 30. El del -1 histórico, tercero en Navidad. Que alguien le avise a Papá Noel de que esto ya no es una broma.",
+      "<strong>Sors</strong> encadena cuatro victorias seguidas tras ganar a Josisi Mourinho (58-42). AnceLuni ganó a Avaricius Jr. por la mínima (53-51), Sergchenko a Danilo Stars (42-39), Puro Llorente a Cardonistas (52-44) y <strong>CucuDaris</strong> le pasó por encima a Castriano Ronaldo (58-20). Celta de Viño hizo 56, sexta mejor marca de la jornada, y aun así perdió: si hay un equipo al que el calendario le debe una, es este.",
+      "Pasan por caja Cardonistas y Josisi Mourinho (1 €), Sergchenko y Danilo Stars (1,50 €), Raphontino (2 €) y <strong>Castriano Ronaldo</strong>, farolillo con 20 y cinco derrotas seguidas, que paga 2,50 €. Ahora, turrón y parón: la liga vuelve el sábado 2 de enero con Vicentine Zidane–Cardonistas y AnceLuni–Kingsquare.",
+    ]},
   { j:"J15",
     titular:"VICENTINE ZIDANE FIRMA 87, NUEVO RÉCORD, LE PASA POR ENCIMA A KINGSQUARE Y CIERRA LA IDA COMO CAMPEÓN DE INVIERNO",
     parrafos:[
