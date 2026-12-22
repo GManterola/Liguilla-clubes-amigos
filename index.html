@@ -455,9 +455,6 @@ table.cmp{width:100%;border-collapse:separate;border-spacing:0;font-size:13.5px}
   .crest-note>.crest{width:42px;height:46px}
 }
 /* ── Himno ── */
-.himno-cta{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:14px;padding:14px 16px;text-decoration:none;color:inherit;border-color:var(--accent);background:linear-gradient(90deg,rgba(245,200,66,.12),transparent)}
-.himno-cta .hc-ico{width:40px;height:40px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center}.himno-cta .hc-ico svg{width:20px;height:20px}
-.himno-cta b{display:block;font-family:var(--font-display);font-size:20px;text-transform:uppercase}.himno-cta small{color:var(--muted);font-size:13px}
 .himno{padding:22px;display:grid;gap:18px;overflow:hidden;position:relative}
 .hm-art{display:flex;align-items:center;gap:22px}
 .hm-disc{width:110px;height:110px;flex-shrink:0;border-radius:50%;background:radial-gradient(circle,#2a2a35 0 22%,#111 23% 100%);display:grid;place-items:center;box-shadow:0 0 0 4px var(--surface-2),0 10px 30px rgba(0,0,0,.5)}
@@ -666,7 +663,6 @@ function renderInicio(){
         <div class="card-h"><span class="eyebrow">Crónica · ${cr.j}</span><a class="link" href="#cronica">Leer entera →</a></div>
         <div class="card-b"><h3>${cr.titular}</h3><p>${cr.parrafos[0]}</p></div>
       </div>
-      <a class="card himno-cta" href="#himno"><span class="hc-ico">${ICONS.himno}</span><span><b>Ya tenemos himno</b><small>«Clubes Amigos, amigos de nada» · Escúchalo</small></span><span class="link">▶</span></a>
   </div>
 
   <div class="grid-2">
