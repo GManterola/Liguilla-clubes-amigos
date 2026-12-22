@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T14:00:59.691Z",
+  "fetchedAt": "2026-12-22T16:16:07.834Z",
   "league": "1699656",
   "calls": {
     "roundsLeague": {
@@ -28,15 +28,14 @@
               "position": "number",
               "lineup": {
                 "type": "string",
+                "points": "number",
+                "position": "number",
                 "date": "number",
                 "players": [
                   "number",
                   "×11"
                 ],
-                "discarded": [
-                  "number",
-                  "×3"
-                ],
+                "bonuses": "number",
                 "count": "boolean"
               }
             },
@@ -195,40 +194,7 @@
             "slug": "string"
           }
         },
-        "activeEvents": [
-          {
-            "id": "number",
-            "name": "string",
-            "short": "string",
-            "status": "string",
-            "end": "number",
-            "type": "string",
-            "games": [
-              {
-                "id": "number",
-                "date": "number",
-                "status": "string",
-                "home": {
-                  "id": "number",
-                  "name": "string",
-                  "slug": "string",
-                  "score": "number"
-                },
-                "away": {
-                  "id": "number",
-                  "name": "string",
-                  "slug": "string",
-                  "score": "number"
-                }
-              },
-              "×10"
-            ],
-            "pool": {
-              "id": "number"
-            }
-          },
-          "×1"
-        ],
+        "activeEvents": [],
         "players": {
           "11": {
             "id": "number",
@@ -463,7 +429,7 @@
             "priceIncrement": "number",
             "statusInfo": "string",
             "fitness": [
-              "string",
+              "object",
               "×5"
             ],
             "points": "number",
@@ -1623,160 +1589,176 @@
     {
       "id": 10473713,
       "name": "Vicentine Zidane",
-      "points": 782,
+      "points": 843,
       "position": 1,
       "teamValue": 86370000,
       "teamValueInc": 680000,
+      "roundPoints": 61,
       "lineupDate": 1797672700,
       "lineupCount": true
     },
     {
       "id": 10477021,
       "name": "Kingsquare",
-      "points": 644,
+      "points": 698,
       "position": 2,
       "teamValue": 66350000,
       "teamValueInc": 290000,
+      "roundPoints": 54,
       "lineupDate": 1797675071,
       "lineupCount": true
     },
     {
       "id": 10476492,
       "name": "Josisi mourinho",
-      "points": 639,
+      "points": 681,
       "position": 3,
       "teamValue": 65560000,
       "teamValueInc": 290000,
+      "roundPoints": 42,
       "lineupDate": 1797601378,
-      "lineupCount": true
-    },
-    {
-      "id": 10474235,
-      "name": "Raphontino",
-      "points": 632,
-      "position": 4,
-      "teamValue": 79310000,
-      "teamValueInc": 570000,
-      "lineupDate": 1797585909,
       "lineupCount": true
     },
     {
       "id": 10476303,
       "name": "Cardonistas",
-      "points": 626,
-      "position": 5,
+      "points": 670,
+      "position": 4,
       "teamValue": 42860000,
       "teamValueInc": 370000,
+      "roundPoints": 44,
       "lineupDate": 1797617413,
+      "lineupCount": true
+    },
+    {
+      "id": 10474235,
+      "name": "Raphontino",
+      "points": 667,
+      "position": 5,
+      "teamValue": 79310000,
+      "teamValueInc": 570000,
+      "roundPoints": 35,
+      "lineupDate": 1797585909,
       "lineupCount": true
     },
     {
       "id": 10474962,
       "name": "Danilo Stars",
-      "points": 607,
+      "points": 646,
       "position": 6,
       "teamValue": 56700000,
       "teamValueInc": 250000,
+      "roundPoints": 39,
       "lineupDate": 1797679316,
       "lineupCount": true
     },
     {
       "id": 11801799,
       "name": "AnceLuni",
-      "points": 582,
+      "points": 635,
       "position": 7,
       "teamValue": 34190000,
       "teamValueInc": 190000,
+      "roundPoints": 53,
       "lineupDate": 1797682365,
       "lineupCount": true
     },
     {
       "id": 10473980,
       "name": "Avaricius Jr.",
-      "points": 573,
+      "points": 624,
       "position": 8,
       "teamValue": 41030000,
       "teamValueInc": 610000,
+      "roundPoints": 51,
       "lineupDate": 1797665085,
       "lineupCount": true
     },
     {
       "id": 10476987,
       "name": "Sors",
-      "points": 560,
+      "points": 618,
       "position": 9,
       "teamValue": 60350000,
       "teamValueInc": 220000,
+      "roundPoints": 58,
       "lineupDate": 1797682656,
       "lineupCount": true
     },
     {
       "id": 10477082,
       "name": "Castriano Ronaldo",
-      "points": 551,
+      "points": 571,
       "position": 10,
       "teamValue": 28480000,
       "teamValueInc": -90000,
+      "roundPoints": 20,
       "lineupDate": 1797683040,
       "lineupCount": true
     },
     {
       "id": 11958892,
       "name": "Puro Llorente",
-      "points": 514,
+      "points": 566,
       "position": 11,
       "teamValue": 40320000,
       "teamValueInc": 360000,
+      "roundPoints": 52,
       "lineupDate": 1797592293,
       "lineupCount": true
     },
     {
       "id": 10476218,
       "name": "CucuDaris",
-      "points": 488,
+      "points": 546,
       "position": 12,
       "teamValue": 47970000,
       "teamValueInc": 320000,
+      "roundPoints": 58,
       "lineupDate": 1797672748,
       "lineupCount": true
     },
     {
       "id": 10476715,
       "name": "Tano Amunt",
-      "points": 480,
+      "points": 544,
       "position": 13,
       "teamValue": 35500000,
       "teamValueInc": 140000,
+      "roundPoints": 64,
       "lineupDate": 1797675079,
       "lineupCount": true
     },
     {
       "id": 14250281,
       "name": "Se vende Cuenta",
-      "points": 478,
+      "points": 536,
       "position": 14,
       "teamValue": 32790000,
       "teamValueInc": 260000,
+      "roundPoints": 58,
       "lineupDate": 1797598094,
       "lineupCount": true
     },
     {
       "id": 13012799,
       "name": "Celta de Viño",
-      "points": 447,
+      "points": 503,
       "position": 15,
       "teamValue": 43950000,
       "teamValueInc": -150000,
+      "roundPoints": 56,
       "lineupDate": 1797682764,
       "lineupCount": true
     },
     {
       "id": 14250371,
       "name": "Sergchenko",
-      "points": 435,
+      "points": 477,
       "position": 16,
       "teamValue": 25720000,
       "teamValueInc": 100000,
+      "roundPoints": 42,
       "lineupDate": 1797593280,
       "lineupCount": true
     }
@@ -1792,97 +1774,97 @@
     {
       "id": 10473713,
       "name": "Vicentine Zidane",
-      "points": 782,
+      "points": 843,
       "position": 1
     },
     {
       "id": 10477021,
       "name": "Kingsquare",
-      "points": 644,
+      "points": 698,
       "position": 2
     },
     {
       "id": 10476492,
       "name": "Josisi mourinho",
-      "points": 639,
+      "points": 681,
       "position": 3
-    },
-    {
-      "id": 10474235,
-      "name": "Raphontino",
-      "points": 632,
-      "position": 4
     },
     {
       "id": 10476303,
       "name": "Cardonistas",
-      "points": 626,
+      "points": 670,
+      "position": 4
+    },
+    {
+      "id": 10474235,
+      "name": "Raphontino",
+      "points": 667,
       "position": 5
     },
     {
       "id": 10474962,
       "name": "Danilo Stars",
-      "points": 607,
+      "points": 646,
       "position": 6
     },
     {
       "id": 11801799,
       "name": "AnceLuni",
-      "points": 582,
+      "points": 635,
       "position": 7
     },
     {
       "id": 10473980,
       "name": "Avaricius Jr.",
-      "points": 573,
+      "points": 624,
       "position": 8
     },
     {
       "id": 10476987,
       "name": "Sors",
-      "points": 560,
+      "points": 618,
       "position": 9
     },
     {
       "id": 10477082,
       "name": "Castriano Ronaldo",
-      "points": 551,
+      "points": 571,
       "position": 10
     },
     {
       "id": 11958892,
       "name": "Puro Llorente",
-      "points": 514,
+      "points": 566,
       "position": 11
     },
     {
       "id": 10476218,
       "name": "CucuDaris",
-      "points": 488,
+      "points": 546,
       "position": 12
     },
     {
       "id": 10476715,
       "name": "Tano Amunt",
-      "points": 480,
+      "points": 544,
       "position": 13
     },
     {
       "id": 14250281,
       "name": "Se vende Cuenta",
-      "points": 478,
+      "points": 536,
       "position": 14
     },
     {
       "id": 13012799,
       "name": "Celta de Viño",
-      "points": 447,
+      "points": 503,
       "position": 15
     },
     {
       "id": 14250371,
       "name": "Sergchenko",
-      "points": 435,
+      "points": 477,
       "position": 16
     }
   ],
@@ -2042,7 +2024,7 @@
       "id": 4915,
       "name": "Jornada 17",
       "short": "J17",
-      "status": "active",
+      "status": "finished",
       "games": []
     },
     {
@@ -2234,25 +2216,25 @@
           "lineupCount": true
         },
         {
-          "id": 10474235,
-          "name": "Raphontino",
-          "points": 632,
-          "position": 4,
-          "teamValue": 79310000,
-          "teamValueInc": 570000,
-          "roundPoints": 58,
-          "lineupDate": 1796972601,
-          "lineupCount": true
-        },
-        {
           "id": 10476303,
           "name": "Cardonistas",
           "points": 626,
-          "position": 5,
+          "position": 4,
           "teamValue": 42860000,
           "teamValueInc": 370000,
           "roundPoints": 45,
           "lineupDate": 1796897702,
+          "lineupCount": true
+        },
+        {
+          "id": 10474235,
+          "name": "Raphontino",
+          "points": 632,
+          "position": 5,
+          "teamValue": 79310000,
+          "teamValueInc": 570000,
+          "roundPoints": 58,
+          "lineupDate": 1796972601,
           "lineupCount": true
         },
         {
@@ -2427,22 +2409,6 @@
           ]
         },
         {
-          "name": "Raphontino",
-          "players": [
-            38405,
-            41684,
-            41270,
-            32460,
-            4245,
-            1249,
-            21033,
-            19693,
-            29184,
-            39386,
-            26930
-          ]
-        },
-        {
           "name": "Cardonistas",
           "players": [
             38433,
@@ -2456,6 +2422,22 @@
             19862,
             30789,
             42610
+          ]
+        },
+        {
+          "name": "Raphontino",
+          "players": [
+            38405,
+            41684,
+            41270,
+            32460,
+            4245,
+            1249,
+            21033,
+            19693,
+            29184,
+            39386,
+            26930
           ]
         },
         {
@@ -2750,15 +2732,14 @@
               "position": "number",
               "lineup": {
                 "type": "string",
+                "points": "number",
+                "position": "number",
                 "date": "number",
                 "players": [
                   "number",
                   "×11"
                 ],
-                "discarded": [
-                  "number",
-                  "×3"
-                ],
+                "bonuses": "number",
                 "count": "boolean"
               }
             },
@@ -2791,160 +2772,176 @@
         {
           "id": 10473713,
           "name": "Vicentine Zidane",
-          "points": 782,
+          "points": 843,
           "position": 1,
           "teamValue": 86370000,
           "teamValueInc": 680000,
+          "roundPoints": 61,
           "lineupDate": 1797672700,
           "lineupCount": true
         },
         {
           "id": 10477021,
           "name": "Kingsquare",
-          "points": 644,
+          "points": 698,
           "position": 2,
           "teamValue": 66350000,
           "teamValueInc": 290000,
+          "roundPoints": 54,
           "lineupDate": 1797675071,
           "lineupCount": true
         },
         {
           "id": 10476492,
           "name": "Josisi mourinho",
-          "points": 639,
+          "points": 681,
           "position": 3,
           "teamValue": 65560000,
           "teamValueInc": 290000,
+          "roundPoints": 42,
           "lineupDate": 1797601378,
-          "lineupCount": true
-        },
-        {
-          "id": 10474235,
-          "name": "Raphontino",
-          "points": 632,
-          "position": 4,
-          "teamValue": 79310000,
-          "teamValueInc": 570000,
-          "lineupDate": 1797585909,
           "lineupCount": true
         },
         {
           "id": 10476303,
           "name": "Cardonistas",
-          "points": 626,
-          "position": 5,
+          "points": 670,
+          "position": 4,
           "teamValue": 42860000,
           "teamValueInc": 370000,
+          "roundPoints": 44,
           "lineupDate": 1797617413,
+          "lineupCount": true
+        },
+        {
+          "id": 10474235,
+          "name": "Raphontino",
+          "points": 667,
+          "position": 5,
+          "teamValue": 79310000,
+          "teamValueInc": 570000,
+          "roundPoints": 35,
+          "lineupDate": 1797585909,
           "lineupCount": true
         },
         {
           "id": 10474962,
           "name": "Danilo Stars",
-          "points": 607,
+          "points": 646,
           "position": 6,
           "teamValue": 56700000,
           "teamValueInc": 250000,
+          "roundPoints": 39,
           "lineupDate": 1797679316,
           "lineupCount": true
         },
         {
           "id": 11801799,
           "name": "AnceLuni",
-          "points": 582,
+          "points": 635,
           "position": 7,
           "teamValue": 34190000,
           "teamValueInc": 190000,
+          "roundPoints": 53,
           "lineupDate": 1797682365,
           "lineupCount": true
         },
         {
           "id": 10473980,
           "name": "Avaricius Jr.",
-          "points": 573,
+          "points": 624,
           "position": 8,
           "teamValue": 41030000,
           "teamValueInc": 610000,
+          "roundPoints": 51,
           "lineupDate": 1797665085,
           "lineupCount": true
         },
         {
           "id": 10476987,
           "name": "Sors",
-          "points": 560,
+          "points": 618,
           "position": 9,
           "teamValue": 60350000,
           "teamValueInc": 220000,
+          "roundPoints": 58,
           "lineupDate": 1797682656,
           "lineupCount": true
         },
         {
           "id": 10477082,
           "name": "Castriano Ronaldo",
-          "points": 551,
+          "points": 571,
           "position": 10,
           "teamValue": 28480000,
           "teamValueInc": -90000,
+          "roundPoints": 20,
           "lineupDate": 1797683040,
           "lineupCount": true
         },
         {
           "id": 11958892,
           "name": "Puro Llorente",
-          "points": 514,
+          "points": 566,
           "position": 11,
           "teamValue": 40320000,
           "teamValueInc": 360000,
+          "roundPoints": 52,
           "lineupDate": 1797592293,
           "lineupCount": true
         },
         {
           "id": 10476218,
           "name": "CucuDaris",
-          "points": 488,
+          "points": 546,
           "position": 12,
           "teamValue": 47970000,
           "teamValueInc": 320000,
+          "roundPoints": 58,
           "lineupDate": 1797672748,
           "lineupCount": true
         },
         {
           "id": 10476715,
           "name": "Tano Amunt",
-          "points": 480,
+          "points": 544,
           "position": 13,
           "teamValue": 35500000,
           "teamValueInc": 140000,
+          "roundPoints": 64,
           "lineupDate": 1797675079,
           "lineupCount": true
         },
         {
           "id": 14250281,
           "name": "Se vende Cuenta",
-          "points": 478,
+          "points": 536,
           "position": 14,
           "teamValue": 32790000,
           "teamValueInc": 260000,
+          "roundPoints": 58,
           "lineupDate": 1797598094,
           "lineupCount": true
         },
         {
           "id": 13012799,
           "name": "Celta de Viño",
-          "points": 447,
+          "points": 503,
           "position": 15,
           "teamValue": 43950000,
           "teamValueInc": -150000,
+          "roundPoints": 56,
           "lineupDate": 1797682764,
           "lineupCount": true
         },
         {
           "id": 14250371,
           "name": "Sergchenko",
-          "points": 435,
+          "points": 477,
           "position": 16,
           "teamValue": 25720000,
           "teamValueInc": 100000,
+          "roundPoints": 42,
           "lineupDate": 1797593280,
           "lineupCount": true
         }
@@ -2999,22 +2996,6 @@
           ]
         },
         {
-          "name": "Raphontino",
-          "players": [
-            41101,
-            41684,
-            41270,
-            33473,
-            4245,
-            1249,
-            21033,
-            19693,
-            39386,
-            26930,
-            25769
-          ]
-        },
-        {
           "name": "Cardonistas",
           "players": [
             11,
@@ -3028,6 +3009,22 @@
             19862,
             24509,
             42610
+          ]
+        },
+        {
+          "name": "Raphontino",
+          "players": [
+            41101,
+            41684,
+            41270,
+            33473,
+            4245,
+            1249,
+            21033,
+            19693,
+            39386,
+            26930,
+            25769
           ]
         },
         {
@@ -3212,7 +3209,7 @@
         "id": 4915,
         "name": "Jornada 17",
         "short": "J17",
-        "status": "active"
+        "status": "finished"
       },
       "games": [
         {
@@ -3306,7 +3303,7 @@
         {
           "id": 10473713,
           "name": "Vicentine Zidane",
-          "points": 782,
+          "points": 843,
           "position": 1,
           "teamValue": 86370000,
           "teamValueInc": 680000
@@ -3314,7 +3311,7 @@
         {
           "id": 10477021,
           "name": "Kingsquare",
-          "points": 644,
+          "points": 698,
           "position": 2,
           "teamValue": 66350000,
           "teamValueInc": 290000
@@ -3322,31 +3319,31 @@
         {
           "id": 10476492,
           "name": "Josisi mourinho",
-          "points": 639,
+          "points": 681,
           "position": 3,
           "teamValue": 65560000,
           "teamValueInc": 290000
         },
         {
-          "id": 10474235,
-          "name": "Raphontino",
-          "points": 632,
-          "position": 4,
-          "teamValue": 79310000,
-          "teamValueInc": 570000
-        },
-        {
           "id": 10476303,
           "name": "Cardonistas",
-          "points": 626,
-          "position": 5,
+          "points": 670,
+          "position": 4,
           "teamValue": 42860000,
           "teamValueInc": 370000
         },
         {
+          "id": 10474235,
+          "name": "Raphontino",
+          "points": 667,
+          "position": 5,
+          "teamValue": 79310000,
+          "teamValueInc": 570000
+        },
+        {
           "id": 10474962,
           "name": "Danilo Stars",
-          "points": 607,
+          "points": 646,
           "position": 6,
           "teamValue": 56700000,
           "teamValueInc": 250000
@@ -3354,7 +3351,7 @@
         {
           "id": 11801799,
           "name": "AnceLuni",
-          "points": 582,
+          "points": 635,
           "position": 7,
           "teamValue": 34190000,
           "teamValueInc": 190000
@@ -3362,7 +3359,7 @@
         {
           "id": 10473980,
           "name": "Avaricius Jr.",
-          "points": 573,
+          "points": 624,
           "position": 8,
           "teamValue": 41030000,
           "teamValueInc": 610000
@@ -3370,7 +3367,7 @@
         {
           "id": 10476987,
           "name": "Sors",
-          "points": 560,
+          "points": 618,
           "position": 9,
           "teamValue": 60350000,
           "teamValueInc": 220000
@@ -3378,7 +3375,7 @@
         {
           "id": 10477082,
           "name": "Castriano Ronaldo",
-          "points": 551,
+          "points": 571,
           "position": 10,
           "teamValue": 28480000,
           "teamValueInc": -90000
@@ -3386,7 +3383,7 @@
         {
           "id": 11958892,
           "name": "Puro Llorente",
-          "points": 514,
+          "points": 566,
           "position": 11,
           "teamValue": 40320000,
           "teamValueInc": 360000
@@ -3394,7 +3391,7 @@
         {
           "id": 10476218,
           "name": "CucuDaris",
-          "points": 488,
+          "points": 546,
           "position": 12,
           "teamValue": 47970000,
           "teamValueInc": 320000
@@ -3402,7 +3399,7 @@
         {
           "id": 10476715,
           "name": "Tano Amunt",
-          "points": 480,
+          "points": 544,
           "position": 13,
           "teamValue": 35500000,
           "teamValueInc": 140000
@@ -3410,7 +3407,7 @@
         {
           "id": 14250281,
           "name": "Se vende Cuenta",
-          "points": 478,
+          "points": 536,
           "position": 14,
           "teamValue": 32790000,
           "teamValueInc": 260000
@@ -3418,7 +3415,7 @@
         {
           "id": 13012799,
           "name": "Celta de Viño",
-          "points": 447,
+          "points": 503,
           "position": 15,
           "teamValue": 43950000,
           "teamValueInc": -150000
@@ -3426,7 +3423,7 @@
         {
           "id": 14250371,
           "name": "Sergchenko",
-          "points": 435,
+          "points": 477,
           "position": 16,
           "teamValue": 25720000,
           "teamValueInc": 100000
@@ -3446,11 +3443,11 @@
           "players": []
         },
         {
-          "name": "Raphontino",
+          "name": "Cardonistas",
           "players": []
         },
         {
-          "name": "Cardonistas",
+          "name": "Raphontino",
           "players": []
         },
         {
@@ -3759,7 +3756,7 @@
         {
           "id": 10473713,
           "name": "Vicentine Zidane",
-          "points": 782,
+          "points": 843,
           "position": 1,
           "teamValue": 86370000,
           "teamValueInc": 680000
@@ -3767,7 +3764,7 @@
         {
           "id": 10477021,
           "name": "Kingsquare",
-          "points": 644,
+          "points": 698,
           "position": 2,
           "teamValue": 66350000,
           "teamValueInc": 290000
@@ -3775,31 +3772,31 @@
         {
           "id": 10476492,
           "name": "Josisi mourinho",
-          "points": 639,
+          "points": 681,
           "position": 3,
           "teamValue": 65560000,
           "teamValueInc": 290000
         },
         {
-          "id": 10474235,
-          "name": "Raphontino",
-          "points": 632,
-          "position": 4,
-          "teamValue": 79310000,
-          "teamValueInc": 570000
-        },
-        {
           "id": 10476303,
           "name": "Cardonistas",
-          "points": 626,
-          "position": 5,
+          "points": 670,
+          "position": 4,
           "teamValue": 42860000,
           "teamValueInc": 370000
         },
         {
+          "id": 10474235,
+          "name": "Raphontino",
+          "points": 667,
+          "position": 5,
+          "teamValue": 79310000,
+          "teamValueInc": 570000
+        },
+        {
           "id": 10474962,
           "name": "Danilo Stars",
-          "points": 607,
+          "points": 646,
           "position": 6,
           "teamValue": 56700000,
           "teamValueInc": 250000
@@ -3807,7 +3804,7 @@
         {
           "id": 11801799,
           "name": "AnceLuni",
-          "points": 582,
+          "points": 635,
           "position": 7,
           "teamValue": 34190000,
           "teamValueInc": 190000
@@ -3815,7 +3812,7 @@
         {
           "id": 10473980,
           "name": "Avaricius Jr.",
-          "points": 573,
+          "points": 624,
           "position": 8,
           "teamValue": 41030000,
           "teamValueInc": 610000
@@ -3823,7 +3820,7 @@
         {
           "id": 10476987,
           "name": "Sors",
-          "points": 560,
+          "points": 618,
           "position": 9,
           "teamValue": 60350000,
           "teamValueInc": 220000
@@ -3831,7 +3828,7 @@
         {
           "id": 10477082,
           "name": "Castriano Ronaldo",
-          "points": 551,
+          "points": 571,
           "position": 10,
           "teamValue": 28480000,
           "teamValueInc": -90000
@@ -3839,7 +3836,7 @@
         {
           "id": 11958892,
           "name": "Puro Llorente",
-          "points": 514,
+          "points": 566,
           "position": 11,
           "teamValue": 40320000,
           "teamValueInc": 360000
@@ -3847,7 +3844,7 @@
         {
           "id": 10476218,
           "name": "CucuDaris",
-          "points": 488,
+          "points": 546,
           "position": 12,
           "teamValue": 47970000,
           "teamValueInc": 320000
@@ -3855,7 +3852,7 @@
         {
           "id": 10476715,
           "name": "Tano Amunt",
-          "points": 480,
+          "points": 544,
           "position": 13,
           "teamValue": 35500000,
           "teamValueInc": 140000
@@ -3863,7 +3860,7 @@
         {
           "id": 14250281,
           "name": "Se vende Cuenta",
-          "points": 478,
+          "points": 536,
           "position": 14,
           "teamValue": 32790000,
           "teamValueInc": 260000
@@ -3871,7 +3868,7 @@
         {
           "id": 13012799,
           "name": "Celta de Viño",
-          "points": 447,
+          "points": 503,
           "position": 15,
           "teamValue": 43950000,
           "teamValueInc": -150000
@@ -3879,7 +3876,7 @@
         {
           "id": 14250371,
           "name": "Sergchenko",
-          "points": 435,
+          "points": 477,
           "position": 16,
           "teamValue": 25720000,
           "teamValueInc": 100000
@@ -3899,11 +3896,11 @@
           "players": []
         },
         {
-          "name": "Raphontino",
+          "name": "Cardonistas",
           "players": []
         },
         {
-          "name": "Cardonistas",
+          "name": "Raphontino",
           "players": []
         },
         {
@@ -4081,25 +4078,25 @@
           "lineupCount": true
         },
         {
-          "id": 10474235,
-          "name": "Raphontino",
-          "points": 574,
-          "position": 4,
-          "teamValue": 79310000,
-          "teamValueInc": 570000,
-          "roundPoints": 32,
-          "lineupDate": 1790845536,
-          "lineupCount": true
-        },
-        {
           "id": 10476303,
           "name": "Cardonistas",
           "points": 581,
-          "position": 5,
+          "position": 4,
           "teamValue": 42860000,
           "teamValueInc": 370000,
           "roundPoints": 55,
           "lineupDate": 1791349919,
+          "lineupCount": true
+        },
+        {
+          "id": 10474235,
+          "name": "Raphontino",
+          "points": 574,
+          "position": 5,
+          "teamValue": 79310000,
+          "teamValueInc": 570000,
+          "roundPoints": 32,
+          "lineupDate": 1790845536,
           "lineupCount": true
         },
         {
@@ -4274,22 +4271,6 @@
           ]
         },
         {
-          "name": "Raphontino",
-          "players": [
-            11,
-            43268,
-            16889,
-            40960,
-            11196,
-            12221,
-            35763,
-            26930,
-            39386,
-            27995,
-            39874
-          ]
-        },
-        {
           "name": "Cardonistas",
           "players": [
             38433,
@@ -4303,6 +4284,22 @@
             34599,
             1995,
             22690
+          ]
+        },
+        {
+          "name": "Raphontino",
+          "players": [
+            11,
+            43268,
+            16889,
+            40960,
+            11196,
+            12221,
+            35763,
+            26930,
+            39386,
+            27995,
+            39874
           ]
         },
         {
@@ -4649,24 +4646,6 @@
         "count": true
       },
       {
-        "name": "Raphontino",
-        "type": "3-4-3",
-        "players": [
-          41101,
-          41684,
-          41270,
-          33473,
-          4245,
-          1249,
-          21033,
-          19693,
-          39386,
-          26930,
-          25769
-        ],
-        "count": true
-      },
-      {
         "name": "Cardonistas",
         "type": "3-5-2",
         "players": [
@@ -4681,6 +4660,24 @@
           19862,
           24509,
           42610
+        ],
+        "count": true
+      },
+      {
+        "name": "Raphontino",
+        "type": "3-4-3",
+        "players": [
+          41101,
+          41684,
+          41270,
+          33473,
+          4245,
+          1249,
+          21033,
+          19693,
+          39386,
+          26930,
+          25769
         ],
         "count": true
       },
@@ -5129,327 +5126,337 @@
         ]
       },
       "canonicalURL": "string",
+      "summary": {
+        "id": "number",
+        "source": "string",
+        "title": "string",
+        "url": "string",
+        "date": "number",
+        "photo": "string",
+        "video": "string",
+        "comments": "number"
+      },
       "sponsor": {
         "ad": "string"
       }
     },
     "roundPlayerPoints": {
-      "11": 5,
-      "20": 4,
-      "33": 8,
+      "11": 7,
+      "20": 7,
+      "33": 3,
       "163": -1,
-      "429": 17,
-      "947": 7,
-      "1074": 4,
-      "1083": 10,
-      "1125": 6,
-      "1249": -2,
-      "1462": 5,
-      "1599": 3,
-      "1602": 4,
-      "1612": 7,
-      "1613": 3,
-      "1683": 2,
-      "1733": 6,
-      "1760": 2,
+      "429": 15,
+      "947": 5,
+      "1074": 8,
+      "1083": 7,
+      "1125": 9,
+      "1249": -3,
+      "1462": 3,
+      "1599": 5,
+      "1602": 9,
+      "1612": 5,
+      "1613": 9,
+      "1683": -1,
+      "1733": 0,
+      "1760": 1,
       "1844": 1,
-      "1876": 2,
-      "1897": 3,
-      "1927": 5,
-      "1952": 13,
-      "1969": 7,
+      "1876": 3,
+      "1897": 9,
+      "1927": 6,
+      "1952": 16,
+      "1969": 5,
       "1995": 0,
       "2001": 4,
-      "2055": -1,
+      "2055": 5,
       "2169": 0,
-      "2184": 6,
+      "2184": 0,
       "2247": 2,
-      "2253": 9,
-      "2368": 7,
-      "2480": 9,
-      "2600": 16,
-      "2603": -1,
-      "3159": 2,
-      "4245": 5,
-      "5069": 3,
-      "5220": 6,
+      "2253": 7,
+      "2368": 3,
+      "2480": 6,
+      "2600": 18,
+      "2603": 5,
+      "3159": 0,
+      "4245": 2,
+      "5069": 4,
+      "5220": 7,
       "5352": 8,
-      "5534": -2,
-      "5678": 3,
-      "5697": 0,
-      "5807": 6,
-      "6226": 5,
-      "6792": -3,
-      "7003": 4,
-      "8503": 3,
-      "8555": 9,
-      "8670": 6,
-      "8695": 4,
-      "8747": 5,
-      "9045": 11,
-      "9047": 1,
-      "9402": 2,
-      "9480": 10,
-      "9983": 5,
-      "10030": -4,
-      "10157": 0,
-      "10158": 12,
+      "5534": 3,
+      "5678": 8,
+      "5697": 2,
+      "5807": 4,
+      "6226": 0,
+      "6792": -2,
+      "7003": 5,
+      "8503": 0,
+      "8555": 15,
+      "8670": 3,
+      "8695": 6,
+      "8747": 0,
+      "9045": 7,
+      "9047": -1,
+      "9402": 3,
+      "9480": 3,
+      "9983": 3,
+      "10030": -2,
+      "10157": -1,
+      "10158": 8,
       "10245": 2,
-      "10276": 3,
-      "10292": 3,
-      "10574": -2,
-      "10745": 3,
-      "11045": 1,
-      "11677": 7,
-      "11800": 3,
-      "12221": 0,
-      "12400": 6,
+      "10276": 2,
+      "10292": 4,
+      "10574": 0,
+      "10745": 6,
+      "11045": -1,
+      "11677": 10,
+      "11800": -1,
+      "12221": 5,
+      "12400": 9,
       "12403": 6,
       "12494": 8,
       "12596": 1,
-      "12734": 7,
-      "14204": 1,
-      "14466": 5,
-      "14630": 5,
-      "14800": 0,
-      "15396": 3,
-      "15410": 4,
-      "15430": 5,
-      "15568": 3,
-      "15719": -1,
-      "15828": 4,
-      "16738": 14,
-      "16889": 10,
-      "17021": 10,
+      "12734": 1,
+      "14204": -2,
+      "14466": 4,
+      "14630": -1,
+      "14800": 4,
+      "15396": 4,
+      "15410": 9,
+      "15430": 9,
+      "15568": 2,
+      "15719": 4,
+      "15828": 5,
+      "16738": 8,
+      "16889": 17,
+      "17021": 4,
       "17057": 7,
-      "17121": 1,
+      "17121": 4,
       "17148": 3,
       "17344": 3,
-      "17442": 6,
-      "17482": 10,
-      "17687": 3,
-      "17731": 0,
-      "17756": 9,
-      "17937": 4,
-      "18251": -1,
-      "18256": 4,
-      "18382": 7,
-      "18397": 10,
-      "18398": 7,
-      "18564": 2,
-      "18570": 9,
-      "18916": 3,
-      "18945": 5,
-      "19141": 11,
-      "19192": 7,
-      "19299": 0,
+      "17442": 2,
+      "17482": 12,
+      "17687": 4,
+      "17731": -2,
+      "17756": 4,
+      "17937": 3,
+      "18251": 4,
+      "18256": 0,
+      "18382": -1,
+      "18397": 13,
+      "18398": 4,
+      "18564": 3,
+      "18570": 1,
+      "18916": 4,
+      "18945": 8,
+      "19141": 4,
+      "19192": 4,
+      "19299": 5,
       "19441": 9,
-      "19485": 5,
-      "19577": 15,
-      "19614": 3,
-      "19862": 10,
-      "20102": 5,
+      "19485": 6,
+      "19577": 14,
+      "19614": 4,
+      "19862": 6,
+      "20102": 4,
       "20969": 4,
-      "21008": 15,
-      "21033": 0,
-      "21084": 7,
-      "21132": -2,
-      "22061": 0,
-      "22690": 3,
-      "22699": -2,
-      "22964": 5,
-      "23840": 8,
-      "24197": 3,
-      "24326": 4,
-      "24336": 5,
-      "24474": 17,
-      "24509": 3,
-      "24732": -2,
-      "24734": -1,
-      "24979": 3,
-      "25127": -1,
-      "25322": 10,
-      "25384": 7,
-      "25398": 6,
-      "25400": 0,
-      "25677": 1,
-      "25769": 7,
-      "25777": 2,
-      "25815": 3,
+      "21008": 8,
+      "21033": 3,
+      "21084": 4,
+      "21132": 0,
+      "22061": 3,
+      "22690": 6,
+      "22699": 1,
+      "22964": 1,
+      "23840": 12,
+      "24197": 1,
+      "24326": 2,
+      "24336": 3,
+      "24474": 18,
+      "24509": 1,
+      "24732": 2,
+      "24734": 5,
+      "24979": 4,
+      "25127": 0,
+      "25322": 5,
+      "25384": -1,
+      "25398": 4,
+      "25400": 6,
+      "25677": -3,
+      "25769": 4,
+      "25777": 4,
+      "25815": -1,
       "26048": 5,
-      "26077": -3,
-      "26092": 4,
-      "26095": 5,
+      "26077": -2,
+      "26092": 5,
+      "26095": 7,
       "26131": 9,
-      "26276": 7,
-      "26299": 1,
-      "26344": -4,
+      "26276": 8,
+      "26299": -1,
+      "26344": 0,
       "26566": 12,
-      "26592": 4,
-      "26879": 0,
-      "26930": 20,
-      "27591": 12,
-      "27929": 0,
-      "28087": 8,
-      "28103": 3,
-      "28115": 14,
-      "28282": -3,
-      "29184": 12,
+      "26592": 2,
+      "26879": 3,
+      "26930": 18,
+      "27591": 7,
+      "27929": 3,
+      "28087": 6,
+      "28103": 7,
+      "28115": 12,
+      "28282": 5,
+      "29184": 8,
       "29185": 2,
-      "29446": 1,
-      "29661": 8,
-      "30081": 8,
-      "30123": 0,
-      "30141": -2,
+      "29446": 2,
+      "29661": 7,
+      "30081": 5,
+      "30123": -1,
+      "30141": 2,
       "30210": 1,
-      "30334": 4,
-      "30477": 13,
-      "30487": -2,
-      "30493": 7,
-      "30495": 0,
+      "30334": 8,
+      "30477": 14,
+      "30487": 2,
+      "30493": 5,
+      "30495": 1,
       "30502": 6,
-      "30507": 1,
-      "30510": 5,
-      "30789": 8,
-      "30802": 4,
-      "31018": 1,
-      "31027": 6,
-      "31243": 4,
-      "31321": 0,
-      "31475": 7,
+      "30507": 7,
+      "30510": 11,
+      "30789": 5,
+      "30802": 6,
+      "31018": 7,
+      "31027": 5,
+      "31243": 2,
+      "31321": 3,
+      "31475": 0,
       "31989": 5,
-      "32020": 4,
-      "32120": -1,
-      "32135": 6,
-      "32338": 5,
+      "32020": 0,
+      "32120": 7,
+      "32135": 3,
+      "32338": 11,
       "32363": 5,
-      "32435": 2,
-      "32440": 4,
-      "32460": 2,
-      "32629": 0,
-      "33447": 8,
-      "33473": 4,
-      "33474": 0,
-      "33531": 0,
-      "33694": -2,
-      "33697": -2,
-      "33796": -1,
-      "33839": 6,
-      "33871": -2,
-      "33970": -1,
-      "34080": 4,
+      "32435": -1,
+      "32440": 7,
+      "32460": 5,
+      "32629": 3,
+      "33447": 6,
+      "33473": -4,
+      "33474": 7,
+      "33531": 7,
+      "33694": -7,
+      "33697": 5,
+      "33796": -3,
+      "33839": 1,
+      "33871": 6,
+      "33970": 3,
+      "34080": -1,
       "34111": -8,
-      "34425": 5,
-      "34469": 8,
-      "34479": 8,
-      "34527": 11,
-      "34599": 5,
-      "34621": 2,
-      "34717": 7,
-      "34802": 11,
-      "35055": -2,
-      "35116": -2,
+      "34425": 6,
+      "34469": 2,
+      "34479": 7,
+      "34527": 12,
+      "34599": 3,
+      "34621": 0,
+      "34717": 8,
+      "34802": 14,
+      "35055": 1,
+      "35116": 5,
       "35171": 4,
-      "35606": 6,
-      "35615": 12,
-      "35678": 8,
-      "35706": 15,
-      "36566": 7,
-      "37416": 7,
-      "37450": -1,
-      "37499": 2,
+      "35606": 2,
+      "35615": 13,
+      "35678": 11,
+      "35706": 14,
+      "36566": 4,
+      "37416": 8,
+      "37450": 5,
+      "37499": 0,
       "37600": 8,
-      "37644": -1,
+      "37644": 4,
       "37717": -1,
-      "37733": 8,
-      "37739": 7,
-      "37863": 2,
+      "37733": 10,
+      "37739": 1,
+      "37863": 3,
       "37897": 1,
-      "37898": 6,
-      "38072": 8,
-      "38194": 12,
-      "38290": 14,
-      "38355": 4,
-      "38368": 5,
-      "38405": 7,
-      "38449": 3,
-      "38517": 0,
-      "38875": 0,
-      "38960": 8,
-      "38962": 13,
-      "39357": 4,
-      "39431": 2,
+      "37898": 1,
+      "38072": 3,
+      "38194": 4,
+      "38290": 12,
+      "38355": 2,
+      "38368": 6,
+      "38405": 6,
+      "38449": -1,
+      "38517": 4,
+      "38875": 6,
+      "38960": 7,
+      "38962": 14,
+      "39357": 5,
+      "39431": 3,
       "39792": 1,
-      "39801": -2,
-      "39804": 7,
-      "39813": 0,
-      "39885": 5,
+      "39801": 2,
+      "39804": 3,
+      "39813": 6,
+      "39885": 11,
       "39901": 7,
-      "39924": 3,
+      "39924": 9,
       "39966": 2,
-      "40010": 5,
-      "40075": 8,
-      "40552": -2,
-      "40911": 1,
-      "40952": 2,
-      "41031": 1,
-      "41072": 3,
-      "41076": 1,
-      "41077": 1,
-      "41081": -3,
-      "41082": 0,
-      "41083": 6,
+      "40010": 0,
+      "40075": 7,
+      "40552": 3,
+      "40911": 2,
+      "40952": 4,
+      "41031": 3,
+      "41072": 7,
+      "41076": 3,
+      "41077": 0,
+      "41081": 2,
+      "41082": -2,
+      "41083": 4,
       "41086": 6,
-      "41087": 10,
-      "41092": 4,
-      "41098": 0,
-      "41100": -3,
-      "41101": 3,
+      "41087": 14,
+      "41092": 8,
+      "41098": 2,
+      "41100": 2,
+      "41101": 6,
       "41200": 8,
-      "41262": -2,
-      "41270": -1,
-      "41275": 3,
-      "41385": 3,
-      "41412": 3,
-      "41413": 5,
+      "41262": 2,
+      "41270": 1,
+      "41275": -4,
+      "41385": 7,
+      "41412": 5,
+      "41413": 8,
       "41419": 2,
-      "41420": -2,
-      "41565": 0,
-      "41566": 1,
-      "41684": 7,
-      "41807": 7,
-      "41940": 0,
-      "42119": 6,
+      "41420": 5,
+      "41565": 2,
+      "41566": 4,
+      "41684": -1,
+      "41807": 10,
+      "41940": 6,
+      "42119": 5,
       "42277": 0,
-      "42362": 4,
-      "42390": 0,
-      "42425": 0,
-      "42517": 8,
-      "42557": 0,
-      "42610": 0,
-      "42726": -1,
-      "42748": 3,
+      "42362": 3,
+      "42390": 8,
+      "42425": 4,
+      "42517": 2,
+      "42557": -2,
+      "42610": 6,
+      "42726": 5,
+      "42748": 2,
       "42814": 1,
-      "43172": 0,
-      "43185": 0,
-      "43259": -3,
-      "43260": 7,
-      "43261": 5,
-      "43262": 6,
-      "43263": 3,
-      "43267": 3,
-      "43268": 3,
-      "43270": 6,
-      "43271": 2,
-      "43272": 11,
-      "43282": 2,
+      "43172": 2,
+      "43185": 1,
+      "43259": -2,
+      "43260": 3,
+      "43261": 6,
+      "43262": 7,
+      "43263": 5,
+      "43267": 2,
+      "43268": -1,
+      "43270": -2,
+      "43271": -4,
+      "43272": 5,
+      "43282": 3,
       "43316": -2,
-      "43386": 6,
-      "43458": 1,
-      "43483": 1,
-      "43687": 6,
-      "43688": 3,
-      "43690": -4,
+      "43386": 5,
+      "43458": 2,
+      "43483": 0,
+      "43687": 12,
+      "43688": 4,
+      "43690": -1,
       "43691": 8
     },
     "playerPoints": {},
@@ -5518,13 +5525,13 @@
     },
     "types": [
       "adminText",
+      "roundFinished",
       "transfer",
       "clauseIncrement",
       "market",
       "playerMovements",
       "roundStarted",
       "bettingPool",
-      "roundFinished",
       "exchange",
       "userName",
       "adminTransfer",
@@ -27850,8 +27857,8 @@
         6,
         6,
         0,
-        10,
-        4
+        null,
+        10
       ],
       "points": 94,
       "price": 4390000,
@@ -27893,8 +27900,8 @@
       "fitness": [
         4,
         3,
-        3,
         10,
+        null,
         3
       ],
       "points": 81,
@@ -27917,7 +27924,7 @@
         2,
         null,
         null,
-        1
+        null
       ],
       "points": 8,
       "price": 280000,
@@ -27960,8 +27967,8 @@
         1,
         3,
         "sanctioned",
-        5,
-        4
+        "sanctioned",
+        5
       ],
       "points": 52,
       "price": 2830000,
@@ -28045,11 +28052,11 @@
       "position": 2,
       "status": "doubt",
       "fitness": [
-        "doubt",
-        "doubt",
+        null,
         "doubt",
         null,
-        3
+        null,
+        null
       ],
       "points": 6,
       "price": 290000,
@@ -28069,8 +28076,8 @@
       "fitness": [
         null,
         5,
-        13,
         3,
+        null,
         8
       ],
       "points": 105,
@@ -28092,8 +28099,8 @@
         3,
         3,
         15,
-        3,
-        8
+        null,
+        3
       ],
       "points": 77,
       "price": 4850000,
@@ -28113,8 +28120,8 @@
       "fitness": [
         8,
         5,
-        2,
         3,
+        "doubt",
         4
       ],
       "points": 67,
@@ -28158,8 +28165,8 @@
         5,
         7,
         -1,
-        3,
-        5
+        null,
+        3
       ],
       "points": 82,
       "price": 5910000,
@@ -28180,8 +28187,8 @@
         0,
         13,
         14,
-        7,
-        6
+        null,
+        7
       ],
       "points": 104,
       "price": 15420000,
@@ -28201,9 +28208,9 @@
       "fitness": [
         3,
         "doubt",
-        "doubt",
-        5,
-        9
+        null,
+        null,
+        5
       ],
       "points": 58,
       "price": 2500000,
@@ -28221,11 +28228,11 @@
       "position": 4,
       "status": "doubt",
       "fitness": [
-        "doubt",
+        "injured",
         "injured",
         1,
-        2,
-        0
+        null,
+        2
       ],
       "points": 42,
       "price": 890000,
@@ -28246,7 +28253,7 @@
         5,
         5,
         4,
-        5,
+        null,
         5
       ],
       "points": 50,
@@ -28268,8 +28275,8 @@
         5,
         null,
         3,
-        11,
-        4
+        null,
+        11
       ],
       "points": 68,
       "price": 2610000,
@@ -28290,8 +28297,8 @@
         5,
         1,
         2,
-        5,
-        7
+        null,
+        5
       ],
       "points": 60,
       "price": 2590000,
@@ -28311,8 +28318,8 @@
       "fitness": [
         5,
         3,
-        13,
         14,
+        null,
         2
       ],
       "points": 80,
@@ -28334,8 +28341,8 @@
         "sanctioned",
         8,
         7,
-        0,
-        3
+        null,
+        0
       ],
       "points": 62,
       "price": 2670000,
@@ -28379,7 +28386,7 @@
         "injured",
         "injured",
         "injured",
-        3
+        "injured"
       ],
       "points": 37,
       "price": 560000,
@@ -28422,8 +28429,8 @@
         3,
         6,
         7,
-        7,
-        6
+        null,
+        7
       ],
       "points": 82,
       "price": 4530000,
@@ -28466,8 +28473,8 @@
         2,
         4,
         4,
-        4,
-        "sanctioned"
+        null,
+        4
       ],
       "points": 43,
       "price": 1530000,
@@ -28510,8 +28517,8 @@
         4,
         4,
         3,
-        4,
-        11
+        null,
+        4
       ],
       "points": 57,
       "price": 1240000,
@@ -28554,8 +28561,8 @@
         3,
         2,
         5,
-        1,
-        "doubt"
+        null,
+        1
       ],
       "points": 54,
       "price": 2730000,
@@ -28597,8 +28604,8 @@
       "fitness": [
         7,
         "sanctioned",
-        3,
         6,
+        null,
         3
       ],
       "points": 82,
@@ -28619,8 +28626,8 @@
       "fitness": [
         -4,
         2,
-        6,
         2,
+        null,
         7
       ],
       "points": 66,
@@ -28642,7 +28649,7 @@
         2,
         2,
         9,
-        2,
+        null,
         2
       ],
       "points": 65,
@@ -28664,8 +28671,8 @@
         "injured",
         "injured",
         6,
-        "doubt",
-        "doubt"
+        null,
+        "injured"
       ],
       "points": 40,
       "price": 2050000,
@@ -28685,7 +28692,7 @@
       "fitness": [
         1,
         8,
-        10,
+        "sanctioned",
         "sanctioned",
         6
       ],
@@ -28730,7 +28737,7 @@
         2,
         -3,
         5,
-        3,
+        null,
         3
       ],
       "points": 74,
@@ -28752,8 +28759,8 @@
         3,
         3,
         2,
-        4,
-        2
+        null,
+        4
       ],
       "points": 54,
       "price": 2260000,
@@ -28796,8 +28803,8 @@
         3,
         3,
         3,
-        5,
-        3
+        "doubt",
+        5
       ],
       "points": 23,
       "price": 520000,
@@ -28815,10 +28822,10 @@
       "position": 2,
       "status": "doubt",
       "fitness": [
-        "doubt",
+        "injured",
         2,
-        0,
         6,
+        null,
         7
       ],
       "points": 52,
@@ -28840,8 +28847,8 @@
         6,
         2,
         3,
-        2,
-        4
+        null,
+        2
       ],
       "points": 57,
       "price": 1170000,
@@ -28859,11 +28866,11 @@
       "position": 3,
       "status": "doubt",
       "fitness": [
-        "injured",
+        "doubt",
         "injured",
         8,
-        2,
-        3
+        null,
+        2
       ],
       "points": 64,
       "price": 5470000,
@@ -28950,8 +28957,8 @@
         3,
         4,
         null,
-        9,
-        1
+        null,
+        9
       ],
       "points": 59,
       "price": 1670000,
@@ -28971,7 +28978,7 @@
       "fitness": [
         null,
         null,
-        "doubt",
+        "injured",
         "doubt",
         "injured"
       ],
@@ -29016,7 +29023,7 @@
         6,
         3,
         1,
-        4,
+        null,
         4
       ],
       "points": 44,
@@ -29038,8 +29045,8 @@
         "doubt",
         "injured",
         "injured",
-        "injured",
-        "doubt"
+        "doubt",
+        "injured"
       ],
       "points": 19,
       "price": 1200000,
@@ -29059,8 +29066,8 @@
       "fitness": [
         6,
         2,
-        4,
         5,
+        null,
         6
       ],
       "points": 47,
@@ -29082,7 +29089,7 @@
         3,
         6,
         5,
-        2,
+        null,
         2
       ],
       "points": 59,
@@ -29103,8 +29110,8 @@
       "fitness": [
         5,
         3,
-        null,
         2,
+        null,
         1
       ],
       "points": 43,
@@ -29126,8 +29133,8 @@
         2,
         null,
         2,
-        1,
-        null
+        null,
+        1
       ],
       "points": 13,
       "price": 150000,
@@ -29170,8 +29177,8 @@
         6,
         -2,
         4,
-        5,
-        4
+        null,
+        5
       ],
       "points": 23,
       "price": 720000,
@@ -29192,8 +29199,8 @@
         3,
         2,
         3,
-        7,
-        2
+        null,
+        7
       ],
       "points": 84,
       "price": 2760000,
@@ -29213,7 +29220,7 @@
       "fitness": [
         "injured",
         null,
-        2,
+        null,
         null,
         null
       ],
@@ -29236,8 +29243,8 @@
         4,
         3,
         3,
-        7,
-        5
+        null,
+        7
       ],
       "points": 69,
       "price": 3530000,
@@ -29258,8 +29265,8 @@
         null,
         -5,
         1,
-        10,
-        1
+        null,
+        10
       ],
       "points": 27,
       "price": 680000,
@@ -29280,8 +29287,8 @@
         0,
         0,
         2,
-        3,
-        null
+        null,
+        3
       ],
       "points": 22,
       "price": 460000,
@@ -29369,7 +29376,7 @@
         "sanctioned",
         1,
         -2,
-        "injured"
+        null
       ],
       "points": 27,
       "price": 580000,
@@ -29457,7 +29464,7 @@
         5,
         null,
         null,
-        2
+        null
       ],
       "points": 59,
       "price": 1770000,
@@ -29477,8 +29484,8 @@
       "fitness": [
         6,
         2,
-        5,
         2,
+        null,
         null
       ],
       "points": 34,
@@ -29500,8 +29507,8 @@
         4,
         1,
         4,
-        3,
-        5
+        null,
+        3
       ],
       "points": 51,
       "price": 1130000,
@@ -29522,8 +29529,8 @@
         10,
         4,
         2,
-        4,
-        -1
+        null,
+        4
       ],
       "points": 65,
       "price": 1930000,
@@ -29545,7 +29552,7 @@
         null,
         3,
         null,
-        3
+        null
       ],
       "points": 28,
       "price": 610000,
@@ -29567,7 +29574,7 @@
         null,
         0,
         null,
-        2
+        null
       ],
       "points": 23,
       "price": 470000,
@@ -29654,8 +29661,8 @@
         6,
         6,
         5,
-        4,
-        2
+        null,
+        4
       ],
       "points": 50,
       "price": 1550000,
@@ -29676,8 +29683,8 @@
         "sanctioned",
         -6,
         3,
-        10,
-        3
+        null,
+        10
       ],
       "points": 70,
       "price": 2700000,
@@ -29697,9 +29704,9 @@
       "fitness": [
         6,
         "doubt",
-        "doubt",
-        "sanctioned",
-        -4
+        null,
+        null,
+        "sanctioned"
       ],
       "points": 24,
       "price": 640000,
@@ -29721,7 +29728,7 @@
         3,
         3,
         null,
-        5
+        null
       ],
       "points": 30,
       "price": 690000,
@@ -29787,7 +29794,7 @@
         null,
         null,
         null,
-        3
+        null
       ],
       "points": 23,
       "price": 560000,
@@ -29829,9 +29836,9 @@
       "fitness": [
         8,
         3,
-        "doubt",
-        4,
-        5
+        null,
+        null,
+        4
       ],
       "points": 45,
       "price": 1020000,
@@ -29852,7 +29859,7 @@
         3,
         1,
         3,
-        3,
+        null,
         3
       ],
       "points": 49,
@@ -29874,8 +29881,8 @@
         -1,
         3,
         10,
-        2,
-        0
+        null,
+        2
       ],
       "points": 58,
       "price": 5700000,
@@ -29919,7 +29926,7 @@
         4,
         3,
         null,
-        4
+        null
       ],
       "points": 59,
       "price": 1550000,
@@ -29984,7 +29991,7 @@
         null,
         null,
         2,
-        3,
+        null,
         3
       ],
       "points": 22,
@@ -30007,7 +30014,7 @@
         null,
         null,
         null,
-        "doubt"
+        null
       ],
       "points": 13,
       "price": 300000,
@@ -30025,11 +30032,11 @@
       "position": 3,
       "status": "doubt",
       "fitness": [
-        "doubt",
+        "injured",
         "injured",
         3,
         "doubt",
-        1
+        "injured"
       ],
       "points": 58,
       "price": 2570000,
@@ -30050,8 +30057,8 @@
         null,
         2,
         null,
-        4,
-        2
+        null,
+        4
       ],
       "points": 30,
       "price": 520000,
@@ -30072,8 +30079,8 @@
         8,
         1,
         8,
-        5,
-        9
+        null,
+        5
       ],
       "points": 90,
       "price": 3800000,
@@ -30094,8 +30101,8 @@
         2,
         2,
         null,
-        7,
-        4
+        null,
+        7
       ],
       "points": 64,
       "price": 3680000,
@@ -30138,8 +30145,8 @@
         2,
         3,
         10,
-        6,
-        4
+        null,
+        6
       ],
       "points": 71,
       "price": 3740000,
@@ -30161,7 +30168,7 @@
         null,
         "doubt",
         "doubt",
-        "doubt"
+        "injured"
       ],
       "points": 29,
       "price": 2790000,
@@ -30182,8 +30189,8 @@
         5,
         3,
         4,
-        6,
-        4
+        null,
+        6
       ],
       "points": 65,
       "price": 2130000,
@@ -30249,7 +30256,7 @@
         "doubt",
         8,
         null,
-        13
+        null
       ],
       "points": 95,
       "price": 4620000,
@@ -30270,8 +30277,8 @@
         2,
         null,
         null,
-        3,
-        0
+        null,
+        3
       ],
       "points": 14,
       "price": 180000,
@@ -30292,8 +30299,8 @@
         3,
         5,
         2,
-        5,
-        6
+        null,
+        5
       ],
       "points": 59,
       "price": 1760000,
@@ -30336,8 +30343,8 @@
         5,
         5,
         "injured",
-        4,
-        2
+        null,
+        4
       ],
       "points": 48,
       "price": 1010000,
@@ -30380,8 +30387,8 @@
         3,
         6,
         5,
-        3,
-        6
+        null,
+        3
       ],
       "points": 73,
       "price": 3100000,
@@ -30402,8 +30409,8 @@
         4,
         null,
         2,
-        5,
-        1
+        null,
+        5
       ],
       "points": 62,
       "price": 1670000,
@@ -30446,7 +30453,7 @@
         2,
         3,
         2,
-        2,
+        null,
         2
       ],
       "points": 85,
@@ -30579,7 +30586,7 @@
         3,
         "doubt",
         "injured",
-        "doubt"
+        "injured"
       ],
       "points": 59,
       "price": 6040000,
@@ -30600,7 +30607,7 @@
         null,
         -2,
         null,
-        2,
+        null,
         2
       ],
       "points": 9,
@@ -30621,7 +30628,7 @@
       "fitness": [
         "doubt",
         "doubt",
-        "doubt",
+        "injured",
         "injured",
         "injured"
       ],
@@ -30665,8 +30672,8 @@
       "fitness": [
         13,
         3,
-        1,
         3,
+        null,
         3
       ],
       "points": 68,
@@ -30687,8 +30694,8 @@
       "fitness": [
         8,
         2,
-        7,
         4,
+        null,
         -2
       ],
       "points": 82,
@@ -30731,8 +30738,8 @@
       "fitness": [
         7,
         5,
-        15,
         3,
+        null,
         12
       ],
       "points": 77,
@@ -30754,8 +30761,8 @@
         2,
         2,
         1,
-        2,
-        null
+        null,
+        2
       ],
       "points": 37,
       "price": 480000,
@@ -30776,8 +30783,8 @@
         5,
         4,
         3,
-        4,
-        5
+        null,
+        4
       ],
       "points": 42,
       "price": 660000,
@@ -30839,10 +30846,10 @@
       "position": 3,
       "status": "doubt",
       "fitness": [
-        "doubt",
+        "injured",
         1,
         3,
-        2,
+        null,
         2
       ],
       "points": 25,
@@ -30864,7 +30871,7 @@
         2,
         5,
         2,
-        3,
+        null,
         3
       ],
       "points": 46,
@@ -30886,8 +30893,8 @@
         11,
         5,
         3,
-        -1,
-        3
+        null,
+        -1
       ],
       "points": 77,
       "price": 2920000,
@@ -30908,8 +30915,8 @@
         null,
         4,
         -4,
-        5,
-        4
+        null,
+        5
       ],
       "points": 40,
       "price": 1010000,
@@ -30952,8 +30959,8 @@
         0,
         2,
         5,
-        "sanctioned",
-        1
+        null,
+        "sanctioned"
       ],
       "points": 50,
       "price": 1850000,
@@ -30973,7 +30980,7 @@
       "fitness": [
         6,
         3,
-        6,
+        "sanctioned",
         "sanctioned",
         4
       ],
@@ -30996,8 +31003,8 @@
         6,
         5,
         3,
-        10,
-        4
+        null,
+        10
       ],
       "points": 94,
       "price": 4640000,
@@ -31018,7 +31025,7 @@
         null,
         null,
         4,
-        2,
+        null,
         2
       ],
       "points": 44,
@@ -31062,7 +31069,7 @@
         2,
         3,
         7,
-        3,
+        null,
         3
       ],
       "points": 43,
@@ -31085,7 +31092,7 @@
         null,
         3,
         null,
-        3
+        null
       ],
       "points": 35,
       "price": 390000,
@@ -31106,8 +31113,8 @@
         3,
         1,
         2,
-        1,
-        2
+        null,
+        1
       ],
       "points": 43,
       "price": 520000,
@@ -31127,8 +31134,8 @@
       "fitness": [
         13,
         3,
-        5,
         14,
+        null,
         11
       ],
       "points": 91,
@@ -31150,8 +31157,8 @@
         5,
         2,
         8,
-        3,
-        12
+        null,
+        3
       ],
       "points": 117,
       "price": 13240000,
@@ -31172,8 +31179,8 @@
         4,
         10,
         6,
-        8,
-        11
+        null,
+        8
       ],
       "points": 105,
       "price": 7390000,
@@ -31194,8 +31201,8 @@
         5,
         4,
         1,
-        4,
-        3
+        null,
+        4
       ],
       "points": 43,
       "price": 510000,
@@ -31216,8 +31223,8 @@
         5,
         3,
         1,
-        6,
-        "sanctioned"
+        null,
+        6
       ],
       "points": 40,
       "price": 760000,
@@ -31260,8 +31267,8 @@
         7,
         9,
         null,
-        4,
-        2
+        null,
+        4
       ],
       "points": 31,
       "price": 1740000,
@@ -31282,8 +31289,8 @@
         6,
         6,
         4,
-        6,
-        0
+        null,
+        6
       ],
       "points": 74,
       "price": 2770000,
@@ -31324,7 +31331,7 @@
       "status": "ok",
       "fitness": [
         6,
-        "doubt",
+        "injured",
         4,
         7,
         11
@@ -31348,8 +31355,8 @@
         3,
         2,
         3,
-        2,
-        3
+        null,
+        2
       ],
       "points": 42,
       "price": 610000,
@@ -31414,8 +31421,8 @@
         5,
         "injured",
         -1,
-        3,
-        6
+        null,
+        3
       ],
       "points": 77,
       "price": 5090000,
@@ -31436,7 +31443,7 @@
         null,
         null,
         2,
-        2,
+        null,
         2
       ],
       "points": 38,
@@ -31458,8 +31465,8 @@
         8,
         5,
         7,
-        4,
-        "injured"
+        null,
+        4
       ],
       "points": 90,
       "price": 4590000,
@@ -31502,8 +31509,8 @@
         6,
         6,
         4,
-        6,
-        3
+        null,
+        6
       ],
       "points": 87,
       "price": 5860000,
@@ -31523,8 +31530,8 @@
       "fitness": [
         11,
         7,
-        4,
         2,
+        null,
         13
       ],
       "points": 106,
@@ -31545,8 +31552,8 @@
       "fitness": [
         3,
         2,
-        5,
         2,
+        null,
         3
       ],
       "points": 25,
@@ -31568,7 +31575,7 @@
         3,
         13,
         3,
-        6,
+        null,
         6
       ],
       "points": 76,
@@ -31590,8 +31597,8 @@
         2,
         3,
         2,
-        2,
-        3
+        null,
+        2
       ],
       "points": 84,
       "price": 3560000,
@@ -31612,8 +31619,8 @@
         2,
         3,
         4,
-        3,
-        null
+        null,
+        3
       ],
       "points": 20,
       "price": 170000,
@@ -31635,7 +31642,7 @@
         6,
         null,
         null,
-        2
+        null
       ],
       "points": 50,
       "price": 940000,
@@ -31657,7 +31664,7 @@
         "doubt",
         "injured",
         "doubt",
-        "injured"
+        "doubt"
       ],
       "points": 21,
       "price": 570000,
@@ -31677,7 +31684,7 @@
       "fitness": [
         3,
         3,
-        "doubt",
+        "injured",
         "doubt",
         "doubt"
       ],
@@ -31745,7 +31752,7 @@
         2,
         3,
         null,
-        1
+        null
       ],
       "points": 28,
       "price": 440000,
@@ -31765,9 +31772,9 @@
       "fitness": [
         null,
         "injured",
+        "injured",
         "doubt",
-        "doubt",
-        "doubt"
+        "injured"
       ],
       "points": 25,
       "price": 340000,
@@ -31788,8 +31795,8 @@
         8,
         5,
         7,
-        7,
-        5
+        null,
+        7
       ],
       "points": 94,
       "price": 5030000,
@@ -31832,8 +31839,8 @@
         3,
         null,
         1,
-        3,
-        null
+        null,
+        3
       ],
       "points": 16,
       "price": 150000,
@@ -31875,8 +31882,8 @@
       "fitness": [
         4,
         7,
-        3,
         5,
+        null,
         5
       ],
       "points": 64,
@@ -31898,7 +31905,7 @@
         3,
         2,
         1,
-        1,
+        null,
         2
       ],
       "points": 21,
@@ -31919,8 +31926,8 @@
       "fitness": [
         14,
         3,
-        4,
         3,
+        null,
         2
       ],
       "points": 86,
@@ -31942,8 +31949,8 @@
         -1,
         9,
         17,
-        3,
-        null
+        null,
+        3
       ],
       "points": 75,
       "price": 3460000,
@@ -31961,8 +31968,8 @@
       "position": 4,
       "status": "doubt",
       "fitness": [
-        "doubt",
-        "doubt",
+        "injured",
+        "injured",
         "injured",
         "injured",
         "injured"
@@ -32006,7 +32013,7 @@
       "status": "ok",
       "fitness": [
         3,
-        "doubt",
+        "injured",
         "doubt",
         "doubt",
         "doubt"
@@ -32052,8 +32059,8 @@
         2,
         5,
         17,
-        3,
-        4
+        null,
+        3
       ],
       "points": 93,
       "price": 12240000,
@@ -32073,9 +32080,9 @@
       "fitness": [
         null,
         0,
+        "injured",
         "doubt",
-        "doubt",
-        "injured"
+        "doubt"
       ],
       "points": 36,
       "price": 1300000,
@@ -32096,7 +32103,7 @@
         9,
         14,
         7,
-        2,
+        null,
         2
       ],
       "points": 83,
@@ -32140,8 +32147,8 @@
         3,
         2,
         5,
-        8,
-        1
+        null,
+        8
       ],
       "points": 76,
       "price": 3790000,
@@ -32162,8 +32169,8 @@
         null,
         2,
         3,
-        2,
-        null
+        null,
+        2
       ],
       "points": 10,
       "price": 170000,
@@ -32206,7 +32213,7 @@
         null,
         4,
         3,
-        3,
+        null,
         3
       ],
       "points": 58,
@@ -32228,7 +32235,7 @@
         0,
         0,
         null,
-        3,
+        null,
         3
       ],
       "points": 41,
@@ -32250,8 +32257,8 @@
         3,
         2,
         13,
-        12,
-        4
+        null,
+        12
       ],
       "points": 111,
       "price": 14870000,
@@ -32272,7 +32279,7 @@
         3,
         2,
         2,
-        2,
+        null,
         2
       ],
       "points": 65,
@@ -32294,8 +32301,8 @@
         1,
         5,
         2,
-        5,
-        2
+        null,
+        5
       ],
       "points": 57,
       "price": 1050000,
@@ -32338,8 +32345,8 @@
         0,
         9,
         3,
-        3,
-        -1
+        null,
+        3
       ],
       "points": 38,
       "price": 1550000,
@@ -32360,8 +32367,8 @@
         3,
         2,
         5,
-        5,
-        3
+        null,
+        5
       ],
       "points": 71,
       "price": 1780000,
@@ -32382,8 +32389,8 @@
         3,
         5,
         7,
-        2,
-        5
+        null,
+        2
       ],
       "points": 40,
       "price": 1360000,
@@ -32404,8 +32411,8 @@
         6,
         1,
         5,
-        6,
-        3
+        null,
+        6
       ],
       "points": 64,
       "price": 1880000,
@@ -32447,8 +32454,8 @@
       "fitness": [
         6,
         7,
-        3,
         8,
+        null,
         7
       ],
       "points": 72,
@@ -32492,8 +32499,8 @@
         -2,
         -2,
         9,
-        6,
-        16
+        null,
+        6
       ],
       "points": 27,
       "price": 2780000,
@@ -32514,8 +32521,8 @@
         null,
         2,
         null,
-        3,
-        null
+        null,
+        3
       ],
       "points": 36,
       "price": 520000,
@@ -32536,8 +32543,8 @@
         12,
         3,
         14,
-        3,
-        -1
+        null,
+        3
       ],
       "points": 68,
       "price": 3860000,
@@ -32558,8 +32565,8 @@
         2,
         5,
         6,
-        5,
-        9
+        null,
+        5
       ],
       "points": 56,
       "price": 2930000,
@@ -32600,8 +32607,8 @@
       "status": "doubt",
       "fitness": [
         "doubt",
-        "doubt",
-        "doubt",
+        "injured",
+        "injured",
         2,
         3
       ],
@@ -32624,8 +32631,8 @@
         null,
         null,
         "doubt",
-        "injured",
-        "doubt"
+        "doubt",
+        "injured"
       ],
       "points": 0,
       "price": 150000,
@@ -32646,8 +32653,8 @@
         2,
         3,
         11,
-        5,
-        7
+        null,
+        5
       ],
       "points": 54,
       "price": 1900000,
@@ -32713,7 +32720,7 @@
         null,
         null,
         null,
-        2
+        null
       ],
       "points": 7,
       "price": 150000,
@@ -32734,7 +32741,7 @@
         11,
         -1,
         14,
-        4,
+        null,
         4
       ],
       "points": 41,
@@ -32756,8 +32763,8 @@
         3,
         4,
         4,
-        6,
-        2
+        null,
+        6
       ],
       "points": 35,
       "price": 930000,
@@ -32799,8 +32806,8 @@
       "fitness": [
         null,
         null,
-        2,
         3,
+        null,
         null
       ],
       "points": 15,
@@ -32821,8 +32828,8 @@
       "fitness": [
         null,
         4,
-        4,
         3,
+        null,
         3
       ],
       "points": 65,
@@ -32844,8 +32851,8 @@
         5,
         4,
         1,
-        3,
-        5
+        null,
+        3
       ],
       "points": 56,
       "price": 2140000,
@@ -32866,8 +32873,8 @@
         6,
         "sanctioned",
         -1,
-        6,
-        5
+        null,
+        6
       ],
       "points": 69,
       "price": 3710000,
@@ -32888,8 +32895,8 @@
         10,
         6,
         5,
-        4,
-        17
+        null,
+        4
       ],
       "points": 95,
       "price": 7160000,
@@ -32910,7 +32917,7 @@
         1,
         2,
         3,
-        3,
+        null,
         3
       ],
       "points": 31,
@@ -32976,8 +32983,8 @@
         1,
         4,
         4,
-        2,
-        9
+        null,
+        2
       ],
       "points": 57,
       "price": 1270000,
@@ -33020,8 +33027,8 @@
         4,
         4,
         3,
-        9,
-        6
+        null,
+        9
       ],
       "points": 84,
       "price": 3470000,
@@ -33042,8 +33049,8 @@
         8,
         11,
         12,
-        3,
-        7
+        null,
+        3
       ],
       "points": 109,
       "price": 9040000,
@@ -33064,8 +33071,8 @@
         2,
         4,
         12,
-        3,
-        6
+        null,
+        3
       ],
       "points": 72,
       "price": 3400000,
@@ -33086,8 +33093,8 @@
         2,
         -2,
         null,
-        3,
-        null
+        null,
+        3
       ],
       "points": 13,
       "price": 270000,
@@ -33108,8 +33115,8 @@
         6,
         6,
         6,
-        9,
-        12
+        null,
+        9
       ],
       "points": 82,
       "price": 6570000,
@@ -33152,8 +33159,8 @@
         2,
         7,
         1,
-        4,
-        0
+        null,
+        4
       ],
       "points": 97,
       "price": 5370000,
@@ -33174,7 +33181,7 @@
         8,
         3,
         3,
-        3,
+        null,
         3
       ],
       "points": 45,
@@ -33196,8 +33203,8 @@
         10,
         4,
         null,
-        4,
-        null
+        null,
+        4
       ],
       "points": 57,
       "price": 1800000,
@@ -33218,8 +33225,8 @@
         3,
         null,
         null,
-        "injured",
-        null
+        "doubt",
+        "injured"
       ],
       "points": 22,
       "price": 150000,
@@ -33240,8 +33247,8 @@
         8,
         3,
         3,
-        5,
-        3
+        null,
+        5
       ],
       "points": 62,
       "price": 1160000,
@@ -33306,8 +33313,8 @@
         4,
         7,
         6,
-        4,
-        2
+        null,
+        4
       ],
       "points": 51,
       "price": 2620000,
@@ -33369,11 +33376,11 @@
       "position": 3,
       "status": "doubt",
       "fitness": [
+        "injured",
+        "injured",
         "doubt",
-        "injured",
-        "injured",
         null,
-        3
+        null
       ],
       "points": 52,
       "price": 1030000,
@@ -33438,8 +33445,8 @@
         2,
         null,
         null,
-        "doubt",
-        "injured"
+        null,
+        "doubt"
       ],
       "points": 23,
       "price": 500000,
@@ -33567,7 +33574,7 @@
       "position": 1,
       "status": "doubt",
       "fitness": [
-        "doubt",
+        "injured",
         "injured",
         "injured",
         "injured",
@@ -33592,8 +33599,8 @@
         3,
         4,
         2,
-        5,
-        -1
+        null,
+        5
       ],
       "points": 48,
       "price": 1070000,
@@ -33614,8 +33621,8 @@
         7,
         5,
         7,
-        7,
-        4
+        null,
+        7
       ],
       "points": 91,
       "price": 4610000,
@@ -33636,8 +33643,8 @@
         4,
         2,
         9,
-        10,
-        3
+        null,
+        10
       ],
       "points": 73,
       "price": 2320000,
@@ -33658,7 +33665,7 @@
         3,
         5,
         10,
-        2,
+        null,
         2
       ],
       "points": 38,
@@ -33746,8 +33753,8 @@
         3,
         3,
         5,
-        5,
-        3
+        null,
+        5
       ],
       "points": 32,
       "price": 2640000,
@@ -33812,8 +33819,8 @@
         0,
         5,
         6,
-        2,
-        -1
+        null,
+        2
       ],
       "points": 52,
       "price": 1200000,
@@ -33834,8 +33841,8 @@
         3,
         3,
         null,
-        "sanctioned",
-        5
+        null,
+        "sanctioned"
       ],
       "points": 58,
       "price": 1490000,
@@ -33878,8 +33885,8 @@
         4,
         2,
         9,
-        2,
-        6
+        null,
+        2
       ],
       "points": 71,
       "price": 2680000,
@@ -33922,7 +33929,7 @@
         -4,
         2,
         3,
-        5,
+        null,
         5
       ],
       "points": 29,
@@ -33944,8 +33951,8 @@
         2,
         3,
         6,
-        4,
-        3
+        null,
+        4
       ],
       "points": 43,
       "price": 1130000,
@@ -34011,7 +34018,7 @@
         2,
         1,
         null,
-        5
+        null
       ],
       "points": 48,
       "price": 1530000,
@@ -34032,8 +34039,8 @@
         2,
         4,
         4,
-        2,
-        5
+        null,
+        2
       ],
       "points": 28,
       "price": 850000,
@@ -34053,9 +34060,9 @@
       "fitness": [
         null,
         2,
-        "injured",
-        "injured",
-        "doubt"
+        "doubt",
+        "doubt",
+        "injured"
       ],
       "points": 16,
       "price": 230000,
@@ -34097,7 +34104,7 @@
       "fitness": [
         null,
         "doubt",
-        "doubt",
+        "injured",
         "injured",
         "injured"
       ],
@@ -34119,9 +34126,9 @@
       "fitness": [
         null,
         3,
-        "doubt",
         "injured",
-        "doubt"
+        "injured",
+        null
       ],
       "points": 48,
       "price": 2060000,
@@ -34186,8 +34193,8 @@
         "injured",
         1,
         10,
-        4,
-        2
+        null,
+        4
       ],
       "points": 36,
       "price": 410000,
@@ -34253,7 +34260,7 @@
         "doubt",
         "injured",
         "injured",
-        2
+        "injured"
       ],
       "points": 26,
       "price": 380000,
@@ -34295,8 +34302,8 @@
       "fitness": [
         "sanctioned",
         3,
-        3,
         1,
+        null,
         3
       ],
       "points": 45,
@@ -34362,8 +34369,8 @@
         2,
         null,
         null,
-        7,
-        "doubt"
+        null,
+        7
       ],
       "points": 49,
       "price": 1180000,
@@ -34428,8 +34435,8 @@
         4,
         7,
         6,
-        5,
-        null
+        null,
+        5
       ],
       "points": 41,
       "price": 3130000,
@@ -34450,8 +34457,8 @@
         10,
         21,
         9,
-        10,
-        2
+        null,
+        10
       ],
       "points": 82,
       "price": 4680000,
@@ -34516,8 +34523,8 @@
         2,
         null,
         null,
-        2,
-        "injured"
+        null,
+        2
       ],
       "points": 16,
       "price": 260000,
@@ -34538,8 +34545,8 @@
         null,
         null,
         null,
-        "sanctioned",
-        -3
+        null,
+        "sanctioned"
       ],
       "points": 20,
       "price": 500000,
@@ -34559,8 +34566,8 @@
       "fitness": [
         3,
         3,
-        2,
         5,
+        null,
         3
       ],
       "points": 54,
@@ -34604,8 +34611,8 @@
         "doubt",
         "injured",
         5,
-        1,
-        10
+        null,
+        1
       ],
       "points": 57,
       "price": 2630000,
@@ -34626,8 +34633,8 @@
         "doubt",
         "sanctioned",
         4,
-        3,
-        4
+        null,
+        3
       ],
       "points": 46,
       "price": 860000,
@@ -34670,8 +34677,8 @@
         3,
         null,
         null,
-        1,
-        null
+        null,
+        1
       ],
       "points": 10,
       "price": 200000,
@@ -34692,8 +34699,8 @@
         10,
         5,
         17,
-        10,
-        0
+        null,
+        10
       ],
       "points": 50,
       "price": 4170000,
@@ -34714,8 +34721,8 @@
         12,
         7,
         11,
-        3,
-        10
+        null,
+        3
       ],
       "points": 116,
       "price": 8330000,
@@ -34736,8 +34743,8 @@
         17,
         2,
         3,
-        14,
-        2
+        null,
+        14
       ],
       "points": 94,
       "price": 5520000,
@@ -34758,8 +34765,8 @@
         "doubt",
         "injured",
         "injured",
-        17,
-        5
+        "doubt",
+        17
       ],
       "points": 71,
       "price": 2290000,
@@ -34802,8 +34809,8 @@
         "injured",
         "injured",
         5,
-        3,
-        10
+        null,
+        3
       ],
       "points": 65,
       "price": 4720000,
@@ -34868,8 +34875,8 @@
         9,
         5,
         13,
-        3,
-        2
+        null,
+        3
       ],
       "points": 75,
       "price": 3080000,
@@ -34889,8 +34896,8 @@
       "fitness": [
         2,
         null,
-        null,
         1,
+        null,
         null
       ],
       "points": 29,
@@ -34912,8 +34919,8 @@
         "sanctioned",
         2,
         2,
-        3,
-        14
+        null,
+        3
       ],
       "points": 62,
       "price": 2160000,
@@ -34931,7 +34938,7 @@
       "position": 2,
       "status": "doubt",
       "fitness": [
-        "doubt",
+        "injured",
         7,
         14,
         7,
@@ -34978,8 +34985,8 @@
         null,
         1,
         2,
-        2,
-        3
+        null,
+        2
       ],
       "points": 34,
       "price": 440000,
@@ -35022,8 +35029,8 @@
         4,
         8,
         1,
-        1,
-        5
+        null,
+        1
       ],
       "points": 86,
       "price": 3010000,
@@ -35044,8 +35051,8 @@
         1,
         2,
         2,
-        3,
-        null
+        null,
+        3
       ],
       "points": 44,
       "price": 690000,
@@ -35065,7 +35072,7 @@
       "fitness": [
         null,
         null,
-        "doubt",
+        "injured",
         "doubt",
         "doubt"
       ],
@@ -35133,7 +35140,7 @@
         6,
         3,
         null,
-        "injured"
+        null
       ],
       "points": 38,
       "price": 830000,
@@ -35151,11 +35158,11 @@
       "position": 2,
       "status": "doubt",
       "fitness": [
-        "doubt",
+        "injured",
         "injured",
         2,
-        2,
-        null
+        null,
+        2
       ],
       "points": 24,
       "price": 370000,
@@ -35173,9 +35180,9 @@
       "position": 4,
       "status": "doubt",
       "fitness": [
-        "doubt",
         "injured",
-        "doubt",
+        "injured",
+        "injured",
         "doubt",
         "doubt"
       ],
@@ -35195,11 +35202,11 @@
       "position": 2,
       "status": "doubt",
       "fitness": [
-        "doubt",
+        "injured",
         null,
         1,
-        -1,
-        3
+        null,
+        -1
       ],
       "points": 23,
       "price": 300000,
@@ -35239,11 +35246,11 @@
       "position": 3,
       "status": "doubt",
       "fitness": [
-        "doubt",
         "injured",
         "injured",
-        6,
-        3
+        "injured",
+        "injured",
+        6
       ],
       "points": 45,
       "price": 400000,
@@ -35264,8 +35271,8 @@
         12,
         3,
         8,
-        2,
-        6
+        null,
+        2
       ],
       "points": 53,
       "price": 1660000,
@@ -35286,8 +35293,8 @@
         5,
         7,
         7,
-        3,
-        7
+        null,
+        3
       ],
       "points": 91,
       "price": 4370000,
@@ -35330,8 +35337,8 @@
         0,
         null,
         null,
-        1,
-        null
+        null,
+        1
       ],
       "points": 8,
       "price": 220000,
@@ -35395,8 +35402,8 @@
       "fitness": [
         2,
         null,
-        null,
         4,
+        null,
         11
       ],
       "points": 45,
@@ -35418,7 +35425,7 @@
         null,
         null,
         "injured",
-        "doubt",
+        null,
         null
       ],
       "points": -1,
@@ -35440,8 +35447,8 @@
         6,
         8,
         5,
-        2,
-        6
+        null,
+        2
       ],
       "points": 67,
       "price": 2640000,
@@ -35463,7 +35470,7 @@
         -1,
         2,
         null,
-        1
+        null
       ],
       "points": 12,
       "price": 290000,
@@ -35481,11 +35488,11 @@
       "position": 2,
       "status": "doubt",
       "fitness": [
-        "doubt",
-        "doubt",
         "injured",
         "injured",
-        3
+        "injured",
+        "injured",
+        "injured"
       ],
       "points": 34,
       "price": 430000,
@@ -35528,8 +35535,8 @@
         8,
         6,
         14,
-        4,
-        6
+        null,
+        4
       ],
       "points": 86,
       "price": 4220000,
@@ -35572,7 +35579,7 @@
         null,
         2,
         1,
-        5,
+        null,
         5
       ],
       "points": 44,
@@ -35616,8 +35623,8 @@
         3,
         2,
         3,
-        9,
-        3
+        null,
+        9
       ],
       "points": 39,
       "price": 460000,
@@ -35639,7 +35646,7 @@
         2,
         3,
         null,
-        3
+        null
       ],
       "points": 38,
       "price": 600000,
@@ -35682,8 +35689,8 @@
         7,
         4,
         2,
-        2,
-        4
+        null,
+        2
       ],
       "points": 60,
       "price": 2000000,
@@ -35704,8 +35711,8 @@
         "sanctioned",
         4,
         4,
-        -3,
-        7
+        null,
+        -3
       ],
       "points": 39,
       "price": 1110000,
@@ -35726,8 +35733,8 @@
         null,
         null,
         2,
-        2,
-        7
+        null,
+        2
       ],
       "points": 46,
       "price": 1220000,
@@ -35747,7 +35754,7 @@
       "fitness": [
         3,
         3,
-        7,
+        null,
         null,
         2
       ],
@@ -35770,8 +35777,8 @@
         null,
         null,
         null,
-        2,
-        "doubt"
+        null,
+        2
       ],
       "points": 9,
       "price": 270000,
@@ -35790,10 +35797,10 @@
       "status": "doubt",
       "fitness": [
         "doubt",
+        "injured",
         "doubt",
         "doubt",
-        3,
-        1
+        3
       ],
       "points": 60,
       "price": 2330000,
@@ -35814,8 +35821,8 @@
         3,
         6,
         12,
-        "sanctioned",
-        4
+        null,
+        "sanctioned"
       ],
       "points": 47,
       "price": 1460000,
@@ -35834,10 +35841,10 @@
       "status": "ok",
       "fitness": [
         null,
-        "doubt",
+        null,
         3,
-        1,
-        9
+        null,
+        1
       ],
       "points": 28,
       "price": 1010000,
@@ -35858,8 +35865,8 @@
         3,
         2,
         3,
-        5,
-        0
+        null,
+        5
       ],
       "points": 22,
       "price": 190000,
@@ -35880,8 +35887,8 @@
         17,
         3,
         13,
-        16,
-        1
+        null,
+        16
       ],
       "points": 109,
       "price": 8470000,
@@ -35968,7 +35975,7 @@
         3,
         6,
         5,
-        2,
+        null,
         2
       ],
       "points": 45,
@@ -35990,8 +35997,8 @@
         null,
         2,
         null,
-        1,
-        null
+        null,
+        1
       ],
       "points": 31,
       "price": 220000,
@@ -36012,8 +36019,8 @@
         3,
         3,
         5,
-        3,
-        4
+        null,
+        3
       ],
       "points": 57,
       "price": 1180000,
@@ -36078,8 +36085,8 @@
         2,
         5,
         2,
-        1,
-        -1
+        null,
+        1
       ],
       "points": 67,
       "price": 2480000,
@@ -36100,8 +36107,8 @@
         1,
         "sanctioned",
         -1,
-        5,
-        "doubt"
+        null,
+        5
       ],
       "points": 33,
       "price": 610000,
@@ -36122,8 +36129,8 @@
         7,
         2,
         2,
-        7,
-        3
+        null,
+        7
       ],
       "points": 39,
       "price": 1370000,
@@ -36144,8 +36151,8 @@
         3,
         5,
         3,
-        5,
-        3
+        null,
+        5
       ],
       "points": 38,
       "price": 460000,
@@ -36166,7 +36173,7 @@
         null,
         null,
         3,
-        3,
+        null,
         3
       ],
       "points": 58,
@@ -36188,8 +36195,8 @@
         8,
         7,
         9,
-        14,
-        13
+        null,
+        14
       ],
       "points": 98,
       "price": 5730000,
@@ -36210,8 +36217,8 @@
         4,
         8,
         5,
-        3,
-        2
+        null,
+        3
       ],
       "points": 73,
       "price": 3210000,
@@ -36229,7 +36236,7 @@
       "position": 4,
       "status": "doubt",
       "fitness": [
-        "doubt",
+        "injured",
         "injured",
         "injured",
         "injured",
@@ -36276,8 +36283,8 @@
         2,
         6,
         1,
-        11,
-        3
+        null,
+        11
       ],
       "points": 57,
       "price": 1740000,
@@ -36318,7 +36325,7 @@
       "status": "ok",
       "fitness": [
         5,
-        "doubt",
+        "injured",
         "injured",
         "injured",
         "injured"
@@ -36342,8 +36349,8 @@
         2,
         7,
         4,
-        1,
-        8
+        null,
+        1
       ],
       "points": 52,
       "price": 2910000,
@@ -36364,8 +36371,8 @@
         null,
         null,
         2,
-        1,
-        null
+        null,
+        1
       ],
       "points": 5,
       "price": 360000,
@@ -36386,8 +36393,8 @@
         3,
         12,
         3,
-        6,
-        3
+        null,
+        6
       ],
       "points": 89,
       "price": 3860000,
@@ -36405,10 +36412,10 @@
       "position": 3,
       "status": "doubt",
       "fitness": [
-        "doubt",
         "injured",
         "injured",
-        null,
+        "injured",
+        "injured",
         null
       ],
       "points": 0,
@@ -36430,8 +36437,8 @@
         4,
         4,
         16,
-        1,
-        2
+        null,
+        1
       ],
       "points": 70,
       "price": 1920000,
@@ -36474,8 +36481,8 @@
         5,
         7,
         6,
-        0,
-        2
+        null,
+        0
       ],
       "points": 57,
       "price": 2110000,
@@ -36496,8 +36503,8 @@
         3,
         3,
         4,
-        2,
-        4
+        null,
+        2
       ],
       "points": 89,
       "price": 5400000,
@@ -36518,8 +36525,8 @@
         4,
         2,
         3,
-        2,
-        null
+        null,
+        2
       ],
       "points": 44,
       "price": 580000,
@@ -36540,8 +36547,8 @@
         4,
         7,
         8,
-        2,
-        null
+        null,
+        2
       ],
       "points": 41,
       "price": 1500000,
@@ -36585,7 +36592,7 @@
         0,
         0,
         null,
-        2
+        null
       ],
       "points": 22,
       "price": 300000,
@@ -36606,8 +36613,8 @@
         1,
         3,
         2,
-        1,
-        2
+        null,
+        1
       ],
       "points": 67,
       "price": 4540000,
@@ -36629,7 +36636,7 @@
         null,
         null,
         null,
-        2
+        null
       ],
       "points": 24,
       "price": 590000,
@@ -36671,7 +36678,7 @@
       "fitness": [
         10,
         null,
-        "doubt",
+        "injured",
         "injured",
         2
       ],
@@ -36716,8 +36723,8 @@
         5,
         2,
         null,
-        4,
-        3
+        null,
+        4
       ],
       "points": 40,
       "price": 310000,
@@ -36804,8 +36811,8 @@
         0,
         2,
         2,
-        0,
-        null
+        null,
+        0
       ],
       "points": 20,
       "price": 530000,
@@ -36827,7 +36834,7 @@
         null,
         null,
         null,
-        1
+        null
       ],
       "points": -1,
       "price": 180000,
@@ -36848,8 +36855,8 @@
         3,
         -2,
         -2,
-        3,
-        1
+        null,
+        3
       ],
       "points": 53,
       "price": 1610000,
@@ -37090,8 +37097,8 @@
         -2,
         7,
         3,
-        4,
-        2
+        null,
+        4
       ],
       "points": 48,
       "price": 1370000,
@@ -37113,7 +37120,7 @@
         3,
         null,
         null,
-        1
+        null
       ],
       "points": 14,
       "price": 440000,
@@ -37134,8 +37141,8 @@
         3,
         4,
         2,
-        0,
-        null
+        null,
+        0
       ],
       "points": 40,
       "price": 670000,
@@ -37156,8 +37163,8 @@
         null,
         null,
         0,
-        3,
-        1
+        null,
+        3
       ],
       "points": 32,
       "price": 360000,
@@ -37176,10 +37183,10 @@
       "status": "ok",
       "fitness": [
         4,
-        "doubt",
+        "injured",
         -3,
-        5,
-        6
+        null,
+        5
       ],
       "points": 12,
       "price": 700000,
@@ -37200,8 +37207,8 @@
         "injured",
         1,
         2,
-        -1,
-        3
+        null,
+        -1
       ],
       "points": 48,
       "price": 1060000,
@@ -37222,8 +37229,8 @@
         2,
         2,
         0,
-        1,
-        3
+        null,
+        1
       ],
       "points": 34,
       "price": 600000,
@@ -37244,8 +37251,8 @@
         1,
         3,
         5,
-        2,
-        3
+        null,
+        2
       ],
       "points": 31,
       "price": 1120000,
@@ -37288,8 +37295,8 @@
         null,
         null,
         null,
-        2,
-        null
+        null,
+        2
       ],
       "points": 2,
       "price": 150000,
@@ -37310,8 +37317,8 @@
         3,
         3,
         null,
-        1,
-        3
+        null,
+        1
       ],
       "points": 37,
       "price": 370000,
@@ -37331,8 +37338,8 @@
       "fitness": [
         5,
         "sanctioned",
-        13,
         6,
+        null,
         6
       ],
       "points": 66,
@@ -37439,11 +37446,11 @@
       "position": 3,
       "status": "doubt",
       "fitness": [
-        "doubt",
         "injured",
+        null,
         1,
-        4,
-        -2
+        null,
+        4
       ],
       "points": 40,
       "price": 680000,
@@ -37486,8 +37493,8 @@
         null,
         1,
         null,
-        5,
-        null
+        null,
+        5
       ],
       "points": 36,
       "price": 410000,
@@ -37553,7 +37560,7 @@
         null,
         2,
         null,
-        2
+        null
       ],
       "points": 52,
       "price": 1170000,
@@ -37575,7 +37582,7 @@
         -1,
         "injured",
         "injured",
-        "doubt"
+        "injured"
       ],
       "points": 6,
       "price": 180000,
@@ -37595,8 +37602,8 @@
       "fitness": [
         3,
         5,
-        3,
         2,
+        null,
         3
       ],
       "points": 52,
@@ -37728,8 +37735,8 @@
         2,
         2,
         4,
-        6,
-        4
+        null,
+        6
       ],
       "points": 26,
       "price": 760000,
@@ -37751,7 +37758,7 @@
         null,
         null,
         null,
-        "injured"
+        null
       ],
       "points": 0,
       "price": 150000,
@@ -37838,7 +37845,7 @@
         4,
         6,
         1,
-        5,
+        null,
         5
       ],
       "points": 43,
@@ -37859,9 +37866,9 @@
       "fitness": [
         null,
         null,
-        "doubt",
         null,
-        1
+        null,
+        null
       ],
       "points": 9,
       "price": 150000,
@@ -37879,11 +37886,11 @@
       "position": 2,
       "status": "doubt",
       "fitness": [
+        null,
         "doubt",
+        "injured",
         "doubt",
-        "doubt",
-        "doubt",
-        "doubt"
+        "injured"
       ],
       "points": 17,
       "price": 340000,
@@ -37905,7 +37912,7 @@
         "injured",
         "injured",
         null,
-        2
+        null
       ],
       "points": 18,
       "price": 340000,
@@ -37927,7 +37934,7 @@
         "injured",
         3,
         null,
-        3
+        null
       ],
       "points": 20,
       "price": 250000,
@@ -37948,8 +37955,8 @@
         3,
         6,
         8,
-        3,
-        2
+        null,
+        3
       ],
       "points": 70,
       "price": 3250000,
@@ -37993,7 +38000,7 @@
         null,
         null,
         null,
-        2
+        null
       ],
       "points": 18,
       "price": 370000,
@@ -38080,8 +38087,8 @@
         3,
         12,
         0,
-        11,
-        17
+        "doubt",
+        11
       ],
       "points": 132,
       "price": 13750000,
@@ -38124,8 +38131,8 @@
         3,
         3,
         1,
-        2,
-        -1
+        null,
+        2
       ],
       "points": 36,
       "price": 420000,
@@ -38146,8 +38153,8 @@
         -1,
         2,
         9,
-        -1,
-        1
+        null,
+        -1
       ],
       "points": 38,
       "price": 1510000,
@@ -38191,7 +38198,7 @@
         "injured",
         "injured",
         "injured",
-        null
+        "injured"
       ],
       "points": 24,
       "price": 630000,
@@ -38213,7 +38220,7 @@
         2,
         3,
         null,
-        0
+        null
       ],
       "points": 22,
       "price": 230000,
@@ -38234,8 +38241,8 @@
         2,
         3,
         2,
-        2,
-        4
+        null,
+        2
       ],
       "points": 38,
       "price": 700000,
@@ -38255,7 +38262,7 @@
       "fitness": [
         null,
         null,
-        4,
+        null,
         null,
         2
       ],
@@ -38277,8 +38284,8 @@
       "fitness": [
         3,
         2,
-        3,
         6,
+        null,
         5
       ],
       "points": 49,
@@ -38344,8 +38351,8 @@
         0,
         0,
         6,
-        6,
-        8
+        null,
+        6
       ],
       "points": 45,
       "price": 2150000,
@@ -38388,8 +38395,8 @@
         3,
         3,
         1,
-        3,
-        1
+        null,
+        3
       ],
       "points": 37,
       "price": 750000,
@@ -38410,8 +38417,8 @@
         10,
         2,
         4,
-        10,
-        3
+        null,
+        10
       ],
       "points": 74,
       "price": 5410000,
@@ -38454,8 +38461,8 @@
         null,
         3,
         5,
-        1,
-        2
+        null,
+        1
       ],
       "points": 39,
       "price": 1020000,
@@ -38475,8 +38482,8 @@
       "fitness": [
         2,
         1,
-        2,
-        "doubt",
+        null,
+        null,
         null
       ],
       "points": 32,
@@ -38498,8 +38505,8 @@
         2,
         4,
         -2,
-        1,
-        16
+        null,
+        1
       ],
       "points": 60,
       "price": 2460000,
@@ -38517,11 +38524,11 @@
       "position": 2,
       "status": "doubt",
       "fitness": [
-        "doubt",
         "injured",
+        "doubt",
         1,
-        2,
-        null
+        null,
+        2
       ],
       "points": 22,
       "price": 320000,
@@ -38542,8 +38549,8 @@
         2,
         21,
         2,
-        "injured",
-        2
+        "doubt",
+        "injured"
       ],
       "points": 46,
       "price": 1680000,
@@ -38564,8 +38571,8 @@
         0,
         2,
         8,
-        9,
-        null
+        null,
+        9
       ],
       "points": 25,
       "price": 590000,
@@ -38586,8 +38593,8 @@
         8,
         3,
         11,
-        11,
-        3
+        null,
+        11
       ],
       "points": 90,
       "price": 6870000,
@@ -38629,8 +38636,8 @@
       "fitness": [
         4,
         7,
-        -1,
         4,
+        null,
         7
       ],
       "points": 54,
@@ -38652,8 +38659,8 @@
         2,
         3,
         4,
-        3,
-        6
+        null,
+        3
       ],
       "points": 28,
       "price": 2020000,
@@ -38699,7 +38706,7 @@
         2,
         null,
         null,
-        1
+        null
       ],
       "points": 8,
       "price": 280000,
@@ -38771,11 +38778,11 @@
       "position": 2,
       "status": "doubt",
       "fitness": [
-        "doubt",
-        "doubt",
+        null,
         "doubt",
         null,
-        3
+        null,
+        null
       ],
       "points": 6,
       "price": 290000,
@@ -38790,11 +38797,11 @@
       "position": 4,
       "status": "doubt",
       "fitness": [
-        "doubt",
+        "injured",
         "injured",
         1,
-        2,
-        0
+        null,
+        2
       ],
       "points": 42,
       "price": 890000,
@@ -38812,7 +38819,7 @@
         5,
         5,
         4,
-        5,
+        null,
         5
       ],
       "points": 50,
@@ -38848,9 +38855,9 @@
       "status": "ok",
       "fitness": [
         3,
-        "doubt",
         "injured",
-        "doubt",
+        "injured",
+        "injured",
         "injured"
       ],
       "points": 14,
@@ -38870,7 +38877,7 @@
         "injured",
         "injured",
         "injured",
-        3
+        "injured"
       ],
       "points": 37,
       "price": 560000,
@@ -38926,8 +38933,8 @@
         4,
         4,
         3,
-        4,
-        11
+        null,
+        4
       ],
       "points": 57,
       "price": 1240000,
@@ -38983,8 +38990,8 @@
         3,
         3,
         3,
-        5,
-        3
+        "doubt",
+        5
       ],
       "points": 23,
       "price": 520000,
@@ -39002,8 +39009,8 @@
         6,
         2,
         3,
-        2,
-        4
+        null,
+        2
       ],
       "points": 57,
       "price": 1170000,
@@ -39059,7 +39066,7 @@
         6,
         3,
         1,
-        4,
+        null,
         4
       ],
       "points": 44,
@@ -39078,8 +39085,8 @@
         "doubt",
         "injured",
         "injured",
-        "injured",
-        "doubt"
+        "doubt",
+        "injured"
       ],
       "points": 19,
       "price": 1200000,
@@ -39096,8 +39103,8 @@
       "fitness": [
         5,
         3,
-        null,
         2,
+        null,
         1
       ],
       "points": 43,
@@ -39116,8 +39123,8 @@
         2,
         null,
         2,
-        1,
-        null
+        null,
+        1
       ],
       "points": 13,
       "price": 150000,
@@ -39154,8 +39161,8 @@
         6,
         -2,
         4,
-        5,
-        4
+        null,
+        5
       ],
       "points": 23,
       "price": 720000,
@@ -39172,7 +39179,7 @@
       "fitness": [
         "injured",
         null,
-        2,
+        null,
         null,
         null
       ],
@@ -39193,7 +39200,7 @@
         3,
         4,
         null,
-        "doubt"
+        null
       ],
       "points": 13,
       "price": 180000,
@@ -39211,8 +39218,8 @@
         null,
         -5,
         1,
-        10,
-        1
+        null,
+        10
       ],
       "points": 27,
       "price": 680000,
@@ -39230,8 +39237,8 @@
         0,
         0,
         2,
-        3,
-        null
+        null,
+        3
       ],
       "points": 22,
       "price": 460000,
@@ -39269,7 +39276,7 @@
         "sanctioned",
         1,
         -2,
-        "injured"
+        null
       ],
       "points": 27,
       "price": 580000,
@@ -39324,8 +39331,8 @@
       "fitness": [
         6,
         2,
-        5,
         2,
+        null,
         null
       ],
       "points": 34,
@@ -39344,8 +39351,8 @@
         4,
         1,
         4,
-        3,
-        5
+        null,
+        3
       ],
       "points": 51,
       "price": 1130000,
@@ -39364,7 +39371,7 @@
         null,
         3,
         null,
-        3
+        null
       ],
       "points": 28,
       "price": 610000,
@@ -39383,7 +39390,7 @@
         null,
         0,
         null,
-        2
+        null
       ],
       "points": 23,
       "price": 470000,
@@ -39438,9 +39445,9 @@
       "fitness": [
         6,
         "doubt",
-        "doubt",
-        "sanctioned",
-        -4
+        null,
+        null,
+        "sanctioned"
       ],
       "points": 24,
       "price": 640000,
@@ -39459,7 +39466,7 @@
         3,
         3,
         null,
-        5
+        null
       ],
       "points": 30,
       "price": 690000,
@@ -39516,7 +39523,7 @@
         null,
         null,
         null,
-        3
+        null
       ],
       "points": 23,
       "price": 560000,
@@ -39552,9 +39559,9 @@
       "fitness": [
         8,
         3,
-        "doubt",
-        4,
-        5
+        null,
+        null,
+        4
       ],
       "points": 45,
       "price": 1020000,
@@ -39591,7 +39598,7 @@
         3,
         1,
         3,
-        3,
+        null,
         3
       ],
       "points": 49,
@@ -39648,7 +39655,7 @@
         null,
         null,
         2,
-        3,
+        null,
         3
       ],
       "points": 22,
@@ -39668,7 +39675,7 @@
         null,
         null,
         null,
-        "doubt"
+        null
       ],
       "points": 13,
       "price": 300000,
@@ -39686,8 +39693,8 @@
         null,
         2,
         null,
-        4,
-        2
+        null,
+        4
       ],
       "points": 30,
       "price": 520000,
@@ -39705,8 +39712,8 @@
         "injured",
         "injured",
         "injured",
-        "doubt",
-        null
+        "injured",
+        "injured"
       ],
       "points": 10,
       "price": 1110000,
@@ -39781,8 +39788,8 @@
         2,
         null,
         null,
-        3,
-        0
+        null,
+        3
       ],
       "points": 14,
       "price": 180000,
@@ -39819,8 +39826,8 @@
         5,
         5,
         "injured",
-        4,
-        2
+        null,
+        4
       ],
       "points": 48,
       "price": 1010000,
@@ -39857,7 +39864,7 @@
         0,
         1,
         0,
-        0,
+        null,
         0
       ],
       "points": 14,
@@ -39915,7 +39922,7 @@
         null,
         null,
         null,
-        4
+        null
       ],
       "points": 13,
       "price": 280000,
@@ -39971,7 +39978,7 @@
         null,
         -2,
         null,
-        2,
+        null,
         2
       ],
       "points": 9,
@@ -39989,7 +39996,7 @@
       "fitness": [
         "doubt",
         "doubt",
-        "doubt",
+        "injured",
         "injured",
         "injured"
       ],
@@ -40028,8 +40035,8 @@
         2,
         2,
         1,
-        2,
-        null
+        null,
+        2
       ],
       "points": 37,
       "price": 480000,
@@ -40047,8 +40054,8 @@
         5,
         4,
         3,
-        4,
-        5
+        null,
+        4
       ],
       "points": 42,
       "price": 660000,
@@ -40101,10 +40108,10 @@
       "position": 3,
       "status": "doubt",
       "fitness": [
-        "doubt",
+        "injured",
         1,
         3,
-        2,
+        null,
         2
       ],
       "points": 25,
@@ -40123,7 +40130,7 @@
         2,
         5,
         2,
-        3,
+        null,
         3
       ],
       "points": 46,
@@ -40142,8 +40149,8 @@
         null,
         4,
         -4,
-        5,
-        4
+        null,
+        5
       ],
       "points": 40,
       "price": 1010000,
@@ -40161,7 +40168,7 @@
         null,
         null,
         4,
-        2,
+        null,
         2
       ],
       "points": 44,
@@ -40177,7 +40184,7 @@
       "position": 4,
       "status": "doubt",
       "fitness": [
-        "doubt",
+        "injured",
         "injured",
         "injured",
         "injured",
@@ -40200,7 +40207,7 @@
         null,
         3,
         null,
-        3
+        null
       ],
       "points": 35,
       "price": 390000,
@@ -40218,8 +40225,8 @@
         3,
         1,
         2,
-        1,
-        2
+        null,
+        1
       ],
       "points": 43,
       "price": 520000,
@@ -40237,8 +40244,8 @@
         5,
         4,
         1,
-        4,
-        3
+        null,
+        4
       ],
       "points": 43,
       "price": 510000,
@@ -40256,8 +40263,8 @@
         5,
         3,
         1,
-        6,
-        "sanctioned"
+        null,
+        6
       ],
       "points": 40,
       "price": 760000,
@@ -40275,8 +40282,8 @@
         3,
         2,
         3,
-        2,
-        3
+        null,
+        2
       ],
       "points": 42,
       "price": 610000,
@@ -40294,8 +40301,8 @@
         3,
         0,
         0,
-        1,
-        0
+        null,
+        1
       ],
       "points": 16,
       "price": 450000,
@@ -40313,8 +40320,8 @@
         0,
         0,
         3,
-        1,
-        3
+        null,
+        1
       ],
       "points": 11,
       "price": 450000,
@@ -40329,7 +40336,11 @@
       "position": 5,
       "status": "ok",
       "fitness": [
-        0
+        0,
+        null,
+        null,
+        null,
+        null
       ],
       "points": 0,
       "price": 190000,
@@ -40343,7 +40354,13 @@
       "teamID": 75,
       "position": 5,
       "status": "ok",
-      "fitness": [],
+      "fitness": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
       "points": 0,
       "price": 210000,
       "priceIncrement": 0,
@@ -40360,7 +40377,7 @@
         null,
         null,
         2,
-        2,
+        null,
         2
       ],
       "points": 38,
@@ -40380,7 +40397,7 @@
         0,
         null,
         null,
-        2
+        null
       ],
       "points": 18,
       "price": 920000,
@@ -40397,8 +40414,8 @@
       "fitness": [
         3,
         2,
-        5,
         2,
+        null,
         3
       ],
       "points": 25,
@@ -40416,7 +40433,7 @@
       "fitness": [
         null,
         null,
-        1,
+        null,
         null,
         null
       ],
@@ -40436,8 +40453,8 @@
         3,
         1,
         3,
-        3,
-        1
+        null,
+        3
       ],
       "points": 29,
       "price": 1050000,
@@ -40455,8 +40472,8 @@
         2,
         3,
         4,
-        3,
-        null
+        null,
+        3
       ],
       "points": 20,
       "price": 170000,
@@ -40475,7 +40492,7 @@
         6,
         null,
         null,
-        2
+        null
       ],
       "points": 50,
       "price": 940000,
@@ -40494,7 +40511,7 @@
         "doubt",
         "injured",
         "doubt",
-        "injured"
+        "doubt"
       ],
       "points": 21,
       "price": 570000,
@@ -40551,7 +40568,7 @@
         2,
         3,
         null,
-        1
+        null
       ],
       "points": 28,
       "price": 440000,
@@ -40568,9 +40585,9 @@
       "fitness": [
         null,
         "injured",
+        "injured",
         "doubt",
-        "doubt",
-        "doubt"
+        "injured"
       ],
       "points": 25,
       "price": 340000,
@@ -40607,8 +40624,8 @@
         3,
         null,
         1,
-        3,
-        null
+        null,
+        3
       ],
       "points": 16,
       "price": 150000,
@@ -40645,7 +40662,7 @@
         3,
         2,
         1,
-        1,
+        null,
         2
       ],
       "points": 21,
@@ -40661,8 +40678,8 @@
       "position": 4,
       "status": "doubt",
       "fitness": [
-        "doubt",
-        "doubt",
+        "injured",
+        "injured",
         "injured",
         "injured",
         "injured"
@@ -40681,7 +40698,7 @@
       "status": "ok",
       "fitness": [
         3,
-        "doubt",
+        "injured",
         "doubt",
         "doubt",
         "doubt"
@@ -40701,7 +40718,7 @@
       "fitness": [
         null,
         null,
-        3,
+        null,
         null,
         null
       ],
@@ -40740,7 +40757,7 @@
         3,
         1,
         1,
-        3,
+        null,
         3
       ],
       "points": 24,
@@ -40758,9 +40775,9 @@
       "fitness": [
         null,
         0,
+        "injured",
         "doubt",
-        "doubt",
-        "injured"
+        "doubt"
       ],
       "points": 36,
       "price": 1300000,
@@ -40797,8 +40814,8 @@
         null,
         2,
         3,
-        2,
-        null
+        null,
+        2
       ],
       "points": 10,
       "price": 170000,
@@ -40835,7 +40852,7 @@
         null,
         4,
         3,
-        3,
+        null,
         3
       ],
       "points": 58,
@@ -40854,7 +40871,7 @@
         0,
         0,
         null,
-        3,
+        null,
         3
       ],
       "points": 41,
@@ -40873,8 +40890,8 @@
         1,
         5,
         2,
-        5,
-        2
+        null,
+        5
       ],
       "points": 57,
       "price": 1050000,
@@ -40892,8 +40909,8 @@
         0,
         1,
         3,
-        1,
-        3
+        null,
+        1
       ],
       "points": 13,
       "price": 490000,
@@ -40911,8 +40928,8 @@
         3,
         5,
         7,
-        2,
-        5
+        null,
+        2
       ],
       "points": 40,
       "price": 1360000,
@@ -40949,8 +40966,8 @@
         null,
         2,
         null,
-        3,
-        null
+        null,
+        3
       ],
       "points": 36,
       "price": 520000,
@@ -40985,8 +41002,8 @@
       "status": "doubt",
       "fitness": [
         "doubt",
-        "doubt",
-        "doubt",
+        "injured",
+        "injured",
         2,
         3
       ],
@@ -41006,8 +41023,8 @@
         3,
         3,
         3,
-        3,
-        0
+        null,
+        3
       ],
       "points": 27,
       "price": 1290000,
@@ -41025,8 +41042,8 @@
         null,
         null,
         "doubt",
-        "injured",
-        "doubt"
+        "doubt",
+        "injured"
       ],
       "points": 0,
       "price": 150000,
@@ -41064,7 +41081,7 @@
         null,
         null,
         null,
-        2
+        null
       ],
       "points": 7,
       "price": 150000,
@@ -41082,8 +41099,8 @@
         3,
         4,
         4,
-        6,
-        2
+        null,
+        6
       ],
       "points": 35,
       "price": 930000,
@@ -41138,8 +41155,8 @@
       "fitness": [
         null,
         null,
-        2,
         3,
+        null,
         null
       ],
       "points": 15,
@@ -41158,7 +41175,7 @@
         1,
         2,
         3,
-        3,
+        null,
         3
       ],
       "points": 31,
@@ -41196,8 +41213,8 @@
         1,
         4,
         4,
-        2,
-        9
+        null,
+        2
       ],
       "points": 57,
       "price": 1270000,
@@ -41234,8 +41251,8 @@
         2,
         -2,
         null,
-        3,
-        null
+        null,
+        3
       ],
       "points": 13,
       "price": 270000,
@@ -41252,7 +41269,7 @@
       "fitness": [
         3,
         null,
-        3,
+        null,
         null,
         null
       ],
@@ -41272,7 +41289,7 @@
         8,
         3,
         3,
-        3,
+        null,
         3
       ],
       "points": 45,
@@ -41291,8 +41308,8 @@
         null,
         3,
         null,
-        "doubt",
-        null
+        null,
+        "doubt"
       ],
       "points": 10,
       "price": 300000,
@@ -41310,8 +41327,8 @@
         3,
         null,
         null,
-        "injured",
-        null
+        "doubt",
+        "injured"
       ],
       "points": 22,
       "price": 150000,
@@ -41329,8 +41346,8 @@
         8,
         3,
         3,
-        5,
-        3
+        null,
+        5
       ],
       "points": 62,
       "price": 1160000,
@@ -41383,11 +41400,11 @@
       "position": 3,
       "status": "doubt",
       "fitness": [
+        "injured",
+        "injured",
         "doubt",
-        "injured",
-        "injured",
         null,
-        3
+        null
       ],
       "points": 52,
       "price": 1030000,
@@ -41443,8 +41460,8 @@
         2,
         null,
         null,
-        "doubt",
-        "injured"
+        null,
+        "doubt"
       ],
       "points": 23,
       "price": 500000,
@@ -41461,9 +41478,9 @@
       "fitness": [
         null,
         3,
-        "doubt",
         "injured",
-        null
+        "injured",
+        "injured"
       ],
       "points": 31,
       "price": 640000,
@@ -41538,8 +41555,8 @@
         2,
         5,
         5,
-        3,
-        null
+        null,
+        3
       ],
       "points": 44,
       "price": 1470000,
@@ -41573,7 +41590,7 @@
       "position": 1,
       "status": "doubt",
       "fitness": [
-        "doubt",
+        "injured",
         "injured",
         "injured",
         "injured",
@@ -41595,8 +41612,8 @@
         3,
         4,
         2,
-        5,
-        -1
+        null,
+        5
       ],
       "points": 48,
       "price": 1070000,
@@ -41614,7 +41631,7 @@
         3,
         5,
         10,
-        2,
+        null,
         2
       ],
       "points": 38,
@@ -41690,8 +41707,8 @@
         0,
         5,
         6,
-        2,
-        -1
+        null,
+        2
       ],
       "points": 52,
       "price": 1200000,
@@ -41709,8 +41726,8 @@
         3,
         3,
         null,
-        "sanctioned",
-        5
+        null,
+        "sanctioned"
       ],
       "points": 58,
       "price": 1490000,
@@ -41766,7 +41783,7 @@
         -4,
         2,
         3,
-        5,
+        null,
         5
       ],
       "points": 29,
@@ -41785,8 +41802,8 @@
         2,
         3,
         6,
-        4,
-        3
+        null,
+        4
       ],
       "points": 43,
       "price": 1130000,
@@ -41842,8 +41859,8 @@
         2,
         4,
         4,
-        2,
-        5
+        null,
+        2
       ],
       "points": 28,
       "price": 850000,
@@ -41860,9 +41877,9 @@
       "fitness": [
         null,
         2,
-        "injured",
-        "injured",
-        "doubt"
+        "doubt",
+        "doubt",
+        "injured"
       ],
       "points": 16,
       "price": 230000,
@@ -41879,7 +41896,7 @@
       "fitness": [
         null,
         "doubt",
-        "doubt",
+        "injured",
         "injured",
         "injured"
       ],
@@ -41918,8 +41935,8 @@
         "injured",
         1,
         10,
-        4,
-        2
+        null,
+        4
       ],
       "points": 36,
       "price": 410000,
@@ -41976,7 +41993,7 @@
         "doubt",
         "injured",
         "injured",
-        2
+        "injured"
       ],
       "points": 26,
       "price": 380000,
@@ -41993,8 +42010,8 @@
       "fitness": [
         "sanctioned",
         3,
-        3,
         1,
+        null,
         3
       ],
       "points": 45,
@@ -42013,8 +42030,8 @@
         2,
         null,
         null,
-        7,
-        "doubt"
+        null,
+        7
       ],
       "points": 49,
       "price": 1180000,
@@ -42089,8 +42106,8 @@
         2,
         null,
         null,
-        2,
-        "injured"
+        null,
+        2
       ],
       "points": 16,
       "price": 260000,
@@ -42108,8 +42125,8 @@
         null,
         null,
         null,
-        "sanctioned",
-        -3
+        null,
+        "sanctioned"
       ],
       "points": 20,
       "price": 500000,
@@ -42165,8 +42182,8 @@
         "doubt",
         "sanctioned",
         4,
-        3,
-        4
+        null,
+        3
       ],
       "points": 46,
       "price": 860000,
@@ -42203,8 +42220,8 @@
         3,
         null,
         null,
-        1,
-        null
+        null,
+        1
       ],
       "points": 10,
       "price": 200000,
@@ -42297,8 +42314,8 @@
       "fitness": [
         2,
         null,
-        null,
         1,
+        null,
         null
       ],
       "points": 29,
@@ -42336,8 +42353,8 @@
         null,
         1,
         2,
-        2,
-        3
+        null,
+        2
       ],
       "points": 34,
       "price": 440000,
@@ -42374,8 +42391,8 @@
         1,
         2,
         2,
-        3,
-        null
+        null,
+        3
       ],
       "points": 44,
       "price": 690000,
@@ -42392,7 +42409,7 @@
       "fitness": [
         null,
         null,
-        "doubt",
+        "injured",
         "doubt",
         "doubt"
       ],
@@ -42451,7 +42468,7 @@
         6,
         3,
         null,
-        "injured"
+        null
       ],
       "points": 38,
       "price": 830000,
@@ -42466,11 +42483,11 @@
       "position": 2,
       "status": "doubt",
       "fitness": [
-        "doubt",
+        "injured",
         "injured",
         2,
-        2,
-        null
+        null,
+        2
       ],
       "points": 24,
       "price": 370000,
@@ -42485,9 +42502,9 @@
       "position": 4,
       "status": "doubt",
       "fitness": [
-        "doubt",
         "injured",
-        "doubt",
+        "injured",
+        "injured",
         "doubt",
         "doubt"
       ],
@@ -42504,11 +42521,11 @@
       "position": 2,
       "status": "doubt",
       "fitness": [
-        "doubt",
+        "injured",
         null,
         1,
-        -1,
-        3
+        null,
+        -1
       ],
       "points": 23,
       "price": 300000,
@@ -42542,11 +42559,11 @@
       "position": 3,
       "status": "doubt",
       "fitness": [
-        "doubt",
         "injured",
         "injured",
-        6,
-        3
+        "injured",
+        "injured",
+        6
       ],
       "points": 45,
       "price": 400000,
@@ -42583,8 +42600,8 @@
         0,
         null,
         null,
-        1,
-        null
+        null,
+        1
       ],
       "points": 8,
       "price": 220000,
@@ -42639,8 +42656,8 @@
       "fitness": [
         2,
         null,
-        null,
         4,
+        null,
         11
       ],
       "points": 45,
@@ -42659,7 +42676,7 @@
         null,
         null,
         "injured",
-        "doubt",
+        null,
         null
       ],
       "points": -1,
@@ -42679,7 +42696,7 @@
         -1,
         2,
         null,
-        1
+        null
       ],
       "points": 12,
       "price": 290000,
@@ -42694,11 +42711,11 @@
       "position": 2,
       "status": "doubt",
       "fitness": [
-        "doubt",
-        "doubt",
         "injured",
         "injured",
-        3
+        "injured",
+        "injured",
+        "injured"
       ],
       "points": 34,
       "price": 430000,
@@ -42754,8 +42771,8 @@
         3,
         1,
         1,
-        1,
-        3
+        null,
+        1
       ],
       "points": 13,
       "price": 650000,
@@ -42773,7 +42790,7 @@
         null,
         2,
         1,
-        5,
+        null,
         5
       ],
       "points": 44,
@@ -42811,8 +42828,8 @@
         3,
         2,
         3,
-        9,
-        3
+        null,
+        9
       ],
       "points": 39,
       "price": 460000,
@@ -42831,7 +42848,7 @@
         2,
         3,
         null,
-        3
+        null
       ],
       "points": 38,
       "price": 600000,
@@ -42868,8 +42885,8 @@
         "sanctioned",
         4,
         4,
-        -3,
-        7
+        null,
+        -3
       ],
       "points": 39,
       "price": 1110000,
@@ -42887,8 +42904,8 @@
         null,
         null,
         2,
-        2,
-        7
+        null,
+        2
       ],
       "points": 46,
       "price": 1220000,
@@ -42905,7 +42922,7 @@
       "fitness": [
         3,
         3,
-        7,
+        null,
         null,
         2
       ],
@@ -42925,8 +42942,8 @@
         null,
         null,
         null,
-        2,
-        "doubt"
+        null,
+        2
       ],
       "points": 9,
       "price": 270000,
@@ -42944,8 +42961,8 @@
         3,
         6,
         12,
-        "sanctioned",
-        4
+        null,
+        "sanctioned"
       ],
       "points": 47,
       "price": 1460000,
@@ -42961,10 +42978,10 @@
       "status": "ok",
       "fitness": [
         null,
-        "doubt",
+        null,
         3,
-        1,
-        9
+        null,
+        1
       ],
       "points": 28,
       "price": 1010000,
@@ -42982,8 +42999,8 @@
         3,
         2,
         3,
-        5,
-        0
+        null,
+        5
       ],
       "points": 22,
       "price": 190000,
@@ -43058,7 +43075,7 @@
         3,
         6,
         5,
-        2,
+        null,
         2
       ],
       "points": 45,
@@ -43077,8 +43094,8 @@
         null,
         2,
         null,
-        1,
-        null
+        null,
+        1
       ],
       "points": 31,
       "price": 220000,
@@ -43096,8 +43113,8 @@
         0,
         1,
         0,
-        0,
-        1
+        null,
+        0
       ],
       "points": 13,
       "price": 330000,
@@ -43134,8 +43151,8 @@
         3,
         3,
         5,
-        3,
-        4
+        null,
+        3
       ],
       "points": 57,
       "price": 1180000,
@@ -43191,8 +43208,8 @@
         1,
         "sanctioned",
         -1,
-        5,
-        "doubt"
+        null,
+        5
       ],
       "points": 33,
       "price": 610000,
@@ -43210,8 +43227,8 @@
         7,
         2,
         2,
-        7,
-        3
+        null,
+        7
       ],
       "points": 39,
       "price": 1370000,
@@ -43229,8 +43246,8 @@
         3,
         5,
         3,
-        5,
-        3
+        null,
+        5
       ],
       "points": 38,
       "price": 460000,
@@ -43248,7 +43265,7 @@
         null,
         null,
         3,
-        3,
+        null,
         3
       ],
       "points": 58,
@@ -43264,7 +43281,7 @@
       "position": 4,
       "status": "doubt",
       "fitness": [
-        "doubt",
+        "injured",
         "injured",
         "injured",
         "injured",
@@ -43343,8 +43360,8 @@
         null,
         null,
         2,
-        1,
-        null
+        null,
+        1
       ],
       "points": 5,
       "price": 360000,
@@ -43359,10 +43376,10 @@
       "position": 3,
       "status": "doubt",
       "fitness": [
-        "doubt",
         "injured",
         "injured",
-        null,
+        "injured",
+        "injured",
         null
       ],
       "points": 0,
@@ -43400,8 +43417,8 @@
         "doubt",
         null,
         null,
-        5,
-        "doubt"
+        null,
+        5
       ],
       "points": 21,
       "price": 230000,
@@ -43419,8 +43436,8 @@
         4,
         2,
         3,
-        2,
-        null
+        null,
+        2
       ],
       "points": 44,
       "price": 580000,
@@ -43438,8 +43455,8 @@
         4,
         7,
         8,
-        2,
-        null
+        null,
+        2
       ],
       "points": 41,
       "price": 1500000,
@@ -43477,7 +43494,7 @@
         0,
         0,
         null,
-        2
+        null
       ],
       "points": 22,
       "price": 300000,
@@ -43496,7 +43513,7 @@
         null,
         null,
         null,
-        2
+        null
       ],
       "points": 24,
       "price": 590000,
@@ -43513,8 +43530,8 @@
       "fitness": [
         3,
         0,
-        0,
         3,
+        null,
         3
       ],
       "points": 21,
@@ -43552,8 +43569,8 @@
         5,
         2,
         null,
-        4,
-        3
+        null,
+        4
       ],
       "points": 40,
       "price": 310000,
@@ -43628,8 +43645,8 @@
         0,
         2,
         2,
-        0,
-        null
+        null,
+        0
       ],
       "points": 20,
       "price": 530000,
@@ -43648,7 +43665,7 @@
         null,
         null,
         null,
-        1
+        null
       ],
       "points": -1,
       "price": 180000,
@@ -43856,8 +43873,8 @@
         -2,
         7,
         3,
-        4,
-        2
+        null,
+        4
       ],
       "points": 48,
       "price": 1370000,
@@ -43876,7 +43893,7 @@
         3,
         null,
         null,
-        1
+        null
       ],
       "points": 14,
       "price": 440000,
@@ -43894,8 +43911,8 @@
         3,
         4,
         2,
-        0,
-        null
+        null,
+        0
       ],
       "points": 40,
       "price": 670000,
@@ -43913,8 +43930,8 @@
         null,
         null,
         0,
-        3,
-        1
+        null,
+        3
       ],
       "points": 32,
       "price": 360000,
@@ -43930,10 +43947,10 @@
       "status": "ok",
       "fitness": [
         4,
-        "doubt",
+        "injured",
         -3,
-        5,
-        6
+        null,
+        5
       ],
       "points": 12,
       "price": 700000,
@@ -43951,8 +43968,8 @@
         "sanctioned",
         -2,
         -1,
-        2,
-        6
+        null,
+        2
       ],
       "points": 39,
       "price": 810000,
@@ -43970,8 +43987,8 @@
         "injured",
         1,
         2,
-        -1,
-        3
+        null,
+        -1
       ],
       "points": 48,
       "price": 1060000,
@@ -43989,8 +44006,8 @@
         2,
         2,
         0,
-        1,
-        3
+        null,
+        1
       ],
       "points": 34,
       "price": 600000,
@@ -44008,8 +44025,8 @@
         1,
         3,
         5,
-        2,
-        3
+        null,
+        2
       ],
       "points": 31,
       "price": 1120000,
@@ -44046,8 +44063,8 @@
         null,
         null,
         null,
-        2,
-        null
+        null,
+        2
       ],
       "points": 2,
       "price": 150000,
@@ -44065,8 +44082,8 @@
         3,
         3,
         null,
-        1,
-        3
+        null,
+        1
       ],
       "points": 37,
       "price": 370000,
@@ -44157,11 +44174,11 @@
       "position": 3,
       "status": "doubt",
       "fitness": [
-        "doubt",
         "injured",
+        null,
         1,
-        4,
-        -2
+        null,
+        4
       ],
       "points": 40,
       "price": 680000,
@@ -44198,8 +44215,8 @@
         null,
         1,
         null,
-        5,
-        null
+        null,
+        5
       ],
       "points": 36,
       "price": 410000,
@@ -44237,7 +44254,7 @@
         null,
         2,
         null,
-        2
+        null
       ],
       "points": 52,
       "price": 1170000,
@@ -44256,7 +44273,7 @@
         -1,
         "injured",
         "injured",
-        "doubt"
+        "injured"
       ],
       "points": 6,
       "price": 180000,
@@ -44273,8 +44290,8 @@
       "fitness": [
         3,
         5,
-        3,
         2,
+        null,
         3
       ],
       "points": 52,
@@ -44407,8 +44424,8 @@
         2,
         2,
         4,
-        6,
-        4
+        null,
+        6
       ],
       "points": 26,
       "price": 760000,
@@ -44446,7 +44463,7 @@
         null,
         null,
         null,
-        "injured"
+        null
       ],
       "points": 0,
       "price": 150000,
@@ -44521,7 +44538,7 @@
         4,
         6,
         1,
-        5,
+        null,
         5
       ],
       "points": 43,
@@ -44539,9 +44556,9 @@
       "fitness": [
         null,
         null,
-        "doubt",
         null,
-        1
+        null,
+        null
       ],
       "points": 9,
       "price": 150000,
@@ -44556,11 +44573,11 @@
       "position": 2,
       "status": "doubt",
       "fitness": [
+        null,
         "doubt",
+        "injured",
         "doubt",
-        "doubt",
-        "doubt",
-        "doubt"
+        "injured"
       ],
       "points": 17,
       "price": 340000,
@@ -44579,7 +44596,7 @@
         "injured",
         "injured",
         null,
-        2
+        null
       ],
       "points": 18,
       "price": 340000,
@@ -44598,7 +44615,7 @@
         "injured",
         3,
         null,
-        3
+        null
       ],
       "points": 20,
       "price": 250000,
@@ -44636,7 +44653,7 @@
         null,
         null,
         null,
-        2
+        null
       ],
       "points": 18,
       "price": 370000,
@@ -44654,7 +44671,7 @@
         0,
         1,
         3,
-        0,
+        null,
         0
       ],
       "points": 19,
@@ -44673,7 +44690,7 @@
         0,
         1,
         0,
-        3,
+        null,
         3
       ],
       "points": 21,
@@ -44710,8 +44727,8 @@
       "fitness": [
         3,
         1,
-        3,
         1,
+        null,
         3
       ],
       "points": 27,
@@ -44768,8 +44785,8 @@
         3,
         3,
         1,
-        2,
-        -1
+        null,
+        2
       ],
       "points": 36,
       "price": 420000,
@@ -44845,7 +44862,7 @@
         "injured",
         "injured",
         "injured",
-        null
+        "injured"
       ],
       "points": 24,
       "price": 630000,
@@ -44864,7 +44881,7 @@
         2,
         3,
         null,
-        0
+        null
       ],
       "points": 22,
       "price": 230000,
@@ -44882,8 +44899,8 @@
         2,
         3,
         2,
-        2,
-        4
+        null,
+        2
       ],
       "points": 38,
       "price": 700000,
@@ -44900,7 +44917,7 @@
       "fitness": [
         null,
         null,
-        4,
+        null,
         null,
         2
       ],
@@ -44919,8 +44936,8 @@
       "fitness": [
         3,
         2,
-        3,
         6,
+        null,
         5
       ],
       "points": 49,
@@ -44977,8 +44994,8 @@
         3,
         3,
         1,
-        3,
-        1
+        null,
+        3
       ],
       "points": 37,
       "price": 750000,
@@ -44996,8 +45013,8 @@
         null,
         3,
         5,
-        1,
-        2
+        null,
+        1
       ],
       "points": 39,
       "price": 1020000,
@@ -45014,8 +45031,8 @@
       "fitness": [
         2,
         1,
-        2,
-        "doubt",
+        null,
+        null,
         null
       ],
       "points": 32,
@@ -45031,11 +45048,11 @@
       "position": 2,
       "status": "doubt",
       "fitness": [
-        "doubt",
         "injured",
+        "doubt",
         1,
-        2,
-        null
+        null,
+        2
       ],
       "points": 22,
       "price": 320000,
@@ -45053,8 +45070,8 @@
         0,
         2,
         8,
-        9,
-        null
+        null,
+        9
       ],
       "points": 25,
       "price": 590000,
@@ -45130,7 +45147,7 @@
         null,
         null,
         null,
-        3
+        null
       ],
       "points": 9,
       "price": 150000,
@@ -45146,7 +45163,10 @@
       "status": "ok",
       "fitness": [
         null,
-        2
+        null,
+        null,
+        null,
+        null
       ],
       "points": 2,
       "price": 150000,
@@ -45164,6 +45184,7 @@
         null,
         0,
         5,
+        null,
         3
       ],
       "points": 8,
@@ -45211,7 +45232,10 @@
       "status": "ok",
       "fitness": [
         -1,
-        -1
+        -1,
+        null,
+        null,
+        null
       ],
       "points": -2,
       "price": 150000,
@@ -45226,7 +45250,11 @@
       "position": 4,
       "status": "ok",
       "fitness": [
-        5
+        5,
+        null,
+        null,
+        null,
+        null
       ],
       "points": 5,
       "price": 960000,
